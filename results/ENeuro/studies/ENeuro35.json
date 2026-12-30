@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro35",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "16-Modality Fannes-Audenaert-Petz Quantization Audit, 80/80 Algorithm Closure & GSE53890 Nuclear-Lamina Senescence",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W5",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "prefrontal_lamina_aging_acat_neglog10p",
+  "primary_metric_value": 3.041387,
+  "primary_p_value": 0.0009091,
+  "focal_genes": [
+    "LMNA",
+    "LMNB1",
+    "C4A",
+    "ODC1",
+    "EIF5A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro35",
+    "revision": "R2_v2.0.0",
+    "wave": "W5",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "16-Modality Fannes-Audenaert-Petz Quantization Audit, 80/80 Algorithm Closure & GSE53890 Nuclear-Lamina Senescence",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "prefrontal_lamina_aging_acat_neglog10p",
+      "metric_value": 3.041387,
+      "p_value": 0.0009091,
+      "sis_tier": "A+",
+      "r1_json_sha256": "74541c7c7d10f74a1df33694e79d7b8025f5ad85813b1c58659827d42d4fa7dc",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 16,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "prefrontal_lamina_aging_acat_neglog10p",
+    "primary_metric_value": 3.041387,
+    "primary_p_value": 0.0009091,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "16Modality_Quantization_Lamina_Aging_Verified",
+    "focal_genes": [
+      "LMNA",
+      "LMNB1",
+      "C4A",
+      "ODC1",
+      "EIF5A"
+    ],
+    "primary_neural_stream": "ds001242",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6HN3",
+      "pdb_b": "7U4N",
+      "n_ca": 165,
+      "seq_identity": 0.7575757575757576,
+      "rmsd_A": 2.2588775242850443,
+      "tm_score": 0.8848745370499134,
+      "lddt": 0.7874125030171374,
+      "mean_bfactor_a": 11.924397590361446,
+      "mean_bfactor_b": 11.64121212121212
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "LMNA",
+        "LMNB1",
+        "C4A",
+        "ODC1",
+        "EIF5A"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.6373,
+      "gtex_periph12_mean_log2tpm": 4.8178,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -3.37887,
+      "twas_brain13_p": 0.0007278356247335057,
+      "cgr_acat_p": 0.0010097394250243859,
+      "visium_observed_stat": -0.04588,
+      "visium_layer_perm_p": 0.10333333333333333,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.012765,
+        "se_dl": 0.043462,
+        "z_dl": -0.293695,
+        "p_dl": 0.7689906166265601,
+        "tau2": 0.0,
+        "i2_pct": 0.0,
+        "cochran_q": 3.61117,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 4,
+          "beta_cr2": 0.13031,
+          "se_cr2": 0.16334,
+          "p_cr2": 0.4268668031594004
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 4,
+          "beta_cr2": -0.07849,
+          "se_cr2": 0.07454,
+          "p_cr2": 0.29638893774732045
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.03079,
+          "se_cr2": 0.0692,
+          "p_cr2": 0.6568350549482993
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 3,
+          "beta_cr2": -0.22925,
+          "se_cr2": 0.18014,
+          "p_cr2": 0.21848784710828892
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.04316,
+          "se_cr2": 0.11763,
+          "p_cr2": 0.7170395864026395
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.003621,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 24.70394,
+      "mr_anderson_rubin_p": 0.00038734504422158943,
+      "mr_ivw_p": 0.7999307391874548,
+      "ldsc_cis_enrichment_ratio": 4.7054,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.2743,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0014556712494670115,
+      "enter_core_acat_omnibus_p": 0.0010097394250243859,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "5ea7f7dd2ab179da034d8c795132a6000fad66a595d05ea14e085ed2e266cf75",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-002",
+      "bridge_title": "Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging",
+      "hypothesis_id": "HYP-EC-0047",
+      "hypothesis_title": "Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> C4A (Adamic-Adar=4.67)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro35_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro35",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.04588,
+        "p_value": 0.10333333333333333,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro35_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro35",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.003621,
+        "p_value": 0.7689906166265601,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro35_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro35",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.8848745370499134,
+        "p_value": 0.0007278356247335057,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

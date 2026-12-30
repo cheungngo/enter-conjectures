@@ -1,7 +1,7 @@
 # GENE Dossier: SLC7A11
 
 - **Canonical ID:** `GENE:SLC7A11`
-- **Studies:** 152 | **Suites:** 32
+- **Studies:** 153 | **Suites:** 33
 
 ## Linked Atomic Claims
 - `CLM-074DvD-000` (`074DvD` / `074D`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (v5.0, enter_sis=4.4, grade=S1 / A+, bot_MISS=0)', 'title': 'Two-Cohort Bulk Carotid Replication (rho=+0.766), Compositional Attenuation (67.4%) & Sole Intrinsic Survivor SLC7A11 (v5.0)'}`

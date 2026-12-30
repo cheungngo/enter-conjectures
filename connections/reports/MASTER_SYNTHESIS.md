@@ -1,15 +1,15 @@
 # ENTER-CONNECTIONS Master Synthesis Report
 
-- **Upstream Source:** `cheungngo/enter-conjectures` (`v154.0.0`, commit `2335aff066bd`)
-- **Grader Version:** `v2.138.0`
-- **Live Corpus:** 10143 studies across 157 suites | 15676 atomic claims | 950 entities
-- **Knowledge Graph:** 11250 nodes, 46917 edges
-- **Discovered Connections:** 812 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
+- **Upstream Source:** `cheungngo/enter-conjectures` (`v155.0.0`, commit `2335aff066bd`)
+- **Grader Version:** `v2.139.0`
+- **Live Corpus:** 10213 studies across 158 suites | 15766 atomic claims | 953 entities
+- **Knowledge Graph:** 11324 nodes, 47047 edges
+- **Discovered Connections:** 814 | **Contradictions/Tensions:** 160 | **Hypotheses:** 53
 
 ## Connection Tier Distribution
-- `K1_ESTABLISHED`: 107
+- `K1_ESTABLISHED`: 110
 - `K2_REPLICATED`: 585
-- `K3_CONVERGENT`: 89
+- `K3_CONVERGENT`: 88
 - `K4_SUGGESTIVE`: 3
 - `KD_REFUTED`: 10
 - `KM_MISSING`: 12
@@ -29,12 +29,12 @@
 | `BRIDGE-009` | LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-010` | Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation | `K1_CANONICAL_CONVERGENT` | `98.0` | 30 |
 | `BRIDGE-011` | Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 10 suites (24 studies) | `K1_ESTABLISHED` | `73.75` | 20 |
-| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 13 suites (62 studies) | `K1_ESTABLISHED` | `73.75` | 20 |
-| `BRIDGE-013` | Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 7 suites (32 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-014` | Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
-| `BRIDGE-015` | Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 66 studies | `K1_ESTABLISHED` | `79.55` | 20 |
-| `BRIDGE-016` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A | `K1_ESTABLISHED` | `78.95` | 20 |
-| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 7 suites (7 studies) | `K1_ESTABLISHED` | `73.75` | 7 |
-| `BRIDGE-018` | Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 7 studies | `K1_ESTABLISHED` | `75.05` | 7 |
-| `BRIDGE-019` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2 | `K1_ESTABLISHED` | `74.45` | 7 |
+| `BRIDGE-012` | Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 8 suites (33 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-013` | Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 8 suites (8 studies) | `K1_ESTABLISHED` | `73.75` | 8 |
+| `BRIDGE-014` | Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 13 suites (62 studies) | `K1_ESTABLISHED` | `73.75` | 20 |
+| `BRIDGE-015` | Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 8 studies | `K1_ESTABLISHED` | `75.05` | 8 |
+| `BRIDGE-016` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2 | `K1_ESTABLISHED` | `74.45` | 8 |
+| `BRIDGE-017` | Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies) | `K1_ESTABLISHED` | `78.25` | 20 |
+| `BRIDGE-018` | Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 66 studies | `K1_ESTABLISHED` | `79.55` | 20 |
+| `BRIDGE-019` | Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A | `K1_ESTABLISHED` | `78.95` | 20 |
 | `BRIDGE-020` | Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies) | `K1_ESTABLISHED` | `78.25` | 20 |

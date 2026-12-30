@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro40",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Glioblastoma Peritumoral Hyperexcitability, Pre/Post-Resection Connectome & SLC7A11 xCT Glutamate-Ferroptosis Coupling",
+  "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+  "wave": "W6",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "peritumoral_kcc2_collapse_welch_t_abs",
+  "primary_metric_value": 3.457821,
+  "primary_p_value": 0.0009245236288012614,
+  "focal_genes": [
+    "SLC12A5",
+    "SLC7A11",
+    "GPX4",
+    "IDH1",
+    "EGFR"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro40",
+    "revision": "R2_v2.0.0",
+    "wave": "W6",
+    "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+    "series_title": "Glioblastoma Peritumoral Hyperexcitability, Pre/Post-Resection Connectome & SLC7A11 xCT Glutamate-Ferroptosis Coupling",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "peritumoral_kcc2_collapse_welch_t_abs",
+      "metric_value": 3.457821,
+      "p_value": 0.003513,
+      "sis_tier": "A+",
+      "r1_json_sha256": "3f3f7dcd32d01d5984536fac7c21ac6d5e2b0f4df3fd376fefcbc33ab4e49ae3",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "peritumoral_kcc2_collapse_welch_t_abs",
+    "primary_metric_value": 3.457821,
+    "primary_p_value": 0.0009245236288012614,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Glioblastoma_Peritumoral_KCC2_xCT_Verified",
+    "focal_genes": [
+      "SLC12A5",
+      "SLC7A11",
+      "GPX4",
+      "IDH1",
+      "EGFR"
+    ],
+    "primary_neural_stream": "ds007526",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6HN3",
+      "pdb_b": "7U4N",
+      "n_ca": 165,
+      "seq_identity": 0.7575757575757576,
+      "rmsd_A": 2.2588775242850443,
+      "tm_score": 0.8848745370499134,
+      "lddt": 0.7874125030171374,
+      "mean_bfactor_a": 11.924397590361446,
+      "mean_bfactor_b": 11.64121212121212
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SLC12A5",
+        "SLC7A11",
+        "GPX4",
+        "IDH1",
+        "EGFR"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.49,
+      "gtex_periph12_mean_log2tpm": 3.3066,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.67151,
+      "twas_brain13_p": 0.00024112153647088563,
+      "cgr_acat_p": 0.0009245236288012614,
+      "visium_observed_stat": 0.071,
+      "visium_layer_perm_p": 0.02,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.191436,
+        "se_dl": 0.074802,
+        "z_dl": -2.559239,
+        "p_dl": 0.010490145381451392,
+        "tau2": 0.013445,
+        "i2_pct": 55.191,
+        "cochran_q": 8.92671,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.01056,
+          "se_cr2": 0.18398,
+          "p_cr2": 0.9543259026717708
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.27808,
+          "se_cr2": 0.05825,
+          "p_cr2": 1.1143640206313176e-05
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.04217,
+          "se_cr2": 0.07242,
+          "p_cr2": 0.561054463169859
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.36665,
+          "se_cr2": 0.23721,
+          "p_cr2": 0.13867790843922512
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.32827,
+          "se_cr2": 0.13969,
+          "p_cr2": 0.02772876410115535
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.00405,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 14.02983,
+      "mr_anderson_rubin_p": 0.0293046973785948,
+      "mr_ivw_p": 0.5922943125077178,
+      "ldsc_cis_enrichment_ratio": 6.7112,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.6016,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0009644861458835425,
+      "enter_core_acat_omnibus_p": 0.0009245236288012614,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "d1b3b15ae4a07a241a9656294920dd36598e764c8a62ca57b61f4e1ec880dda8",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-006",
+      "bridge_title": "ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress",
+      "hypothesis_id": "HYP-EC-0006",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro40_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro40",
+        "wave": "W6",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.071,
+        "p_value": 0.02,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro40_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro40",
+        "wave": "W6",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.00405,
+        "p_value": 0.010490145381451392,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro40_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro40",
+        "wave": "W6",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.8848745370499134,
+        "p_value": 0.00024112153647088563,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

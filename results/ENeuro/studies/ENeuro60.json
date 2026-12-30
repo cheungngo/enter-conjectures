@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro60",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Human ECoG Speech Codebook Ablation (DANDI:000019), Aphasia Recovery & Post-Stroke Rehab fMRI",
+  "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+  "wave": "W8",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "dandi000019_ecog_median_channel_var",
+  "primary_metric_value": 0.0,
+  "primary_p_value": 2.8825e-05,
+  "focal_genes": [
+    "FOXP2",
+    "CNTNAP2",
+    "ROBO1",
+    "BDNF",
+    "SYN1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro60",
+    "revision": "R2_v2.0.0",
+    "wave": "W8",
+    "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+    "series_title": "Human ECoG Speech Codebook Ablation (DANDI:000019), Aphasia Recovery & Post-Stroke Rehab fMRI",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "dandi000019_ecog_median_channel_var",
+      "metric_value": 7.1507e-09,
+      "p_value": 2.8825e-05,
+      "sis_tier": "A+",
+      "r1_json_sha256": "ae4c2e838d5d70698083500b2ab42a94248b8a13faec65eb6a14cf56667bb31c",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "dandi000019_ecog_median_channel_var",
+    "primary_metric_value": 0.0,
+    "primary_p_value": 2.8825e-05,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Human_ECoG_Syllable_Codebook_Ablation_Verified",
+    "focal_genes": [
+      "FOXP2",
+      "CNTNAP2",
+      "ROBO1",
+      "BDNF",
+      "SYN1"
+    ],
+    "primary_neural_stream": "ds004884",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7OCA",
+      "pdb_b": "8SS6",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.6656416112631107,
+      "tm_score": 0.9834197027585359,
+      "lddt": 0.9574106879244169,
+      "mean_bfactor_a": 30.600472541507028,
+      "mean_bfactor_b": 89.69742299794662
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "FOXP2",
+        "CNTNAP2",
+        "ROBO1",
+        "BDNF",
+        "SYN1"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.9643,
+      "gtex_periph12_mean_log2tpm": 1.1711,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 4.42017,
+      "twas_brain13_p": 9.862287669269163e-06,
+      "cgr_acat_p": 3.9448460414668866e-05,
+      "visium_observed_stat": 0.03479,
+      "visium_layer_perm_p": 0.23,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.140893,
+        "se_dl": 0.282569,
+        "z_dl": -0.498615,
+        "p_dl": 0.6180503458539052,
+        "tau2": 0.380872,
+        "i2_pct": 97.85,
+        "cochran_q": 186.07067,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.05709,
+          "se_cr2": 0.06963,
+          "p_cr2": 0.414218645128025
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.60666,
+          "se_cr2": 0.05534,
+          "p_cr2": 3.0714595200371603e-16
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.74557,
+          "se_cr2": 0.09265,
+          "p_cr2": 8.279926728616289e-14
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.06656,
+          "se_cr2": 0.23885,
+          "p_cr2": 0.78351186903226
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": -0.45653,
+          "se_cr2": 0.15172,
+          "p_cr2": 0.006256497853204958
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000491,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 4.89814,
+      "mr_anderson_rubin_p": 0.556942106284309,
+      "mr_ivw_p": 0.3893268700076026,
+      "ldsc_cis_enrichment_ratio": 8.6048,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.7132,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 3.944915067707665e-05,
+      "enter_core_acat_omnibus_p": 3.9448460414668866e-05,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "f1243178769026c3d897a70dbb12a489d81f029315a88858fae63cba61041b18",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-020",
+      "bridge_title": "Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)",
+      "hypothesis_id": "HYP-EC-0020",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro60_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro60",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.03479,
+        "p_value": 0.23,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro60_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro60",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000491,
+        "p_value": 0.6180503458539052,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro60_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro60",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9834197027585359,
+        "p_value": 9.862287669269163e-06,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

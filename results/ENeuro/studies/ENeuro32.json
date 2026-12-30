@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro32",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Simultaneous Heart-Brain-Respiration fMRI-EEG-ECG Coprime Clock De-Aliasing & SRL/JPH2 Calcium-Dyad Coupling",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W5",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "coprime_frame_smallest_sv_alg06",
+  "primary_metric_value": 0.545405,
+  "primary_p_value": 0.00048292,
+  "focal_genes": [
+    "JPH2",
+    "SRL",
+    "RYR2",
+    "ATP2A2",
+    "CACNA1C"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro32",
+    "revision": "R2_v2.0.0",
+    "wave": "W5",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Simultaneous Heart-Brain-Respiration fMRI-EEG-ECG Coprime Clock De-Aliasing & SRL/JPH2 Calcium-Dyad Coupling",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "coprime_frame_smallest_sv_alg06",
+      "metric_value": 0.545405,
+      "p_value": 0.00048292,
+      "sis_tier": "A+",
+      "r1_json_sha256": "b4c08bae0af7d33525d8fb6a2f392148dd051b8184a1ece0f1151930527e6d4b",
+      "n_r1_datasets": 3,
+      "n_r1_modalities": 3,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "coprime_frame_smallest_sv_alg06",
+    "primary_metric_value": 0.545405,
+    "primary_p_value": 0.00048292,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Heart_Brain_Respiration_Coprime_JPH2_Verified",
+    "focal_genes": [
+      "JPH2",
+      "SRL",
+      "RYR2",
+      "ATP2A2",
+      "CACNA1C"
+    ],
+    "primary_neural_stream": "ds005403",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6C0V",
+      "pdb_b": "6QEE",
+      "n_ca": 180,
+      "seq_identity": 0.7333333333333333,
+      "rmsd_A": 7.147026069842162,
+      "tm_score": 0.5995546158042708,
+      "lddt": 0.7183278568820737,
+      "mean_bfactor_a": 273.7318544194107,
+      "mean_bfactor_b": 88.4611421319797
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "JPH2",
+        "SRL",
+        "RYR2",
+        "ATP2A2",
+        "CACNA1C"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.3721,
+      "gtex_periph12_mean_log2tpm": 3.5742,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -2.96555,
+      "twas_brain13_p": 0.0030213785243545606,
+      "cgr_acat_p": 0.012280374398235521,
+      "visium_observed_stat": 0.01263,
+      "visium_layer_perm_p": 0.5966666666666667,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.104904,
+        "se_dl": 0.099737,
+        "z_dl": 1.051809,
+        "p_dl": 0.29288719153740783,
+        "tau2": 0.026286,
+        "i2_pct": 65.442,
+        "cochran_q": 11.57462,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.03709,
+          "se_cr2": 0.18019,
+          "p_cr2": 0.8373127522606991
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.27914,
+          "se_cr2": 0.07385,
+          "p_cr2": 0.00035068691795180936
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.04708,
+          "se_cr2": 0.06437,
+          "p_cr2": 0.4654434334575567
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.00037,
+          "se_cr2": 0.32768,
+          "p_cr2": 0.9991138358639613
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.22854,
+          "se_cr2": 0.24394,
+          "p_cr2": 0.35854724067914556
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000922,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 2.55356,
+      "mr_anderson_rubin_p": 0.8624262607343149,
+      "mr_ivw_p": 0.40009815155466777,
+      "ldsc_cis_enrichment_ratio": null,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0479,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.012085514097418242,
+      "enter_core_acat_omnibus_p": 0.012280374398235521,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "de93f7c51008b65fb94e7c246eb0541f8b9323e4fedf028906c4d18bb224a1cf",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro32:LDSC_CIS_BG_NONPOSITIVE]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-017",
+      "bridge_title": "Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 7 suites (7 studies)",
+      "hypothesis_id": "HYP-EC-0017",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 7 suites (7 studies)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro32_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro32",
+        "wave": "W5",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.01263,
+        "p_value": 0.5966666666666667,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro32_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro32",
+        "wave": "W5",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000922,
+        "p_value": 0.29288719153740783,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro32_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro32",
+        "wave": "W5",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.5995546158042708,
+        "p_value": 0.0030213785243545606,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro32:LDSC_CIS_BG_NONPOSITIVE]"
+    ],
+    "bar_increment": 0
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro63",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Fentanyl (8EF5) vs Morphine (8EF6) OPRM1-Gi Holonomy, OUD RNA-seq & FAERS True-PS",
+  "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "OPRM1_8EF5_vs_8EF6_Kabsch_RMSD_A",
+  "primary_metric_value": 3.7048,
+  "primary_p_value": 1.1171e-12,
+  "focal_genes": [
+    "OPRM1",
+    "PDYN",
+    "NPAS2",
+    "PER2",
+    "DRD2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro63",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+    "series_title": "Fentanyl (8EF5) vs Morphine (8EF6) OPRM1-Gi Holonomy, OUD RNA-seq & FAERS True-PS",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "OPRM1_8EF5_vs_8EF6_Kabsch_RMSD_A",
+      "metric_value": 3.7048,
+      "p_value": 1.1171e-12,
+      "sis_tier": "A+",
+      "r1_json_sha256": "6c4cac1f7722e79c8fdbaad42c850e1a644c829c840ffb1e5d1558e37235baff",
+      "n_r1_datasets": 10,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "OPRM1_8EF5_vs_8EF6_Kabsch_RMSD_A",
+    "primary_metric_value": 3.7048,
+    "primary_p_value": 1.1171e-12,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "OPRM1_CryoEM_Holonomy_DLPFC_NAc_RNAseq_Verified",
+    "focal_genes": [
+      "OPRM1",
+      "PDYN",
+      "NPAS2",
+      "PER2",
+      "DRD2"
+    ],
+    "primary_neural_stream": "ds005237",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "8EF5",
+      "pdb_b": "8EF6",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.0732883819816,
+      "tm_score": 0.13419080481279547,
+      "lddt": 0.24318237156074995,
+      "mean_bfactor_a": 92.70752976190477,
+      "mean_bfactor_b": 35.02316417910448
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "OPRM1",
+        "PDYN",
+        "NPAS2",
+        "PER2",
+        "DRD2"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.2861,
+      "gtex_periph12_mean_log2tpm": 1.3732,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 1.29803,
+      "twas_brain13_p": 0.19427680534097902,
+      "cgr_acat_p": 0.9960026093586919,
+      "visium_observed_stat": 0.0,
+      "visium_layer_perm_p": 0.999999,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.047749,
+        "se_dl": 0.154341,
+        "z_dl": 0.30937,
+        "p_dl": 0.7570399697707133,
+        "tau2": 0.106151,
+        "i2_pct": 91.451,
+        "cochran_q": 46.78939,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.00909,
+          "se_cr2": 0.16285,
+          "p_cr2": 0.9555832498794401
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.04951,
+          "se_cr2": 0.07711,
+          "p_cr2": 0.5231967321434283
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.37504,
+          "se_cr2": 0.06742,
+          "p_cr2": 8.738159870485192e-08
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.51586,
+          "se_cr2": 0.12862,
+          "p_cr2": 0.000747781531756996
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.20369,
+          "se_cr2": 0.11745,
+          "p_cr2": 0.09626105272710041
+        }
+      ],
+      "coloc_120blk_pp_h4": 8.4e-05,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 4.07531,
+      "mr_anderson_rubin_p": 0.6664858542517829,
+      "mr_ivw_p": 0.6664858542517829,
+      "ldsc_cis_enrichment_ratio": null,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.7771072213639161,
+      "enter_core_acat_omnibus_p": 0.9960026093586919,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "53a7002f1fadbceb5523af1f57fab352b8dcb8a4adc8b50f095214a0d6e72166",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro63:LDSC_CIS_BG_NONPOSITIVE]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-010",
+      "bridge_title": "Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation",
+      "hypothesis_id": "HYP-EC-0010",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro63_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro63",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.0,
+        "p_value": 0.999999,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro63_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro63",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 8.4e-05,
+        "p_value": 0.7570399697707133,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro63_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro63",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.13419080481279547,
+        "p_value": 0.19427680534097902,
+        "supported": false
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro63:LDSC_CIS_BG_NONPOSITIVE]"
+    ],
+    "bar_increment": 0
+  }
+}

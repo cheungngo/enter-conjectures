@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro62",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Neuro-COVID Choroid-Plexus Interferonopathy, OAS1 Multi-Ancestry ABF & S1PR1-Gi (8G94)",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "S1PR1_median_pChEMBL_vs_6",
+  "primary_metric_value": 8.08,
+  "primary_p_value": 4.4983e-37,
+  "focal_genes": [
+    "OAS1",
+    "RNASEL",
+    "ISG15",
+    "IFNAR2",
+    "S1PR1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro62",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Neuro-COVID Choroid-Plexus Interferonopathy, OAS1 Multi-Ancestry ABF & S1PR1-Gi (8G94)",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "S1PR1_median_pChEMBL_vs_6",
+      "metric_value": 8.08,
+      "p_value": 4.4983e-37,
+      "sis_tier": "A+",
+      "r1_json_sha256": "7ae2ee31c676fe3c508bf77122314c7d03cc82622486efc701b942664fc70ca2",
+      "n_r1_datasets": 6,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "S1PR1_median_pChEMBL_vs_6",
+    "primary_metric_value": 8.08,
+    "primary_p_value": 4.4983e-37,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "NeuroImmune_ChoroidPlexus_OAS1_S1PR1_Verified",
+    "focal_genes": [
+      "OAS1",
+      "RNASEL",
+      "ISG15",
+      "IFNAR2",
+      "S1PR1"
+    ],
+    "primary_neural_stream": "ds003688",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "8G94",
+      "pdb_b": "7Y27",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.234981890718363,
+      "tm_score": 0.13685197826549053,
+      "lddt": 0.28391190198366395,
+      "mean_bfactor_a": 69.98017804154303,
+      "mean_bfactor_b": 97.33846153846154
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "OAS1",
+        "RNASEL",
+        "ISG15",
+        "IFNAR2",
+        "S1PR1"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.1504,
+      "gtex_periph12_mean_log2tpm": 3.7239,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -2.82263,
+      "twas_brain13_p": 0.0047631813399920345,
+      "cgr_acat_p": 0.019280150868354398,
+      "visium_observed_stat": -0.03487,
+      "visium_layer_perm_p": 0.24666666666666667,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.056613,
+        "se_dl": 0.079385,
+        "z_dl": 0.71315,
+        "p_dl": 0.47575295366703974,
+        "tau2": 0.016416,
+        "i2_pct": 61.271,
+        "cochran_q": 10.32814,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.02461,
+          "se_cr2": 0.16662,
+          "p_cr2": 0.8828800031785455
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.09827,
+          "se_cr2": 0.06406,
+          "p_cr2": 0.13003045071695563
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.00078,
+          "se_cr2": 0.05947,
+          "p_cr2": 0.9896054864103792
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.52557,
+          "se_cr2": 0.20153,
+          "p_cr2": 0.017289640544005183
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.20146,
+          "se_cr2": 0.1856,
+          "p_cr2": 0.2889660825926538
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000178,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 2.66186,
+      "mr_anderson_rubin_p": 0.8499312395010172,
+      "mr_ivw_p": 0.7435741886614149,
+      "ldsc_cis_enrichment_ratio": 11.2347,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0341,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.019052725359968138,
+      "enter_core_acat_omnibus_p": 0.019280150868354398,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "a735c47be27e31fcfa8aa2a58829b0381857b15aa3544371653713255833097d",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-003",
+      "bridge_title": "Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation",
+      "hypothesis_id": "HYP-EC-0003",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro62_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro62",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.03487,
+        "p_value": 0.24666666666666667,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro62_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro62",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000178,
+        "p_value": 0.47575295366703974,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro62_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro62",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.13685197826549053,
+        "p_value": 0.0047631813399920345,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

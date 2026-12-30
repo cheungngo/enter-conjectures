@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro15",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Simultaneous Human Sleep EEG-fMRI & Sleep-Deprivation Crossover Glymphatic Dynamics",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W2",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "decoupled_capstone": false,
+  "primary_metric_name": "glymphatic_sleep_and_crossover_acat_log10p",
+  "primary_metric_value": 0.168469,
+  "primary_p_value": 0.67847,
+  "focal_genes": [
+    "AQP4",
+    "TTR",
+    "KL",
+    "HCRTR2",
+    "PER2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro15",
+    "revision": "R2_v2.0.0",
+    "wave": "W2",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Simultaneous Human Sleep EEG-fMRI & Sleep-Deprivation Crossover Glymphatic Dynamics",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "glymphatic_sleep_and_crossover_acat_log10p",
+      "metric_value": 0.168469,
+      "p_value": 0.67847,
+      "sis_tier": "D",
+      "r1_json_sha256": "45b7758c06563a123129131d05780cf44b4530eeefa689dcf5d2b7350af1538d",
+      "n_r1_datasets": 3,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "glymphatic_sleep_and_crossover_acat_log10p",
+    "primary_metric_value": 0.168469,
+    "primary_p_value": 0.67847,
+    "sis_tier": "D",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "PRESERVED_HONEST_BASELINE_CONTROL",
+    "upgrade_note": "Preserved_2Cohort_Sleep_Null_Rescued_By_ENeuro55",
+    "focal_genes": [
+      "AQP4",
+      "TTR",
+      "KL",
+      "HCRTR2",
+      "PER2"
+    ],
+    "primary_neural_stream": "ds003768",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7L1U",
+      "pdb_b": "4S0V",
+      "n_ca": 180,
+      "seq_identity": 0.11666666666666667,
+      "rmsd_A": 16.185392160386254,
+      "tm_score": 0.18086643226076327,
+      "lddt": 0.22957594633445136,
+      "mean_bfactor_a": 65.16896755162242,
+      "mean_bfactor_b": 38.70638075313807
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "AQP4",
+        "TTR",
+        "KL",
+        "HCRTR2",
+        "PER2"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.2083,
+      "gtex_periph12_mean_log2tpm": 1.234,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.22652,
+      "twas_brain13_p": 0.0012530621635577566,
+      "cgr_acat_p": 0.004986035266689893,
+      "visium_observed_stat": -0.03595,
+      "visium_layer_perm_p": 0.21333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.039468,
+        "se_dl": 0.090242,
+        "z_dl": 0.437355,
+        "p_dl": 0.6618537776090592,
+        "tau2": 0.026792,
+        "i2_pct": 71.187,
+        "cochran_q": 13.88278,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.05068,
+          "se_cr2": 0.1346,
+          "p_cr2": 0.7073123800169201
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.00913,
+          "se_cr2": 0.06722,
+          "p_cr2": 0.8923827184896648
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 3,
+          "beta_cr2": 0.03724,
+          "se_cr2": 0.08061,
+          "p_cr2": 0.6446067025083584
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.47625,
+          "se_cr2": 0.21008,
+          "p_cr2": 0.03525622969881768
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.36899,
+          "se_cr2": 0.11877,
+          "p_cr2": 0.004967119255334982
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.001276,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 6.95235,
+      "mr_anderson_rubin_p": 0.3252762107674899,
+      "mr_ivw_p": 0.14838742328325732,
+      "ldsc_cis_enrichment_ratio": 5.8625,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0991,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0050122486542310265,
+      "enter_core_acat_omnibus_p": 0.004986035266689893,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "a0352c44f9c9e3412c0d4226d213c62e2c61a0329a814ed4251c906822c022af",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-002",
+      "bridge_title": "Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging",
+      "hypothesis_id": "HYP-EC-0002",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro15_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro15",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.03595,
+        "p_value": 0.21333333333333335,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro15_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro15",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.001276,
+        "p_value": 0.6618537776090592,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro15_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro15",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.18086643226076327,
+        "p_value": 0.0012530621635577566,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

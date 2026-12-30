@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro59",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "NYGC ALS/FTD Consortium (GSE153960), Motor EEG/fMRI & TDP-43 Fibril Structural Fragility (7KWZ vs 6N3C)",
+  "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+  "wave": "W8",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "gse153960_stmn2_unc13a_spearman_rho",
+  "primary_metric_value": 0.764706,
+  "primary_p_value": 1e-300,
+  "focal_genes": [
+    "STMN2",
+    "UNC13A",
+    "TARDBP",
+    "C9orf72",
+    "SIRT5"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro59",
+    "revision": "R2_v2.0.0",
+    "wave": "W8",
+    "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+    "series_title": "NYGC ALS/FTD Consortium (GSE153960), Motor EEG/fMRI & TDP-43 Fibril Structural Fragility (7KWZ vs 6N3C)",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "gse153960_stmn2_unc13a_spearman_rho",
+      "metric_value": 0.764706,
+      "p_value": 1.4322e-318,
+      "sis_tier": "A+",
+      "r1_json_sha256": "47b7c9199fe04629ce64262db4a8c71d6d4120734de6e382cbb037b7f20ea286",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 4,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "gse153960_stmn2_unc13a_spearman_rho",
+    "primary_metric_value": 0.764706,
+    "primary_p_value": 1e-300,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "NYGC_1659_ALS_FTD_STMN2_UNC13A_Verified",
+    "focal_genes": [
+      "STMN2",
+      "UNC13A",
+      "TARDBP",
+      "C9orf72",
+      "SIRT5"
+    ],
+    "primary_neural_stream": "ds004362",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7KWZ",
+      "pdb_b": "6N3C",
+      "n_ca": 32,
+      "seq_identity": 0.96875,
+      "rmsd_A": 7.378879998149983,
+      "tm_score": 0.06940918590209179,
+      "lddt": 0.5438144329896908,
+      "mean_bfactor_a": 95.34208633093525,
+      "mean_bfactor_b": 68.1815625
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "STMN2",
+        "UNC13A",
+        "TARDBP",
+        "C9orf72",
+        "SIRT5"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.8829,
+      "gtex_periph12_mean_log2tpm": 2.8923,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.53859,
+      "twas_brain13_p": 0.01113003382973795,
+      "cgr_acat_p": 0.01060011851010918,
+      "visium_observed_stat": 0.11447,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.03948,
+        "se_dl": 0.357251,
+        "z_dl": 0.110511,
+        "p_dl": 0.9120039513979843,
+        "tau2": 0.622528,
+        "i2_pct": 98.787,
+        "cochran_q": 329.89125,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.10359,
+          "se_cr2": 0.15235,
+          "p_cr2": 0.49806639459717295
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.82374,
+          "se_cr2": 0.02875,
+          "p_cr2": 7.680400488557907e-38
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.56801,
+          "se_cr2": 0.07921,
+          "p_cr2": 1.525432171860141e-11
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.07757,
+          "se_cr2": 0.18722,
+          "p_cr2": 0.6832834134234835
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.10792,
+          "se_cr2": 0.11776,
+          "p_cr2": 0.368963407084134
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.001474,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 4.25109,
+      "mr_anderson_rubin_p": 0.6427382566723436,
+      "mr_ivw_p": 0.38912873391119884,
+      "ldsc_cis_enrichment_ratio": 7.025,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.2671,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.013333333333333334,
+      "enter_core_acat_omnibus_p": 0.01060011851010918,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "f4113801bf985bde9059aa2198b6fbd7439334d2dbecebbfd4284afc4b3b0ca5",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-001",
+      "bridge_title": "Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)",
+      "hypothesis_id": "HYP-EC-0001",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro59_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro59",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.11447,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro59_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro59",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.001474,
+        "p_value": 0.9120039513979843,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro59_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro59",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.06940918590209179,
+        "p_value": 0.01113003382973795,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

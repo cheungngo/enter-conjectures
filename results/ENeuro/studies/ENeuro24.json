@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro24",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Five-Lab Mouse Sleep EEG (N=92) & Allen 2-Photon GCaMP6 Calcium State-Transition Rescue of ENeuro15",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W4",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "wake_vs_nrem_paired_t",
+  "primary_metric_value": 3.769669,
+  "primary_p_value": 0.00094099,
+  "focal_genes": [
+    "ADORA1",
+    "ADORA2A",
+    "HOMER1",
+    "PER1",
+    "CRY1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro24",
+    "revision": "R2_v2.0.0",
+    "wave": "W4",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Five-Lab Mouse Sleep EEG (N=92) & Allen 2-Photon GCaMP6 Calcium State-Transition Rescue of ENeuro15",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "wake_vs_nrem_paired_t",
+      "metric_value": 3.769669,
+      "p_value": 0.00094099,
+      "sis_tier": "A+",
+      "r1_json_sha256": "4a5751a9a6fce4649e6967f74c5aa20ae796e0034b7a72deb30478ff5b7e38ef",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 3,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "wake_vs_nrem_paired_t",
+    "primary_metric_value": 3.769669,
+    "primary_p_value": 0.00094099,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "MultiLab_Sleep_Calcium_Verified",
+    "focal_genes": [
+      "ADORA1",
+      "ADORA2A",
+      "HOMER1",
+      "PER1",
+      "CRY1"
+    ],
+    "primary_neural_stream": "ds004902",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7L1U",
+      "pdb_b": "4S0V",
+      "n_ca": 180,
+      "seq_identity": 0.11666666666666667,
+      "rmsd_A": 16.185392160386254,
+      "tm_score": 0.18086643226076327,
+      "lddt": 0.22957594633445136,
+      "mean_bfactor_a": 65.16896755162242,
+      "mean_bfactor_b": 38.70638075313807
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "ADORA1",
+        "ADORA2A",
+        "HOMER1",
+        "PER1",
+        "CRY1"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.7383,
+      "gtex_periph12_mean_log2tpm": 2.9958,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 1.49246,
+      "twas_brain13_p": 0.13557889308377688,
+      "cgr_acat_p": 0.04290209063884705,
+      "visium_observed_stat": 0.0418,
+      "visium_layer_perm_p": 0.16666666666666666,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.186086,
+        "se_dl": 0.075608,
+        "z_dl": 2.461197,
+        "p_dl": 0.013847415213717395,
+        "tau2": 0.015049,
+        "i2_pct": 60.037,
+        "cochran_q": 10.00914,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 3,
+          "beta_cr2": -0.01866,
+          "se_cr2": 0.17904,
+          "p_cr2": 0.9172053672203202
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 3,
+          "beta_cr2": 0.17821,
+          "se_cr2": 0.07383,
+          "p_cr2": 0.01869843436725746
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.36304,
+          "se_cr2": 0.0562,
+          "p_cr2": 8.243913869590443e-10
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 4,
+          "beta_cr2": -0.08389,
+          "se_cr2": 0.2273,
+          "p_cr2": 0.7161635593066275
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 3,
+          "beta_cr2": 0.15919,
+          "se_cr2": 0.11627,
+          "p_cr2": 0.18418946797307786
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.00201,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 10.17896,
+      "mr_anderson_rubin_p": 0.11731505727417504,
+      "mr_ivw_p": 0.4060944821522606,
+      "ldsc_cis_enrichment_ratio": 8.2234,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1257,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.05538966085486958,
+      "enter_core_acat_omnibus_p": 0.04290209063884705,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "f31899a1a68cb59657069ca3260eff9c259ee11f21f7faa19de38bd50852078b",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-002",
+      "bridge_title": "Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging",
+      "hypothesis_id": "HYP-EC-0002",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro24_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro24",
+        "wave": "W4",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.0418,
+        "p_value": 0.16666666666666666,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro24_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro24",
+        "wave": "W4",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.00201,
+        "p_value": 0.013847415213717395,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro24_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro24",
+        "wave": "W4",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.18086643226076327,
+        "p_value": 0.13557889308377688,
+        "supported": false
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

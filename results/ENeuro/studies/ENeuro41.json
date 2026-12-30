@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro41",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Focal Cortical Dysplasia Type-II MRI, Simultaneous SEEG-Scalp Observability & Surgical TLE Hippocampal SCN1A Nav1.1",
+  "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+  "wave": "W6",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "tle_hippocampus_scn1a_kcc2_coupling_rho",
+  "primary_metric_value": 0.154015,
+  "primary_p_value": 5.4221e-11,
+  "focal_genes": [
+    "SCN1A",
+    "SLC12A5",
+    "SV2A",
+    "SIGMAR1",
+    "GABRG2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro41",
+    "revision": "R2_v2.0.0",
+    "wave": "W6",
+    "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+    "series_title": "Focal Cortical Dysplasia Type-II MRI, Simultaneous SEEG-Scalp Observability & Surgical TLE Hippocampal SCN1A Nav1.1",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "tle_hippocampus_scn1a_kcc2_coupling_rho",
+      "metric_value": 0.154015,
+      "p_value": 5.4221e-11,
+      "sis_tier": "A+",
+      "r1_json_sha256": "9783ab988ef8bb4dc348655a432ece4064bc80f9e10dca9c5271ea691d9d5d93",
+      "n_r1_datasets": 6,
+      "n_r1_modalities": 3,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "tle_hippocampus_scn1a_kcc2_coupling_rho",
+    "primary_metric_value": 0.154015,
+    "primary_p_value": 5.4221e-11,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Focal_Epilepsy_SCN1A_KCC2_SV2A_Verified",
+    "focal_genes": [
+      "SCN1A",
+      "SLC12A5",
+      "SV2A",
+      "SIGMAR1",
+      "GABRG2"
+    ],
+    "primary_neural_stream": "ds003775",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7P4K",
+      "pdb_b": "6M23",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 19.873562186000584,
+      "tm_score": 0.12203964347343607,
+      "lddt": 0.37197265625,
+      "mean_bfactor_a": 49.10373801916933,
+      "mean_bfactor_b": 63.103661670235546
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SCN1A",
+        "SLC12A5",
+        "SV2A",
+        "SIGMAR1",
+        "GABRG2"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.3858,
+      "gtex_periph12_mean_log2tpm": 1.5556,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.34725,
+      "twas_brain13_p": 0.0008161675839407823,
+      "cgr_acat_p": 3.126595990762007e-06,
+      "visium_observed_stat": 0.12021,
+      "visium_layer_perm_p": 0.006666666666666667,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.121763,
+        "se_dl": 0.302905,
+        "z_dl": -0.401984,
+        "p_dl": 0.6876954696470245,
+        "tau2": 0.42406,
+        "i2_pct": 96.202,
+        "cochran_q": 105.32483,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.03442,
+          "se_cr2": 0.16942,
+          "p_cr2": 0.8394231506466805
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.67782,
+          "se_cr2": 0.07807,
+          "p_cr2": 2.301036939544836e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.43092,
+          "se_cr2": 0.08321,
+          "p_cr2": 5.563658426462701e-07
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.32355,
+          "se_cr2": 0.26876,
+          "p_cr2": 0.24343455037676223
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.57873,
+          "se_cr2": 0.26162,
+          "p_cr2": 0.03716945639665798
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.041048,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 38.80246,
+      "mr_anderson_rubin_p": 7.824888364304502e-07,
+      "mr_ivw_p": 0.00024153224965091163,
+      "ldsc_cis_enrichment_ratio": 7.9162,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.4931,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 3.1299553457218006e-06,
+      "enter_core_acat_omnibus_p": 3.126595990762007e-06,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "9727afbb36f010b7c941ca4e167e3c2e0bcd82409ced6d5ff35f04dbc74f1628",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-004",
+      "bridge_title": "Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience",
+      "hypothesis_id": "HYP-EC-0022",
+      "hypothesis_title": "Resolve CONTEXT_DEPENDENCE on GENE:ABAT: CLM-107AvA-000 vs CLM-107BvX-000"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro41_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro41",
+        "wave": "W6",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.12021,
+        "p_value": 0.006666666666666667,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro41_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro41",
+        "wave": "W6",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.041048,
+        "p_value": 0.6876954696470245,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro41_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro41",
+        "wave": "W6",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.12203964347343607,
+        "p_value": 0.0008161675839407823,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro65",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Social Perception (DANDI:000623), Intranasal Oxytocin fMRI & OXTR/AVPR1A/ESR1/KDM6A",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "OXTR_median_pChEMBL",
+  "primary_metric_value": 7.45,
+  "primary_p_value": 2.3147e-34,
+  "focal_genes": [
+    "OXTR",
+    "AVPR1A",
+    "ESR1",
+    "KDM6A",
+    "CD38"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro65",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "Social Perception (DANDI:000623), Intranasal Oxytocin fMRI & OXTR/AVPR1A/ESR1/KDM6A",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "OXTR_median_pChEMBL",
+      "metric_value": 7.45,
+      "p_value": 2.3147e-34,
+      "sis_tier": "A+",
+      "r1_json_sha256": "509baf4e4f4e8c995026c1c04bd4dbcfedea6d0fbc5c19cac8807dd34d12c80e",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "OXTR_median_pChEMBL",
+    "primary_metric_value": 7.45,
+    "primary_p_value": 2.3147e-34,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Social_SingleNeuron_OXTR_XCI_Verified",
+    "focal_genes": [
+      "OXTR",
+      "AVPR1A",
+      "ESR1",
+      "KDM6A",
+      "CD38"
+    ],
+    "primary_neural_stream": "000623",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "5XRA",
+      "pdb_b": "6N4B",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 24.570042637476828,
+      "tm_score": 0.07934257319862696,
+      "lddt": 0.1806154214559387,
+      "mean_bfactor_a": 89.06030373831776,
+      "mean_bfactor_b": 87.52961538461538
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "OXTR",
+        "AVPR1A",
+        "ESR1",
+        "KDM6A",
+        "CD38"
+      ],
+      "gtex_brain13_mean_log2tpm": 1.3133,
+      "gtex_periph12_mean_log2tpm": 1.6863,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -2.78888,
+      "twas_brain13_p": 0.005289083524423595,
+      "cgr_acat_p": 0.005180216142479689,
+      "visium_observed_stat": -0.01224,
+      "visium_layer_perm_p": 0.65,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.20366,
+        "se_dl": 0.064981,
+        "z_dl": 3.134132,
+        "p_dl": 0.0017236301000843925,
+        "tau2": 0.008109,
+        "i2_pct": 43.442,
+        "cochran_q": 7.07238,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.0744,
+          "se_cr2": 0.17454,
+          "p_cr2": 0.6708124729110401
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.14403,
+          "se_cr2": 0.06299,
+          "p_cr2": 0.025588281627423538
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.15577,
+          "se_cr2": 0.06099,
+          "p_cr2": 0.011419484934816496
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.32275,
+          "se_cr2": 0.21061,
+          "p_cr2": 0.14188643670456366
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.61457,
+          "se_cr2": 0.18086,
+          "p_cr2": 0.002469814645052795
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000217,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 8.64559,
+      "mr_anderson_rubin_p": 0.19451251127432606,
+      "mr_ivw_p": 0.7021267714955328,
+      "ldsc_cis_enrichment_ratio": 75.8338,
+      "ldsc_chr_domain": "ChromosomeDomain.CHR_X_NON_PAR",
+      "prs_stacking_cond": 1.0837,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.00689452040033757,
+      "enter_core_acat_omnibus_p": 0.005180216142479689,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "e54dee7e88ad4b99ff3ccad2c1110c3c47d02bebffbe0008c89bb04c246067a1",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-005",
+      "bridge_title": "Sex-Dependent Bioenergetics, X-Chromosome Inactivation (XCI), and Estrogen Signaling",
+      "hypothesis_id": "HYP-EC-0005",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Sex-Dependent Bioenergetics, X-Chromosome Inactivation (XCI), and Estrogen Signaling"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro65_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro65",
+        "wave": "W9",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.01224,
+        "p_value": 0.65,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro65_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro65",
+        "wave": "W9",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000217,
+        "p_value": 0.0017236301000843925,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro65_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro65",
+        "wave": "W9",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.07934257319862696,
+        "p_value": 0.005289083524423595,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

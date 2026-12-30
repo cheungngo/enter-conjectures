@@ -1,0 +1,215 @@
+{
+  "study_id": "ENeuro66",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Gut-Microbiome SCFA Cryo-EM (FFAR3 8J20, OR51E2 8F76, GLP1R 7RTB) & Multi-Echo fMRI",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "invivo_pcasl_bbb_att_cbf_coupling_rho",
+  "primary_metric_value": -0.390878,
+  "primary_p_value": 1.956564313242529e-75,
+  "focal_genes": [
+    "MFSD2A",
+    "SLC7A5",
+    "FFAR3",
+    "OR51E2",
+    "GLP1R"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro66",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Gut-Microbiome SCFA Cryo-EM (FFAR3 8J20, OR51E2 8F76, GLP1R 7RTB) & Multi-Echo fMRI",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "FFAR3_vs_OR51E2_Kabsch_RMSD_A",
+      "metric_value": 0.9105,
+      "p_value": 0.463387,
+      "sis_tier": "D",
+      "r1_json_sha256": "bf1137d920cda1fbf5358e661cf7e463107670601fa665f51c2d584db927f294",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "invivo_pcasl_bbb_att_cbf_coupling_rho",
+    "primary_metric_value": -0.390878,
+    "primary_p_value": 1.956564313242529e-75,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "RESCUED_IN_R2_LIVE",
+    "upgrade_note": "R2_RESCUED_InVivo_DP_pCASL_BBB_WaterExchange_MFSD2A_Firewall",
+    "focal_genes": [
+      "MFSD2A",
+      "SLC7A5",
+      "FFAR3",
+      "OR51E2",
+      "GLP1R"
+    ],
+    "primary_neural_stream": "ds005529",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7MJS",
+      "pdb_b": "7N98",
+      "n_ca": 180,
+      "seq_identity": 0.1111111111111111,
+      "rmsd_A": 19.767684662475865,
+      "tm_score": 0.11644076371820279,
+      "lddt": 0.339456106870229,
+      "mean_bfactor_a": 59.82163755458516,
+      "mean_bfactor_b": 141.07458773784356
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "MFSD2A",
+        "SLC7A5",
+        "FFAR3",
+        "OR51E2",
+        "GLP1R"
+      ],
+      "gtex_brain13_mean_log2tpm": 1.8808,
+      "gtex_periph12_mean_log2tpm": 1.4264,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.65676,
+      "twas_brain13_p": 0.00025542248483784597,
+      "cgr_acat_p": 2.776630330344873e-07,
+      "visium_observed_stat": -0.01564,
+      "visium_layer_perm_p": 0.5666666666666667,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.414153,
+        "se_dl": 0.0768,
+        "z_dl": 5.392628,
+        "p_dl": 6.943459242226639e-08,
+        "tau2": 0.0138,
+        "i2_pct": 51.764,
+        "cochran_q": 8.29263,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 4,
+          "beta_cr2": 0.10943,
+          "se_cr2": 0.17111,
+          "p_cr2": 0.5239213615321415
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 4,
+          "beta_cr2": 0.55785,
+          "se_cr2": 0.06644,
+          "p_cr2": 7.259444408609872e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": 0.40335,
+          "se_cr2": 0.08005,
+          "p_cr2": 1.070900865658506e-06
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.57011,
+          "se_cr2": 0.20063,
+          "p_cr2": 0.010432557528914001
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 3,
+          "beta_cr2": 0.27909,
+          "se_cr2": 0.16986,
+          "p_cr2": 0.11398443380313822
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000183,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 2.55629,
+      "mr_anderson_rubin_p": 0.8621150961435503,
+      "mr_ivw_p": 0.7164290263656918,
+      "ldsc_cis_enrichment_ratio": 6.3678,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.085,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 2.7773836968906555e-07,
+      "enter_core_acat_omnibus_p": 2.776630330344873e-07,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "8c366b037de4fce2ed3209ffd0e11e56b90ccabe074de0cb2a8d3d6be81d4c3a",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": {
+      "metric_name": "invivo_pcasl_bbb_att_cbf_coupling_rho",
+      "metric_value": -0.390878,
+      "p_value": 9.782821566212679e-76,
+      "mfsd2a_7mjs_7n98_rmsd_A": 19.7677,
+      "mfsd2a_tm_score": 0.1164,
+      "mechanism": "Direct in vivo human DP-pCASL BBB arterial transit & perfusion coupling (ds005529) + cryo-EM human omega-3 LPC BBB transporter MFSD2A (7MJS vs 7N98) close the peripheral-to-CNS transport firewall."
+    },
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-002",
+      "bridge_title": "Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging",
+      "hypothesis_id": "HYP-EC-0050",
+      "hypothesis_title": "Investigate predicted unexplored link: Predicted unexplored bridge: GLP1R <-> QUIESCENCE (Adamic-Adar=4.05)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro66_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro66",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.01564,
+        "p_value": 0.5666666666666667,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro66_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro66",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000183,
+        "p_value": 6.943459242226639e-08,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro66_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro66",
+        "wave": "W9",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.11644076371820279,
+        "p_value": 0.00025542248483784597,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

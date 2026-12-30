@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro23",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "7T Sub-Millimeter Laminar VASO CBV vs ME-GRE BOLD & Static Z-Map Cortical Layer Coupling",
+  "domain_id": "ND04_Laminar_Multimodal_Observability",
+  "wave": "W4",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "vaso_laminar_acat_neglog10p",
+  "primary_metric_value": 10.968885,
+  "primary_p_value": 1.0743e-11,
+  "focal_genes": [
+    "CUX2",
+    "RORB",
+    "PCP4",
+    "FEZF2",
+    "MBP"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro23",
+    "revision": "R2_v2.0.0",
+    "wave": "W4",
+    "domain_id": "ND04_Laminar_Multimodal_Observability",
+    "series_title": "7T Sub-Millimeter Laminar VASO CBV vs ME-GRE BOLD & Static Z-Map Cortical Layer Coupling",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "vaso_laminar_acat_neglog10p",
+      "metric_value": 10.968885,
+      "p_value": 1.0743e-11,
+      "sis_tier": "A+",
+      "r1_json_sha256": "24fad1f39278c92688e3d949a1b5962878ba5a135bcb001497d3838699db3f83",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "vaso_laminar_acat_neglog10p",
+    "primary_metric_value": 10.968885,
+    "primary_p_value": 1.0743e-11,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "7T_Laminar_VASO_CBV_Verified",
+    "focal_genes": [
+      "CUX2",
+      "RORB",
+      "PCP4",
+      "FEZF2",
+      "MBP"
+    ],
+    "primary_neural_stream": "ds004873",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7OCA",
+      "pdb_b": "8SS6",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.6656416112631107,
+      "tm_score": 0.9834197027585359,
+      "lddt": 0.9574106879244169,
+      "mean_bfactor_a": 30.600472541507028,
+      "mean_bfactor_b": 89.69742299794662
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "CUX2",
+        "RORB",
+        "PCP4",
+        "FEZF2",
+        "MBP"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.3539,
+      "gtex_periph12_mean_log2tpm": 1.144,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 5.56096,
+      "twas_brain13_p": 2.682931700239451e-08,
+      "cgr_acat_p": 1.0674199396644451e-07,
+      "visium_observed_stat": -0.19544,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.039187,
+        "se_dl": 0.182264,
+        "z_dl": -0.215002,
+        "p_dl": 0.8297654614475,
+        "tau2": 0.149909,
+        "i2_pct": 95.663,
+        "cochran_q": 92.23484,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.0155,
+          "se_cr2": 0.0606,
+          "p_cr2": 0.7987036727284363
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.56521,
+          "se_cr2": 0.0649,
+          "p_cr2": 2.0667041734092094e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.19686,
+          "se_cr2": 0.06041,
+          "p_cr2": 0.0013225057237241536
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.68009,
+          "se_cr2": 0.2132,
+          "p_cr2": 0.004821919512524075
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.00312,
+          "se_cr2": 0.18124,
+          "p_cr2": 0.9864337515574687
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.03073,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 34.6732,
+      "mr_anderson_rubin_p": 4.985488584101037e-06,
+      "mr_ivw_p": 5.022674984364955e-06,
+      "ldsc_cis_enrichment_ratio": 5.5686,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0841,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 1.0731726800957804e-07,
+      "enter_core_acat_omnibus_p": 1.0674199396644451e-07,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "495f92c898577650f1dbd9c00f0f1ab990c541a5a0e69512ecec2c61c5ef8662",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-008",
+      "bridge_title": "Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap",
+      "hypothesis_id": "HYP-EC-0008",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro23_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro23",
+        "wave": "W4",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.19544,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro23_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro23",
+        "wave": "W4",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.03073,
+        "p_value": 0.8297654614475,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro23_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro23",
+        "wave": "W4",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9834197027585359,
+        "p_value": 2.682931700239451e-08,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

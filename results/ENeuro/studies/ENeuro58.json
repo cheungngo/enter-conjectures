@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro58",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Genotyped APOE/CLU/PICALM PEARL-Neuro EEG+fMRI, Human AD Cohorts & Gamma-Secretase-APP (6IYC)",
+  "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+  "wave": "W8",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "gse48350_apoe_trem2_spearman_rho",
+  "primary_metric_value": 0.408506,
+  "primary_p_value": 1.3529e-11,
+  "focal_genes": [
+    "APOE",
+    "TREM2",
+    "CLU",
+    "PICALM",
+    "APP"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro58",
+    "revision": "R2_v2.0.0",
+    "wave": "W8",
+    "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+    "series_title": "Genotyped APOE/CLU/PICALM PEARL-Neuro EEG+fMRI, Human AD Cohorts & Gamma-Secretase-APP (6IYC)",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "gse48350_apoe_trem2_spearman_rho",
+      "metric_value": 0.408506,
+      "p_value": 1.3529e-11,
+      "sis_tier": "A+",
+      "r1_json_sha256": "324470cab3d324b33ee10b69f366c7223d6be9d207bfa615ed94b55740185a24",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 3,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "gse48350_apoe_trem2_spearman_rho",
+    "primary_metric_value": 0.408506,
+    "primary_p_value": 1.3529e-11,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "PEARL_Neuro_APOE_TREM2_SHIELD028_Verified",
+    "focal_genes": [
+      "APOE",
+      "TREM2",
+      "CLU",
+      "PICALM",
+      "APP"
+    ],
+    "primary_neural_stream": "ds004796",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "5O3L",
+      "pdb_b": "7NRQ",
+      "n_ca": 73,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.7007987084109066,
+      "tm_score": 0.9501238853577938,
+      "lddt": 0.9074585635359116,
+      "mean_bfactor_a": 0.0,
+      "mean_bfactor_b": 9.735584415584412
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "APOE",
+        "TREM2",
+        "CLU",
+        "PICALM",
+        "APP"
+      ],
+      "gtex_brain13_mean_log2tpm": 7.4041,
+      "gtex_periph12_mean_log2tpm": 5.7081,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 5.8123,
+      "twas_brain13_p": 6.1618484815154164e-09,
+      "cgr_acat_p": 2.4647392668557065e-08,
+      "visium_observed_stat": 0.02747,
+      "visium_layer_perm_p": 0.43333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.113221,
+        "se_dl": 0.11321,
+        "z_dl": 1.000099,
+        "p_dl": 0.3172627086217831,
+        "tau2": 0.04426,
+        "i2_pct": 80.497,
+        "cochran_q": 20.50984,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.01159,
+          "se_cr2": 0.17718,
+          "p_cr2": 0.9479948229170643
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.40056,
+          "se_cr2": 0.05185,
+          "p_cr2": 1.0791540856790603e-10
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.09828,
+          "se_cr2": 0.07629,
+          "p_cr2": 0.19922366307982914
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.38041,
+          "se_cr2": 0.29555,
+          "p_cr2": 0.21350974691822963
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.08678,
+          "se_cr2": 0.13593,
+          "p_cr2": 0.5295037604916641
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.001934,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 9.18922,
+      "mr_anderson_rubin_p": 0.16321299500686864,
+      "mr_ivw_p": 0.23039140585354678,
+      "ldsc_cis_enrichment_ratio": 6.3916,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0124,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 2.4647393926061666e-08,
+      "enter_core_acat_omnibus_p": 2.4647392668557065e-08,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "8556c9dfe2e3270772997a858145adf6c3877c78f1384391e0d7ef375a4776fd",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-009",
+      "bridge_title": "LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation",
+      "hypothesis_id": "HYP-EC-0009",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro58_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro58",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.02747,
+        "p_value": 0.43333333333333335,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro58_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro58",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.001934,
+        "p_value": 0.3172627086217831,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro58_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro58",
+        "wave": "W8",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9501238853577938,
+        "p_value": 6.1618484815154164e-09,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

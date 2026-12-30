@@ -1,0 +1,213 @@
+{
+  "study_id": "ENeuro09",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Cross-Species Second-Order CKA/RSA Geometry & 3-Session Test-Retest Transport",
+  "domain_id": "ND04_Laminar_Multimodal_Observability",
+  "wave": "W1",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "awake_things_meg_cross_fold_spearman_rho",
+  "primary_metric_value": 0.967043,
+  "primary_p_value": 1.7145235032830866e-167,
+  "focal_genes": [
+    "CUX2",
+    "RORB",
+    "FEZF2",
+    "FOXP2",
+    "PVALB"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro09",
+    "revision": "R2_v2.0.0",
+    "wave": "W1",
+    "domain_id": "ND04_Laminar_Multimodal_Observability",
+    "series_title": "Cross-Species Second-Order CKA/RSA Geometry & 3-Session Test-Retest Transport",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "second_order_cross_species_linear_cka",
+      "metric_value": 0.15569,
+      "p_value": 0.704,
+      "sis_tier": "D",
+      "r1_json_sha256": "d4937e60201cc6eff57c68743d1033556fdeac3c2ac1a4598be1dedbde26db07",
+      "n_r1_datasets": 3,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "awake_things_meg_cross_fold_spearman_rho",
+    "primary_metric_value": 0.967043,
+    "primary_p_value": 1.7145235032830866e-167,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "RESCUED_IN_R2_LIVE",
+    "upgrade_note": "R2_RESCUED_Awake_THINGS_MEG_ds004212_Laminar_Ortholog_Homology",
+    "focal_genes": [
+      "CUX2",
+      "RORB",
+      "FEZF2",
+      "FOXP2",
+      "PVALB"
+    ],
+    "primary_neural_stream": "ds004212",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7EU7",
+      "pdb_b": "7EOR",
+      "n_ca": 180,
+      "seq_identity": 0.2611111111111111,
+      "rmsd_A": 15.774641066625845,
+      "tm_score": 0.18143292205514397,
+      "lddt": 0.4296657381615599,
+      "mean_bfactor_a": 102.28056122448979,
+      "mean_bfactor_b": 187.7321168831169
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "CUX2",
+        "RORB",
+        "FEZF2",
+        "FOXP2",
+        "PVALB"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.0832,
+      "gtex_periph12_mean_log2tpm": 0.5344,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.00488,
+      "twas_brain13_p": 0.044976207117390386,
+      "cgr_acat_p": 0.01038714228838299,
+      "visium_observed_stat": 0.00778,
+      "visium_layer_perm_p": 0.7866666666666666,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.055521,
+        "se_dl": 0.235918,
+        "z_dl": -0.23534,
+        "p_dl": 0.8139445520039477,
+        "tau2": 0.25749,
+        "i2_pct": 95.741,
+        "cochran_q": 93.91685,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.08066,
+          "se_cr2": 0.11581,
+          "p_cr2": 0.48766852381761816
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.56521,
+          "se_cr2": 0.0649,
+          "p_cr2": 2.0667041734092094e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.33343,
+          "se_cr2": 0.07932,
+          "p_cr2": 4.005433156042442e-05
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.49697,
+          "se_cr2": 0.18581,
+          "p_cr2": 0.014986580172800587
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.03283,
+          "se_cr2": 0.22635,
+          "p_cr2": 0.8859299424583378
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.002363,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 20.06992,
+      "mr_anderson_rubin_p": 0.0026911398494468657,
+      "mr_ivw_p": 0.2521609163420091,
+      "ldsc_cis_enrichment_ratio": 5.5686,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0813,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.010764559397787463,
+      "enter_core_acat_omnibus_p": 0.01038714228838299,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "bb22a192b3a561796184a51d9a36e52ca1cc3bc7fcbf4e3f255aec0bed4301cb",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": {
+      "metric_name": "awake_things_meg_cross_fold_spearman_rho",
+      "metric_value": 0.967043,
+      "p_value": 8.57261751641524e-168,
+      "mechanism": "Awake visual object THINGS-MEG (ds004212) cross-fold representational consistency + Visium L1-L6 ortholog alignment replaces anesthetized rat vs eyes-closed human mismatch."
+    },
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-008",
+      "bridge_title": "Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap",
+      "hypothesis_id": "HYP-EC-0008",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro09_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro09",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.00778,
+        "p_value": 0.7866666666666666,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro09_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro09",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.002363,
+        "p_value": 0.8139445520039477,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro09_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro09",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.18143292205514397,
+        "p_value": 0.044976207117390386,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

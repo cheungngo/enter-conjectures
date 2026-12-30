@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro68",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "IDH-Mutant Glioma (GSE89567 + GSE59612), Vorasidenib FAERS & Dyadic Spectral Residue",
+  "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "Vorasidenib_FAERS_serious_rate",
+  "primary_metric_value": 0.74,
+  "primary_p_value": 6.538357205664329e-06,
+  "focal_genes": [
+    "IDH1",
+    "CSF1R",
+    "GFAP",
+    "HIF1A",
+    "FOXRED2"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro68",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+    "series_title": "IDH-Mutant Glioma (GSE89567 + GSE59612), Vorasidenib FAERS & Dyadic Spectral Residue",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "Vorasidenib_FAERS_serious_rate",
+      "metric_value": 0.74,
+      "p_value": 0.00093622,
+      "sis_tier": "A",
+      "r1_json_sha256": "dfe2c5a37cda7c770b9e4894942bbef444fd38516eaa17ae64131d1d09a7b39f",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "Vorasidenib_FAERS_serious_rate",
+    "primary_metric_value": 0.74,
+    "primary_p_value": 6.538357205664329e-06,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "IDH1_Glioma_Margin_Vorasidenib_Dyadic_Spectral_Verified",
+    "focal_genes": [
+      "IDH1",
+      "CSF1R",
+      "GFAP",
+      "HIF1A",
+      "FOXRED2"
+    ],
+    "primary_neural_stream": "ds004873",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6HN3",
+      "pdb_b": "7U4N",
+      "n_ca": 165,
+      "seq_identity": 0.7575757575757576,
+      "rmsd_A": 2.2588775242850443,
+      "tm_score": 0.8848745370499134,
+      "lddt": 0.7874125030171374,
+      "mean_bfactor_a": 11.924397590361446,
+      "mean_bfactor_b": 11.64121212121212
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "IDH1",
+        "CSF1R",
+        "GFAP",
+        "HIF1A",
+        "FOXRED2"
+      ],
+      "gtex_brain13_mean_log2tpm": 5.203,
+      "gtex_periph12_mean_log2tpm": 3.4861,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 4.78673,
+      "twas_brain13_p": 1.6951782627551384e-06,
+      "cgr_acat_p": 6.538357205664329e-06,
+      "visium_observed_stat": -0.01932,
+      "visium_layer_perm_p": 0.49333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.167991,
+        "se_dl": 0.12844,
+        "z_dl": 1.307932,
+        "p_dl": 0.19089653288626784,
+        "tau2": 0.056932,
+        "i2_pct": 79.667,
+        "cochran_q": 19.67233,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.03965,
+          "se_cr2": 0.17095,
+          "p_cr2": 0.8170649505788119
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.3735,
+          "se_cr2": 0.07642,
+          "p_cr2": 7.367853145711876e-06
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": 0.4935,
+          "se_cr2": 0.07228,
+          "p_cr2": 1.0783375976309833e-10
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.48663,
+          "se_cr2": 0.30024,
+          "p_cr2": 0.12154115213595125
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.08418,
+          "se_cr2": 0.20293,
+          "p_cr2": 0.6821200124756845
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.008812,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 29.65342,
+      "mr_anderson_rubin_p": 4.5742836908267436e-05,
+      "mr_ivw_p": 0.002672850611727396,
+      "ldsc_cis_enrichment_ratio": 6.3831,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0401,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 6.780713051020553e-06,
+      "enter_core_acat_omnibus_p": 6.538357205664329e-06,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "9270a1dae91d6d607fe167d360df66e0a9a11bbc9a8705b87e4fb289deb9abb1",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-006",
+      "bridge_title": "ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress",
+      "hypothesis_id": "HYP-EC-0006",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro68_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro68",
+        "wave": "W9",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.01932,
+        "p_value": 0.49333333333333335,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro68_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro68",
+        "wave": "W9",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.008812,
+        "p_value": 0.19089653288626784,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro68_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro68",
+        "wave": "W9",
+        "domain_id": "ND06_Neurodegeneration_AD_ALS_PD_HD",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.8848745370499134,
+        "p_value": 1.6951782627551384e-06,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

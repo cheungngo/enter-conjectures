@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro04",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Within-Participant Intracranial iEEG-to-fMRI Laminar Nullspace Calibration",
+  "domain_id": "ND04_Laminar_Multimodal_Observability",
+  "wave": "W1",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "r2_unified_11pkg_acat_fmri_invisible_modes_rescued_by_ieeg",
+  "primary_metric_value": 2.80572,
+  "primary_p_value": 0.002781298848342295,
+  "focal_genes": [
+    "CUX2",
+    "RORB",
+    "FEZF2",
+    "TLE4",
+    "SYN1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro04",
+    "revision": "R2_v2.0.0",
+    "wave": "W1",
+    "domain_id": "ND04_Laminar_Multimodal_Observability",
+    "series_title": "Within-Participant Intracranial iEEG-to-fMRI Laminar Nullspace Calibration",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "fmri_invisible_modes_rescued_by_ieeg",
+      "metric_value": 5.0,
+      "p_value": 0.468478,
+      "sis_tier": "A+",
+      "r1_json_sha256": "bc23b8f4077c8a44d7bed7fbce0642bbf3aee109983a2812fb3619d00d278674",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "r2_unified_11pkg_acat_fmri_invisible_modes_rescued_by_ieeg",
+    "primary_metric_value": 2.80572,
+    "primary_p_value": 0.002781298848342295,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "HARMONIZED_WAVE1_3_SCHEMA_AND_VISIUM_UPGRADE",
+    "upgrade_note": "R2_Omnibus_Laminar_Nullspace_Upgrade",
+    "focal_genes": [
+      "CUX2",
+      "RORB",
+      "FEZF2",
+      "TLE4",
+      "SYN1"
+    ],
+    "primary_neural_stream": "ds003688",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7OCA",
+      "pdb_b": "8SS6",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.6656416112631107,
+      "tm_score": 0.9834197027585359,
+      "lddt": 0.9574106879244169,
+      "mean_bfactor_a": 30.600472541507028,
+      "mean_bfactor_b": 89.69742299794662
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "CUX2",
+        "RORB",
+        "FEZF2",
+        "TLE4",
+        "SYN1"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.2104,
+      "gtex_periph12_mean_log2tpm": 1.0934,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.80572,
+      "twas_brain13_p": 0.005020436395829412,
+      "cgr_acat_p": 0.002781298848342295,
+      "visium_observed_stat": 0.00645,
+      "visium_layer_perm_p": 0.7933333333333333,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.011938,
+        "se_dl": 0.220128,
+        "z_dl": 0.05423,
+        "p_dl": 0.956751566373142,
+        "tau2": 0.224154,
+        "i2_pct": 95.776,
+        "cochran_q": 94.70801,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.01696,
+          "se_cr2": 0.10111,
+          "p_cr2": 0.8670950470497882
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.56521,
+          "se_cr2": 0.0649,
+          "p_cr2": 2.0667041734092094e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.34699,
+          "se_cr2": 0.07088,
+          "p_cr2": 2.057594340979264e-06
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.17453,
+          "se_cr2": 0.19508,
+          "p_cr2": 0.3821542199849801
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.00613,
+          "se_cr2": 0.19496,
+          "p_cr2": 0.9751689629076726
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.003389,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 23.01993,
+      "mr_anderson_rubin_p": 0.000789831835184315,
+      "mr_ivw_p": 0.8327794407201281,
+      "ldsc_cis_enrichment_ratio": 5.5686,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1579,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.00315932734073726,
+      "enter_core_acat_omnibus_p": 0.002781298848342295,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "31d7bc212fb5b643d8debe25e4964666971db6575c1f367b4bab1eaa5750b7a9",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-020",
+      "bridge_title": "Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)",
+      "hypothesis_id": "HYP-EC-0020",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro04_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro04",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.00645,
+        "p_value": 0.7933333333333333,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro04_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro04",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.003389,
+        "p_value": 0.956751566373142,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro04_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro04",
+        "wave": "W1",
+        "domain_id": "ND04_Laminar_Multimodal_Observability",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9834197027585359,
+        "p_value": 0.005020436395829412,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

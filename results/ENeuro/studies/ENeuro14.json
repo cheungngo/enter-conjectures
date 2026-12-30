@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro14",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Developmental CCEP Ages 4-51, ccPAS TMS-EEG Plasticity & HUP SEEG Hankel Echo Tomography",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W2",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "kcc2_serca2_and_perturbation_acat_log10p",
+  "primary_metric_value": 3.645078,
+  "primary_p_value": 7.219124322674436e-06,
+  "focal_genes": [
+    "SLC12A5",
+    "ATP2A2",
+    "WNK1",
+    "STK39",
+    "CAMK2A"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro14",
+    "revision": "R2_v2.0.0",
+    "wave": "W2",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "Developmental CCEP Ages 4-51, ccPAS TMS-EEG Plasticity & HUP SEEG Hankel Echo Tomography",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "kcc2_serca2_and_perturbation_acat_log10p",
+      "metric_value": 3.645078,
+      "p_value": 0.00022642,
+      "sis_tier": "A+",
+      "r1_json_sha256": "d07b1392d1e0ad0619e3ecc7e4e15a750b8cb733fcd1293fac30f3064be1527d",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "kcc2_serca2_and_perturbation_acat_log10p",
+    "primary_metric_value": 3.645078,
+    "primary_p_value": 7.219124322674436e-06,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Developmental_CCEP_Plasticity_Verified",
+    "focal_genes": [
+      "SLC12A5",
+      "ATP2A2",
+      "WNK1",
+      "STK39",
+      "CAMK2A"
+    ],
+    "primary_neural_stream": "ds005505",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7P4K",
+      "pdb_b": "6M23",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 19.873562186000584,
+      "tm_score": 0.12203964347343607,
+      "lddt": 0.37197265625,
+      "mean_bfactor_a": 49.10373801916933,
+      "mean_bfactor_b": 63.103661670235546
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SLC12A5",
+        "ATP2A2",
+        "WNK1",
+        "STK39",
+        "CAMK2A"
+      ],
+      "gtex_brain13_mean_log2tpm": 5.6301,
+      "gtex_periph12_mean_log2tpm": 3.1699,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 4.77402,
+      "twas_brain13_p": 1.8058050826812114e-06,
+      "cgr_acat_p": 7.219124322674436e-06,
+      "visium_observed_stat": 0.1712,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.003206,
+        "se_dl": 0.328278,
+        "z_dl": 0.009767,
+        "p_dl": 0.9922073398097205,
+        "tau2": 0.520916,
+        "i2_pct": 97.828,
+        "cochran_q": 184.12881,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.02796,
+          "se_cr2": 0.12542,
+          "p_cr2": 0.8240509395616809
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.80055,
+          "se_cr2": 0.04271,
+          "p_cr2": 1.842536696355689e-27
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.54101,
+          "se_cr2": 0.11107,
+          "p_cr2": 2.301885655642981e-06
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.14676,
+          "se_cr2": 0.17039,
+          "p_cr2": 0.39981866511506237
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.38795,
+          "se_cr2": 0.1783,
+          "p_cr2": 0.040091860105335664
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.01882,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 17.70407,
+      "mr_anderson_rubin_p": 0.007015887295189363,
+      "mr_ivw_p": 0.3267705054841966,
+      "ldsc_cis_enrichment_ratio": 6.7112,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.7415,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 7.2232203307248455e-06,
+      "enter_core_acat_omnibus_p": 7.219124322674436e-06,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "8d7bf65197f02e03003dab5ceb1c43aa55cf971dfb8e73062ca03ffb08002f28",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-004",
+      "bridge_title": "Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience",
+      "hypothesis_id": "HYP-EC-0023",
+      "hypothesis_title": "Resolve CONTEXT_DEPENDENCE on GENE:ATP2A2: CLM-084DvT-000 vs CLM-CONN02vD-000"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro14_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro14",
+        "wave": "W2",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.1712,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro14_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro14",
+        "wave": "W2",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.01882,
+        "p_value": 0.9922073398097205,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro14_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro14",
+        "wave": "W2",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.12203964347343607,
+        "p_value": 1.8058050826812114e-06,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

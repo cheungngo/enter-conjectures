@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro16",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Affective Biotype Deconvolution Resolving ENeuro03 Tier B via MADRS/Zung fMRI, EEG-fMRI & REV002A/B",
+  "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+  "wave": "W2",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "antagonistic_biotype_oas1_vs_ltp_abs_rho",
+  "primary_metric_value": 0.642857,
+  "primary_p_value": 0.001123130804624859,
+  "focal_genes": [
+    "OAS1",
+    "RNASEL",
+    "ISG15",
+    "IFNAR2",
+    "STAT1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro16",
+    "revision": "R2_v2.0.0",
+    "wave": "W2",
+    "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+    "series_title": "Affective Biotype Deconvolution Resolving ENeuro03 Tier B via MADRS/Zung fMRI, EEG-fMRI & REV002A/B",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "antagonistic_biotype_oas1_vs_ltp_abs_rho",
+      "metric_value": 0.642857,
+      "p_value": 0.031879,
+      "sis_tier": "A+",
+      "r1_json_sha256": "713a6e20876e48d5900d565c071772c1f1714fc9fc3a78d977e53d7a010ebaf2",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 5
+    },
+    "primary_metric_name": "antagonistic_biotype_oas1_vs_ltp_abs_rho",
+    "primary_metric_value": 0.642857,
+    "primary_p_value": 0.001123130804624859,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Antagonistic_Interferon_LTP_Biotype_Verified",
+    "focal_genes": [
+      "OAS1",
+      "RNASEL",
+      "ISG15",
+      "IFNAR2",
+      "STAT1"
+    ],
+    "primary_neural_stream": "ds005237",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "8G94",
+      "pdb_b": "7Y27",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.234981890718363,
+      "tm_score": 0.13685197826549053,
+      "lddt": 0.28391190198366395,
+      "mean_bfactor_a": 69.98017804154303,
+      "mean_bfactor_b": 97.33846153846154
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "OAS1",
+        "RNASEL",
+        "ISG15",
+        "IFNAR2",
+        "STAT1"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.9537,
+      "gtex_periph12_mean_log2tpm": 3.7711,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -3.63235,
+      "twas_brain13_p": 0.0002808480830785012,
+      "cgr_acat_p": 0.001123130804624859,
+      "visium_observed_stat": -0.00756,
+      "visium_layer_perm_p": 0.8033333333333333,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.015976,
+        "se_dl": 0.054101,
+        "z_dl": -0.295293,
+        "p_dl": 0.7677702146274297,
+        "tau2": 0.003985,
+        "i2_pct": 28.193,
+        "cochran_q": 5.57046,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.01074,
+          "se_cr2": 0.16366,
+          "p_cr2": 0.9477816838442625
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.09827,
+          "se_cr2": 0.06406,
+          "p_cr2": 0.13003045071695563
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.02159,
+          "se_cr2": 0.0591,
+          "p_cr2": 0.7152550663924643
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.37744,
+          "se_cr2": 0.19664,
+          "p_cr2": 0.0700721958256831
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.0134,
+          "se_cr2": 0.17689,
+          "p_cr2": 0.9402672175401994
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000203,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 10.37481,
+      "mr_anderson_rubin_p": 0.10972958778618007,
+      "mr_ivw_p": 0.6453928006292051,
+      "ldsc_cis_enrichment_ratio": 11.2347,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0834,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0011233923323140048,
+      "enter_core_acat_omnibus_p": 0.001123130804624859,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "12b09901df849857691e5ff1373a47fd9a40e391018f74d7605eb0845dbe1a3d",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-003",
+      "bridge_title": "Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation",
+      "hypothesis_id": "HYP-EC-0003",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Innate Immunity, OAS-RNase L-RTCB RNA Repair, and Neuro-Systemic Inflammation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro16_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro16",
+        "wave": "W2",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.00756,
+        "p_value": 0.8033333333333333,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro16_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro16",
+        "wave": "W2",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000203,
+        "p_value": 0.7677702146274297,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro16_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro16",
+        "wave": "W2",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.13685197826549053,
+        "p_value": 0.0002808480830785012,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

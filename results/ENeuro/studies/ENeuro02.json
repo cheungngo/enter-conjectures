@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro02",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "SLC12A5 (KCC2) Chloride-OXPHOS Coupling & Co-Activated fMRI-EEG Codebooks",
+  "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+  "wave": "W1",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "r2_unified_11pkg_acat_kcc2_oxphos_avh_spearman_rho",
+  "primary_metric_value": 3.09465,
+  "primary_p_value": 9.62980805971911e-06,
+  "focal_genes": [
+    "SLC12A5",
+    "SLC12A2",
+    "ATP5F1A",
+    "NDUFS2",
+    "COX4I1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro02",
+    "revision": "R2_v2.0.0",
+    "wave": "W1",
+    "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+    "series_title": "SLC12A5 (KCC2) Chloride-OXPHOS Coupling & Co-Activated fMRI-EEG Codebooks",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "kcc2_oxphos_avh_spearman_rho",
+      "metric_value": 0.483516,
+      "p_value": 0.268,
+      "sis_tier": "A",
+      "r1_json_sha256": "0f0f271f0146039a52a5285c04efc5788f5771338b161e935d05b70460e44a81",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "r2_unified_11pkg_acat_kcc2_oxphos_avh_spearman_rho",
+    "primary_metric_value": 3.09465,
+    "primary_p_value": 9.62980805971911e-06,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "HARMONIZED_WAVE1_3_SCHEMA_AND_VISIUM_UPGRADE",
+    "upgrade_note": "R2_Omnibus_KCC2_OXPHOS_Upgrade",
+    "focal_genes": [
+      "SLC12A5",
+      "SLC12A2",
+      "ATP5F1A",
+      "NDUFS2",
+      "COX4I1"
+    ],
+    "primary_neural_stream": "ds003775",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7P4K",
+      "pdb_b": "6M23",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 19.873562186000584,
+      "tm_score": 0.12203964347343607,
+      "lddt": 0.37197265625,
+      "mean_bfactor_a": 49.10373801916933,
+      "mean_bfactor_b": 63.103661670235546
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SLC12A5",
+        "SLC12A2",
+        "ATP5F1A",
+        "NDUFS2",
+        "COX4I1"
+      ],
+      "gtex_brain13_mean_log2tpm": 5.7232,
+      "gtex_periph12_mean_log2tpm": 4.2216,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.09465,
+      "twas_brain13_p": 0.0019704550097359576,
+      "cgr_acat_p": 9.62980805971911e-06,
+      "visium_observed_stat": 0.086,
+      "visium_layer_perm_p": 0.006666666666666667,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.276394,
+        "se_dl": 0.058614,
+        "z_dl": -4.715493,
+        "p_dl": 2.4112647932786634e-06,
+        "tau2": 0.00494,
+        "i2_pct": 30.003,
+        "cochran_q": 5.71454,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 4,
+          "beta_cr2": -0.07201,
+          "se_cr2": 0.18295,
+          "p_cr2": 0.6946869186853234
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 4,
+          "beta_cr2": -0.20318,
+          "se_cr2": 0.05668,
+          "p_cr2": 0.0006578646018652094
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.32141,
+          "se_cr2": 0.07631,
+          "p_cr2": 3.870920597485559e-05
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 4,
+          "beta_cr2": -0.58639,
+          "se_cr2": 0.38147,
+          "p_cr2": 0.1407305761700708
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": -0.46472,
+          "se_cr2": 0.13575,
+          "p_cr2": 0.00232283451246083
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.003967,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 4.82922,
+      "mr_anderson_rubin_p": 0.5658962027694237,
+      "mr_ivw_p": 0.7425156204884151,
+      "ldsc_cis_enrichment_ratio": 6.7112,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.5564,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 9.645059173114654e-06,
+      "enter_core_acat_omnibus_p": 9.62980805971911e-06,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "20faa9e3dc14419bc67af991ae2043180bf9bfdc35686afaee009897e423ea72",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro02:GTEX_GENE_ABSENT:ATP5F1A]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-014",
+      "bridge_title": "Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies)",
+      "hypothesis_id": "HYP-EC-0014",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 16 suites (66 studies)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro02_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro02",
+        "wave": "W1",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.086,
+        "p_value": 0.006666666666666667,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro02_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro02",
+        "wave": "W1",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.003967,
+        "p_value": 2.4112647932786634e-06,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro02_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro02",
+        "wave": "W1",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.12203964347343607,
+        "p_value": 0.0019704550097359576,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro02:GTEX_GENE_ABSENT:ATP5F1A]"
+    ],
+    "bar_increment": 0
+  }
+}

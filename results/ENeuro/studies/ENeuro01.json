@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro01",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Pan-Psychiatric Cortical SST / PVALB / GPX4 fMRI Token-Shift Atlas",
+  "domain_id": "ND01_Cortical_Interneuron_Spatial",
+  "wave": "W1",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "r2_unified_11pkg_acat_moran_rho_PVALB",
+  "primary_metric_value": 3.76063,
+  "primary_p_value": 0.0006414487605005123,
+  "focal_genes": [
+    "PVALB",
+    "SST",
+    "VIP",
+    "GPX4",
+    "GAD1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro01",
+    "revision": "R2_v2.0.0",
+    "wave": "W1",
+    "domain_id": "ND01_Cortical_Interneuron_Spatial",
+    "series_title": "Pan-Psychiatric Cortical SST / PVALB / GPX4 fMRI Token-Shift Atlas",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "moran_rho_PVALB",
+      "metric_value": -0.521978,
+      "p_value": 0.066,
+      "sis_tier": "A",
+      "r1_json_sha256": "35090c9c29d8b24f7406bdd8a55c307faa61103e66e82399b5524daa8b875777",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "r2_unified_11pkg_acat_moran_rho_PVALB",
+    "primary_metric_value": 3.76063,
+    "primary_p_value": 0.0006414487605005123,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "HARMONIZED_WAVE1_3_SCHEMA_AND_VISIUM_UPGRADE",
+    "upgrade_note": "R2_Omnibus_Visium3639_Laminar_Upgrade",
+    "focal_genes": [
+      "PVALB",
+      "SST",
+      "VIP",
+      "GPX4",
+      "GAD1"
+    ],
+    "primary_neural_stream": "ds000030",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6HN3",
+      "pdb_b": "7U4N",
+      "n_ca": 165,
+      "seq_identity": 0.7575757575757576,
+      "rmsd_A": 2.2588775242850443,
+      "tm_score": 0.8848745370499134,
+      "lddt": 0.7874125030171374,
+      "mean_bfactor_a": 11.924397590361446,
+      "mean_bfactor_b": 11.64121212121212
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "PVALB",
+        "SST",
+        "VIP",
+        "GPX4",
+        "GAD1"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.7905,
+      "gtex_periph12_mean_log2tpm": 2.5249,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.76063,
+      "twas_brain13_p": 0.0001694844853374988,
+      "cgr_acat_p": 0.0006414487605005123,
+      "visium_observed_stat": 0.15432,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.240863,
+        "se_dl": 0.193325,
+        "z_dl": -1.245898,
+        "p_dl": 0.21280192492961392,
+        "tau2": 0.171013,
+        "i2_pct": 93.196,
+        "cochran_q": 58.79222,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.2146,
+          "se_cr2": 0.11848,
+          "p_cr2": 0.07304318412475316
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.16023,
+          "se_cr2": 0.06965,
+          "p_cr2": 0.024740693706326637
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.76118,
+          "se_cr2": 0.10019,
+          "p_cr2": 1.2541815926700389e-12
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.32585,
+          "se_cr2": 0.15712,
+          "p_cr2": 0.05193382706132389
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.06494,
+          "se_cr2": 0.16636,
+          "p_cr2": 0.6998815082618514
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.002506,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 13.83978,
+      "mr_anderson_rubin_p": 0.03147800894305328,
+      "mr_ivw_p": 0.016576054378567965,
+      "ldsc_cis_enrichment_ratio": 6.7513,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1498,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0006779379413499952,
+      "enter_core_acat_omnibus_p": 0.0006414487605005123,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "e28b62ba8ef0dc7b93fa51ed4a3d4c78910186f681d050ce90419599207642f2",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-004",
+      "bridge_title": "Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience",
+      "hypothesis_id": "HYP-EC-0004",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro01_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro01",
+        "wave": "W1",
+        "domain_id": "ND01_Cortical_Interneuron_Spatial",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.15432,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro01_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro01",
+        "wave": "W1",
+        "domain_id": "ND01_Cortical_Interneuron_Spatial",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.002506,
+        "p_value": 0.21280192492961392,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro01_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro01",
+        "wave": "W1",
+        "domain_id": "ND01_Cortical_Interneuron_Spatial",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.8848745370499134,
+        "p_value": 0.0001694844853374988,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

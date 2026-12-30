@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro52",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Half-Century Unified 52-Study Pan-Species Neural-Molecular Master Atlas, 7-Wave LOWO-CV & TRACE 3.0 8/8 Replay",
+  "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+  "wave": "W7",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": true,
+  "primary_metric_name": "seven_wave_lowo_cv_auroc",
+  "primary_metric_value": 0.646465,
+  "primary_p_value": 6.2643e-07,
+  "focal_genes": [
+    "ATP5F1A",
+    "FOXRED2",
+    "TXNDC16",
+    "OAS1",
+    "SRL"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro52",
+    "revision": "R2_v2.0.0",
+    "wave": "W7",
+    "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+    "series_title": "Half-Century Unified 52-Study Pan-Species Neural-Molecular Master Atlas, 7-Wave LOWO-CV & TRACE 3.0 8/8 Replay",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "seven_wave_lowo_cv_auroc",
+      "metric_value": 0.646465,
+      "p_value": 6.2643e-07,
+      "sis_tier": "A+",
+      "r1_json_sha256": "b7a2eb01a743d4c92ae12e8d4eed485e4f6bf7319870ebb55daca076a0438999",
+      "n_r1_datasets": 5,
+      "n_r1_modalities": 16,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "seven_wave_lowo_cv_auroc",
+    "primary_metric_value": 0.646465,
+    "primary_p_value": 6.2643e-07,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Half_Century_52Study_Synthesis_Verified",
+    "focal_genes": [
+      "ATP5F1A",
+      "FOXRED2",
+      "TXNDC16",
+      "OAS1",
+      "SRL"
+    ],
+    "primary_neural_stream": "ds000030",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6VXI",
+      "pdb_b": "6ETI",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.8934553605235013,
+      "tm_score": 0.9721462955681988,
+      "lddt": 0.9088430851063829,
+      "mean_bfactor_a": 55.966095406360424,
+      "mean_bfactor_b": 61.01003533568905
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "ATP5F1A",
+        "FOXRED2",
+        "TXNDC16",
+        "OAS1",
+        "SRL"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.1173,
+      "gtex_periph12_mean_log2tpm": 2.4931,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -1.98762,
+      "twas_brain13_p": 0.04685369684506442,
+      "cgr_acat_p": 0.44246470848202246,
+      "visium_observed_stat": 0.01427,
+      "visium_layer_perm_p": 0.6333333333333333,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.055008,
+        "se_dl": 0.122595,
+        "z_dl": -0.448694,
+        "p_dl": 0.6536526053651182,
+        "tau2": 0.056512,
+        "i2_pct": 86.906,
+        "cochran_q": 30.54875,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 4,
+          "beta_cr2": 0.06932,
+          "se_cr2": 0.18044,
+          "p_cr2": 0.7016249305423274
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 4,
+          "beta_cr2": 0.2816,
+          "se_cr2": 0.05305,
+          "p_cr2": 1.52792760775773e-06
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": 0.00423,
+          "se_cr2": 0.05448,
+          "p_cr2": 0.9381642428820564
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 4,
+          "beta_cr2": -0.49197,
+          "se_cr2": 0.21165,
+          "p_cr2": 0.0313374463725562
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 2,
+          "beta_cr2": -0.37384,
+          "se_cr2": 0.16869,
+          "p_cr2": 0.036850475135718014
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000465,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 1.79317,
+      "mr_anderson_rubin_p": 0.9377045756140909,
+      "mr_ivw_p": 0.9352960276705421,
+      "ldsc_cis_enrichment_ratio": 6.8822,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1418,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.18741478738025769,
+      "enter_core_acat_omnibus_p": 0.44246470848202246,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "94346269a1522ebe81ee3ee95960f5e0096f9c280d3091869375707f429e6c59",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro52:GTEX_GENE_ABSENT:ATP5F1A]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-006",
+      "bridge_title": "ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress",
+      "hypothesis_id": "HYP-EC-0006",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: ER Protein Quality Control, FOXRED2/TXNDC16, and 6-BrTrp Metabolic Stress"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro52_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro52",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.01427,
+        "p_value": 0.6333333333333333,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro52_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro52",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000465,
+        "p_value": 0.6536526053651182,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro52_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro52",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9721462955681988,
+        "p_value": 0.04685369684506442,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro52:GTEX_GENE_ABSENT:ATP5F1A]"
+    ],
+    "bar_increment": 0
+  }
+}

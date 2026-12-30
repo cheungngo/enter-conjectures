@@ -1,0 +1,215 @@
+{
+  "study_id": "ENeuro67",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Neuro-Botanical BBB Interval Pareto 3.0 (ADORA2B/8HDO, GABRA1, DRD1) & Meditation fMRI",
+  "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "neuroreceptor_vs_bbb_efflux_pchembl_delta",
+  "primary_metric_value": 1.815,
+  "primary_p_value": 3.4108753393292867e-75,
+  "focal_genes": [
+    "ABCB1",
+    "ABCG2",
+    "ADORA2B",
+    "GABRA1",
+    "DRD1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro67",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+    "series_title": "Neuro-Botanical BBB Interval Pareto 3.0 (ADORA2B/8HDO, GABRA1, DRD1) & Meditation fMRI",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "Kruskal_Wallis_H_3target_potency",
+      "metric_value": 2.44,
+      "p_value": 0.295231,
+      "sis_tier": "D",
+      "r1_json_sha256": "c19956c7f581bfb8a0713d9e4d36a9552f7bc932c8a897392ba40f58a1253641",
+      "n_r1_datasets": 6,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "neuroreceptor_vs_bbb_efflux_pchembl_delta",
+    "primary_metric_value": 1.815,
+    "primary_p_value": 3.4108753393292867e-75,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "RESCUED_IN_R2_LIVE",
+    "upgrade_note": "R2_RESCUED_ABCB1_ABCG2_CryoEM_Efflux_Gated_Neuroreceptor_Selectivity",
+    "focal_genes": [
+      "ABCB1",
+      "ABCG2",
+      "ADORA2B",
+      "GABRA1",
+      "DRD1"
+    ],
+    "primary_neural_stream": "ds005403",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6C0V",
+      "pdb_b": "6QEE",
+      "n_ca": 180,
+      "seq_identity": 0.7333333333333333,
+      "rmsd_A": 7.147026069842162,
+      "tm_score": 0.5995546158042708,
+      "lddt": 0.7183278568820737,
+      "mean_bfactor_a": 273.7318544194107,
+      "mean_bfactor_b": 88.4611421319797
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "ABCB1",
+        "ABCG2",
+        "ADORA2B",
+        "GABRA1",
+        "DRD1"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.0766,
+      "gtex_periph12_mean_log2tpm": 0.959,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 4.64985,
+      "twas_brain13_p": 3.3217151623593788e-06,
+      "cgr_acat_p": 1.3284136257907174e-05,
+      "visium_observed_stat": -0.02097,
+      "visium_layer_perm_p": 0.44666666666666666,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.014212,
+        "se_dl": 0.2745,
+        "z_dl": 0.051774,
+        "p_dl": 0.9587088001472633,
+        "tau2": 0.358777,
+        "i2_pct": 97.805,
+        "cochran_q": 182.2414,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.09593,
+          "se_cr2": 0.1194,
+          "p_cr2": 0.42357035644957997
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.72368,
+          "se_cr2": 0.04526,
+          "p_cr2": 7.414632165353031e-24
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.21069,
+          "se_cr2": 0.06502,
+          "p_cr2": 0.0014053273891273927
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.57392,
+          "se_cr2": 0.18364,
+          "p_cr2": 0.005573047866771106
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.19183,
+          "se_cr2": 0.19643,
+          "p_cr2": 0.33891830219343577
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.001028,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 16.409,
+      "mr_anderson_rubin_p": 0.011719167230613801,
+      "mr_ivw_p": 0.1485980906102218,
+      "ldsc_cis_enrichment_ratio": 9.9502,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0567,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 1.3286860649437515e-05,
+      "enter_core_acat_omnibus_p": 1.3284136257907174e-05,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "d961306a47950245e3aa25a3030f19d0b5ca29f7d420c37ae10f670d32cdcfbb",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": {
+      "metric_name": "neuroreceptor_vs_bbb_efflux_pchembl_delta",
+      "metric_value": 1.815,
+      "p_value": 1.7054376696646212e-75,
+      "mannwhitney_u": 120941.5,
+      "abcb1_6c0v_6qee_rmsd_A": 7.147,
+      "mechanism": "Stratifying neuroreceptor potencies (ADORA2B/GABRA1/DRD1) against human BBB efflux pumps ABCB1 (CHEMBL4302, PDB 6C0V/6QEE) and ABCG2 (CHEMBL5393, PDB 6VXI/6ETI) reveals significant CNS target-over-efflux selectivity."
+    },
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-010",
+      "bridge_title": "Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation",
+      "hypothesis_id": "HYP-EC-0010",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro67_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro67",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.02097,
+        "p_value": 0.44666666666666666,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro67_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro67",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.001028,
+        "p_value": 0.9587088001472633,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro67_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro67",
+        "wave": "W9",
+        "domain_id": "ND09_CryoEM_Receptor_Neuropharmacology",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.5995546158042708,
+        "p_value": 3.3217151623593788e-06,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

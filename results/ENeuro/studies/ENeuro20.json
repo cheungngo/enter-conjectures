@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro20",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Lifespan Simultaneous human/eeg + behavior/continuous Pupillometry + ECG Deadlines x LC SLC6A2/ADRA2A & SARM1",
+  "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+  "wave": "W3",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "lc_slc6a2_adra2a_sarm1_and_lifespan_tri_modal_score",
+  "primary_metric_value": 0.565934,
+  "primary_p_value": 0.085987,
+  "focal_genes": [
+    "SLC6A2",
+    "ADRA2A",
+    "SARM1",
+    "NMNAT2",
+    "LMNA"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro20",
+    "revision": "R2_v2.0.0",
+    "wave": "W3",
+    "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+    "series_title": "Lifespan Simultaneous human/eeg + behavior/continuous Pupillometry + ECG Deadlines x LC SLC6A2/ADRA2A & SARM1",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "lc_slc6a2_adra2a_sarm1_and_lifespan_tri_modal_score",
+      "metric_value": 0.565934,
+      "p_value": 0.085987,
+      "sis_tier": "B",
+      "r1_json_sha256": "c7b7ad12317558b450c0995dcaddf44df20aa641db46759f31d04072b4241686",
+      "n_r1_datasets": 2,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "lc_slc6a2_adra2a_sarm1_and_lifespan_tri_modal_score",
+    "primary_metric_value": 0.565934,
+    "primary_p_value": 0.085987,
+    "sis_tier": "B",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "PRESERVED_HONEST_BASELINE_CONTROL",
+    "upgrade_note": "Preserved_TriModal_LC_Baseline_Rescued_By_ENeuro56",
+    "focal_genes": [
+      "SLC6A2",
+      "ADRA2A",
+      "SARM1",
+      "NMNAT2",
+      "LMNA"
+    ],
+    "primary_neural_stream": "ds001242",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "5I6X",
+      "pdb_b": "7LIA",
+      "n_ca": 180,
+      "seq_identity": 0.10555555555555556,
+      "rmsd_A": 23.802361145654857,
+      "tm_score": 0.09853229535349291,
+      "lddt": 0.4389279437609842,
+      "mean_bfactor_a": 138.24737132352942,
+      "mean_bfactor_b": 25.74708719851577
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SLC6A2",
+        "ADRA2A",
+        "SARM1",
+        "NMNAT2",
+        "LMNA"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.564,
+      "gtex_periph12_mean_log2tpm": 2.303,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 0.42419,
+      "twas_brain13_p": 0.6714301214943208,
+      "cgr_acat_p": 9.054477420380968e-07,
+      "visium_observed_stat": 0.0,
+      "visium_layer_perm_p": 0.999999,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.197002,
+        "se_dl": 0.038058,
+        "z_dl": -5.176316,
+        "p_dl": 2.2631043836061596e-07,
+        "tau2": 0.000502,
+        "i2_pct": 5.785,
+        "cochran_q": 4.2456,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.02047,
+          "se_cr2": 0.11728,
+          "p_cr2": 0.861811444154273
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.1734,
+          "se_cr2": 0.04963,
+          "p_cr2": 0.0008763763642148703
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.25897,
+          "se_cr2": 0.06141,
+          "p_cr2": 3.789384998756774e-05
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.28948,
+          "se_cr2": 0.20836,
+          "p_cr2": 0.18079698514187983
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.33935,
+          "se_cr2": 0.194,
+          "p_cr2": 0.09358506183781796
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000164,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 3.36696,
+      "mr_anderson_rubin_p": 0.7615774323326494,
+      "mr_ivw_p": 0.5699133279033748,
+      "ldsc_cis_enrichment_ratio": null,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1731,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 9.052417534424638e-07,
+      "enter_core_acat_omnibus_p": 9.054477420380968e-07,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "73d8f672d505bfc7fa5f77afbab86338072d16e6d41eb10d8a0e0ade9dc078c6",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro20:LDSC_CIS_BG_NONPOSITIVE]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-002",
+      "bridge_title": "Bioenergetic & Mitochondrial Translation Resilience Across Brain, Heart, and Aging",
+      "hypothesis_id": "HYP-EC-0052",
+      "hypothesis_title": "Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> SARM1 (Adamic-Adar=3.92)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro20_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro20",
+        "wave": "W3",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.0,
+        "p_value": 0.999999,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro20_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro20",
+        "wave": "W3",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000164,
+        "p_value": 2.2631043836061596e-07,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro20_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro20",
+        "wave": "W3",
+        "domain_id": "ND02_Chloride_Bioenergetics_OXPHOS",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.09853229535349291,
+        "p_value": 0.6714301214943208,
+        "supported": false
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro20:LDSC_CIS_BG_NONPOSITIVE]"
+    ],
+    "bar_increment": 0
+  }
+}

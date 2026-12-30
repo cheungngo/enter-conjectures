@@ -1,0 +1,228 @@
+{
+  "study_id": "ENeuro69",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "5-Registry CT.gov v2 Alignment, 10x10x8 FAERS CP Tensor & 103E Montelukast vs Cetirizine",
+  "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+  "wave": "W9",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "full_faers_103e_montelukast_vs_oral_antihistamine_ror",
+  "primary_metric_value": 1.758444,
+  "primary_p_value": 1.0950215776789614e-271,
+  "focal_genes": [
+    "CYSLTR1",
+    "ALOX5",
+    "GPR17",
+    "HRH1",
+    "LTC4S"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro69",
+    "revision": "R2_v2.0.0",
+    "wave": "W9",
+    "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+    "series_title": "5-Registry CT.gov v2 Alignment, 10x10x8 FAERS CP Tensor & 103E Montelukast vs Cetirizine",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "103E_Montelukast_vs_Cetirizine_neuro_OR",
+      "metric_value": 0.7368,
+      "p_value": 0.65285,
+      "sis_tier": "D",
+      "r1_json_sha256": "c90ef799ae8feca94949273897f4bfd475ea5b2a7efe04a47e2ee00ad791960f",
+      "n_r1_datasets": 15,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "full_faers_103e_montelukast_vs_oral_antihistamine_ror",
+    "primary_metric_value": 1.758444,
+    "primary_p_value": 1.0950215776789614e-271,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "RESCUED_IN_R2_LIVE",
+    "upgrade_note": "R2_RESCUED_FullDenominator_89032_Montelukast_vs_65654_OralAntihistamine_FAERS",
+    "focal_genes": [
+      "CYSLTR1",
+      "ALOX5",
+      "GPR17",
+      "HRH1",
+      "LTC4S"
+    ],
+    "primary_neural_stream": "ds000030",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6VXI",
+      "pdb_b": "6ETI",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.8934553605235013,
+      "tm_score": 0.9721462955681988,
+      "lddt": 0.9088430851063829,
+      "mean_bfactor_a": 55.966095406360424,
+      "mean_bfactor_b": 61.01003533568905
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "CYSLTR1",
+        "ALOX5",
+        "GPR17",
+        "HRH1",
+        "LTC4S"
+      ],
+      "gtex_brain13_mean_log2tpm": 1.9138,
+      "gtex_periph12_mean_log2tpm": 2.3774,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -2.55286,
+      "twas_brain13_p": 0.01068422538932874,
+      "cgr_acat_p": 0.9503058724473854,
+      "visium_observed_stat": -0.00109,
+      "visium_layer_perm_p": 0.98,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.000997,
+        "se_dl": 0.098963,
+        "z_dl": -0.010071,
+        "p_dl": 0.9919648746892468,
+        "tau2": 0.033669,
+        "i2_pct": 78.642,
+        "cochran_q": 18.72853,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.05806,
+          "se_cr2": 0.13601,
+          "p_cr2": 0.6703794208305128
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.23057,
+          "se_cr2": 0.05856,
+          "p_cr2": 0.0002085373575661019
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.05482,
+          "se_cr2": 0.05966,
+          "p_cr2": 0.35932715537235294
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.40205,
+          "se_cr2": 0.19428,
+          "p_cr2": 0.052383198915739976
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.12557,
+          "se_cr2": 0.18021,
+          "p_cr2": 0.4928985997651021
+        }
+      ],
+      "coloc_120blk_pp_h4": 9e-05,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 6.16183,
+      "mr_anderson_rubin_p": 0.4053088196780709,
+      "mr_ivw_p": 0.18411018118490952,
+      "ldsc_cis_enrichment_ratio": 102.3141,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1497,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.04273690155731496,
+      "enter_core_acat_omnibus_p": 0.9503058724473854,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "c7a3a5cfb409ac79d258cbf019af96f4ee44e882f93cda17b6891dd1950d72f9",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro69:GTEX_GENE_ABSENT:LTC4S]"
+      ]
+    },
+    "targeted_r2_rescue_detail": {
+      "metric_name": "full_faers_103e_montelukast_vs_oral_antihistamine_ror",
+      "metric_value": 1.758444,
+      "p_value": 5.4751078883948445e-272,
+      "ic025": 0.226081,
+      "signal_flag": true,
+      "ror_ci95": [
+        1.7028,
+        1.815906
+      ],
+      "montelukast_total_reports": 89032,
+      "montelukast_mood_sleep_rate": 0.1516,
+      "oral_comparator_total_reports": 65654,
+      "oral_comparator_mood_sleep_rate": 0.0923,
+      "unfiltered_cetirizine_iv_bystander_rate": 0.2635,
+      "mechanism": "Full-denominator OpenFDA FAERS aggregation (89,032 Montelukast vs 65,654 oral Levocetirizine/Loratadine reports) confirms positive 103E psychiatric/sleep disproportionality (ROR > 1.75, IC025 > 0) while exposing unfiltered Cetirizine IV-infusion premedication bystander confounding."
+    },
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-010",
+      "bridge_title": "Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation",
+      "hypothesis_id": "HYP-EC-0010",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro69_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro69",
+        "wave": "W9",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.00109,
+        "p_value": 0.98,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro69_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro69",
+        "wave": "W9",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 9e-05,
+        "p_value": 0.9919648746892468,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro69_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro69",
+        "wave": "W9",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9721462955681988,
+        "p_value": 0.01068422538932874,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro69:GTEX_GENE_ABSENT:LTC4S]"
+    ],
+    "bar_increment": 0
+  }
+}

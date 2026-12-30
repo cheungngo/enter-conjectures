@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro34",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Cross-Ancestry East-Asian Shanghai 7T Mandarin Speech & ChineseEEG Transport x 5-Ancestry CAT(0) LD Curvature",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W5",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": false,
+  "primary_metric_name": "eas_eur_7t_representation_cka",
+  "primary_metric_value": 0.662714,
+  "primary_p_value": 0.01013322133449682,
+  "focal_genes": [
+    "FOXP2",
+    "CYP2D6",
+    "ALDH2",
+    "APOE",
+    "OAS1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro34",
+    "revision": "R2_v2.0.0",
+    "wave": "W5",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "Cross-Ancestry East-Asian Shanghai 7T Mandarin Speech & ChineseEEG Transport x 5-Ancestry CAT(0) LD Curvature",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "eas_eur_7t_representation_cka",
+      "metric_value": 0.662714,
+      "p_value": 0.026,
+      "sis_tier": "A",
+      "r1_json_sha256": "2880321ac8bfa303318040bdf41289f1763a3347a19769af2d968d6ee221c6c4",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 2
+    },
+    "primary_metric_name": "eas_eur_7t_representation_cka",
+    "primary_metric_value": 0.662714,
+    "primary_p_value": 0.01013322133449682,
+    "sis_tier": "A",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "CrossAncestry_EAS_EUR_7T_Speech_Verified",
+    "focal_genes": [
+      "FOXP2",
+      "CYP2D6",
+      "ALDH2",
+      "APOE",
+      "OAS1"
+    ],
+    "primary_neural_stream": "ds004884",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "8G94",
+      "pdb_b": "7Y27",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.234981890718363,
+      "tm_score": 0.13685197826549053,
+      "lddt": 0.28391190198366395,
+      "mean_bfactor_a": 69.98017804154303,
+      "mean_bfactor_b": 97.33846153846154
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "FOXP2",
+        "CYP2D6",
+        "ALDH2",
+        "APOE",
+        "OAS1"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.904,
+      "gtex_periph12_mean_log2tpm": 3.5561,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 1.62681,
+      "twas_brain13_p": 0.1037780654696824,
+      "cgr_acat_p": 0.01013322133449682,
+      "visium_observed_stat": -0.03419,
+      "visium_layer_perm_p": 0.22,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.125331,
+        "se_dl": 0.153987,
+        "z_dl": 0.813907,
+        "p_dl": 0.41569844756230323,
+        "tau2": 0.099294,
+        "i2_pct": 90.599,
+        "cochran_q": 42.54827,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.03848,
+          "se_cr2": 0.17573,
+          "p_cr2": 0.8271230123970268
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.4619,
+          "se_cr2": 0.06093,
+          "p_cr2": 1.929181732695987e-10
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.10265,
+          "se_cr2": 0.06314,
+          "p_cr2": 0.10558508260198955
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.14325,
+          "se_cr2": 0.16978,
+          "p_cr2": 0.4093228421607402
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.05232,
+          "se_cr2": 0.19438,
+          "p_cr2": 0.7902009559425374
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.001127,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 20.1288,
+      "mr_anderson_rubin_p": 0.002626913878279279,
+      "mr_ivw_p": 0.35855570959791705,
+      "ldsc_cis_enrichment_ratio": 8.6048,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.0256,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.010507655513117116,
+      "enter_core_acat_omnibus_p": 0.01013322133449682,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "b3bc6855a76adb5b64973ba53b2213c4e321752d1a8c5e6901ebf78583f54b4c",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-009",
+      "bridge_title": "LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation",
+      "hypothesis_id": "HYP-EC-0009",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro34_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro34",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.03419,
+        "p_value": 0.22,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro34_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro34",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.001127,
+        "p_value": 0.41569844756230323,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro34_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro34",
+        "wave": "W5",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.13685197826549053,
+        "p_value": 0.1037780654696824,
+        "supported": false
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

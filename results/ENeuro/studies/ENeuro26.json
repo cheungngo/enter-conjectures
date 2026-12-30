@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro26",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "SFARI Multi-Paradigm 64-ch Autism EEG (N=136) & Post-Mortem Microexon Synaptic Pruning Fragility",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W4",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A",
+  "certified_finding_tier": "A",
+  "decoupled_capstone": false,
+  "primary_metric_name": "sfari_gse28521_microexon_acat_neglog10p",
+  "primary_metric_value": 2.033024,
+  "primary_p_value": 0.009268,
+  "focal_genes": [
+    "SHANK3",
+    "NRXN1",
+    "NLGN3",
+    "SRRM4",
+    "RBFOX1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro26",
+    "revision": "R2_v2.0.0",
+    "wave": "W4",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "SFARI Multi-Paradigm 64-ch Autism EEG (N=136) & Post-Mortem Microexon Synaptic Pruning Fragility",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "sfari_gse28521_microexon_acat_neglog10p",
+      "metric_value": 2.033024,
+      "p_value": 0.009268,
+      "sis_tier": "A",
+      "r1_json_sha256": "969ff3a49fbca016acda7c3b785892ff0c78f64bceea610bd2579dc41fcd8946",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "sfari_gse28521_microexon_acat_neglog10p",
+    "primary_metric_value": 2.033024,
+    "primary_p_value": 0.009268,
+    "sis_tier": "A",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "SFARI_Autism_Microexon_Verified",
+    "focal_genes": [
+      "SHANK3",
+      "NRXN1",
+      "NLGN3",
+      "SRRM4",
+      "RBFOX1"
+    ],
+    "primary_neural_stream": "ds005505",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7OCA",
+      "pdb_b": "8SS6",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.6656416112631107,
+      "tm_score": 0.9834197027585359,
+      "lddt": 0.9574106879244169,
+      "mean_bfactor_a": 30.600472541507028,
+      "mean_bfactor_b": 89.69742299794662
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "SHANK3",
+        "NRXN1",
+        "NLGN3",
+        "SRRM4",
+        "RBFOX1"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.2174,
+      "gtex_periph12_mean_log2tpm": 1.4448,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.8827,
+      "twas_brain13_p": 0.003942832152593443,
+      "cgr_acat_p": 0.011152941123899297,
+      "visium_observed_stat": 0.05111,
+      "visium_layer_perm_p": 0.09333333333333334,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": -0.28838,
+        "se_dl": 0.113185,
+        "z_dl": -2.547871,
+        "p_dl": 0.010838257074214657,
+        "tau2": 0.042128,
+        "i2_pct": 78.671,
+        "cochran_q": 18.75371,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.09612,
+          "se_cr2": 0.09725,
+          "p_cr2": 0.325347071730979
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": -0.27817,
+          "se_cr2": 0.06061,
+          "p_cr2": 2.1722149081525553e-05
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.60464,
+          "se_cr2": 0.08433,
+          "p_cr2": 1.5352352790823825e-11
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 4,
+          "beta_cr2": 0.03716,
+          "se_cr2": 0.28378,
+          "p_cr2": 0.8972058654451208
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 3,
+          "beta_cr2": -0.30999,
+          "se_cr2": 0.27786,
+          "p_cr2": 0.2761005779306347
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.002027,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 7.21083,
+      "mr_anderson_rubin_p": 0.30178905389539273,
+      "mr_ivw_p": 0.6839085751594172,
+      "ldsc_cis_enrichment_ratio": 8.0153,
+      "ldsc_chr_domain": "ChromosomeDomain.CHR_X_NON_PAR",
+      "prs_stacking_cond": 1.3109,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.015771328610373773,
+      "enter_core_acat_omnibus_p": 0.011152941123899297,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "07bdd64e2f845461ced8e5ce65d265c89e0c97adfc99b5e55c1dd12610cd3ab8",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-001",
+      "bridge_title": "Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)",
+      "hypothesis_id": "HYP-EC-0001",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Splicing & Isoform Architecture as a Cross-Organ Genetic Mechanism (SRL, MAPT, BIN1, OAS1)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro26_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro26",
+        "wave": "W4",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.05111,
+        "p_value": 0.09333333333333334,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro26_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro26",
+        "wave": "W4",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.002027,
+        "p_value": 0.010838257074214657,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro26_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro26",
+        "wave": "W4",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.9834197027585359,
+        "p_value": 0.003942832152593443,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

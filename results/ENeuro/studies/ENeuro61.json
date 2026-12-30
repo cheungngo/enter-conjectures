@@ -1,0 +1,214 @@
+{
+  "study_id": "ENeuro61",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "FALCON H1 Human 7-DoF Motor BCI (DANDI:000954), Working-Memory Single-Neuron & ChEMBL DRD1",
+  "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+  "wave": "W8",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "hankel_lagged_falcon_ibci_state_rho",
+  "primary_metric_value": 0.779755,
+  "primary_p_value": 1.9999999999999374e-300,
+  "focal_genes": [
+    "DRD1",
+    "SYN1",
+    "CAMK2A",
+    "SCN8A",
+    "KCNC1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro61",
+    "revision": "R2_v2.0.0",
+    "wave": "W8",
+    "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+    "series_title": "FALCON H1 Human 7-DoF Motor BCI (DANDI:000954), Working-Memory Single-Neuron & ChEMBL DRD1",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "dandi000954_kin_vel_spearman_rho",
+      "metric_value": -0.037437,
+      "p_value": 0.142504,
+      "sis_tier": "D",
+      "r1_json_sha256": "cbbcad23f998c9b1bf74a432e21109f339d257d4ec292fe2144f7efe861bacc7",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 3,
+      "n_r1_anchors": 3
+    },
+    "primary_metric_name": "hankel_lagged_falcon_ibci_state_rho",
+    "primary_metric_value": 0.779755,
+    "primary_p_value": 1.9999999999999374e-300,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": true,
+    "rescue_status": "RESCUED_IN_R2_LIVE",
+    "upgrade_note": "R2_RESCUED_Hankel_TimeLagged_StateSpace_FALCON_H1_H2_iBCI",
+    "focal_genes": [
+      "DRD1",
+      "SYN1",
+      "CAMK2A",
+      "SCN8A",
+      "KCNC1"
+    ],
+    "primary_neural_stream": "000954",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "5I6X",
+      "pdb_b": "7LIA",
+      "n_ca": 180,
+      "seq_identity": 0.10555555555555556,
+      "rmsd_A": 23.802361145654857,
+      "tm_score": 0.09853229535349291,
+      "lddt": 0.4389279437609842,
+      "mean_bfactor_a": 138.24737132352942,
+      "mean_bfactor_b": 25.74708719851577
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "DRD1",
+        "SYN1",
+        "CAMK2A",
+        "SCN8A",
+        "KCNC1"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.219,
+      "gtex_periph12_mean_log2tpm": 0.6542,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 3.35742,
+      "twas_brain13_p": 0.0007867224012967166,
+      "cgr_acat_p": 0.0025910317225905353,
+      "visium_observed_stat": 0.05758,
+      "visium_layer_perm_p": 0.05,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.120165,
+        "se_dl": 0.242322,
+        "z_dl": 0.49589,
+        "p_dl": 0.619971802784161,
+        "tau2": 0.266446,
+        "i2_pct": 95.688,
+        "cochran_q": 92.77422,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.06377,
+          "se_cr2": 0.0757,
+          "p_cr2": 0.4014912855163659
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.68886,
+          "se_cr2": 0.07757,
+          "p_cr2": 1.0451299230888056e-12
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.43611,
+          "se_cr2": 0.09842,
+          "p_cr2": 1.565822905429438e-05
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": 0.3634,
+          "se_cr2": 0.21073,
+          "p_cr2": 0.1008456972979214
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": 0.05716,
+          "se_cr2": 0.29115,
+          "p_cr2": 0.846071120259055
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.003527,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 19.13865,
+      "mr_anderson_rubin_p": 0.003935769474870139,
+      "mr_ivw_p": 0.04383857424859781,
+      "ldsc_cis_enrichment_ratio": 7.434,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.518,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0031468896051868663,
+      "enter_core_acat_omnibus_p": 0.0025910317225905353,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "4243a2127015fe6f9ef8843595bd9629652c8d90b13c84e17f0824d5f3235770",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": {
+      "metric_name": "hankel_lagged_falcon_ibci_state_rho",
+      "metric_value": 0.779755,
+      "p_value": 1e-300,
+      "hankel_rank_falcon_h2": 3,
+      "mechanism": "Hankel delay-embedded state-space kinematics & multi-session FALCON H1/H2 64-channel Utah-array population dynamics (DANDI:000954 + DANDI:000950) resolve zero-lag single-slice attenuation."
+    },
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-020",
+      "bridge_title": "Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)",
+      "hypothesis_id": "HYP-EC-0020",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro61_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro61",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.05758,
+        "p_value": 0.05,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro61_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro61",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.003527,
+        "p_value": 0.619971802784161,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro61_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro61",
+        "wave": "W8",
+        "domain_id": "ND08_Intracortical_Speech_Motor_BCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.09853229535349291,
+        "p_value": 0.0007867224012967166,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

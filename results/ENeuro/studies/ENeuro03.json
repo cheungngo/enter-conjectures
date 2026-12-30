@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro03",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "CGR01_NMDA_AMPA_LTP & Astrocyte-Vascular Triad in Affective MEG + fMRI",
+  "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+  "wave": "W1",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "gse53987_3region_ltp_stouffer_z",
+  "primary_metric_value": -0.747768,
+  "primary_p_value": 0.4546,
+  "focal_genes": [
+    "GRIN1",
+    "GRIN2A",
+    "DLG4",
+    "SLC1A2",
+    "AQP4"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro03",
+    "revision": "R2_v2.0.0",
+    "wave": "W1",
+    "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+    "series_title": "CGR01_NMDA_AMPA_LTP & Astrocyte-Vascular Triad in Affective MEG + fMRI",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "gse53987_3region_ltp_stouffer_z",
+      "metric_value": -0.747768,
+      "p_value": 0.4546,
+      "sis_tier": "B",
+      "r1_json_sha256": "ffdf4de190600e813e9628ca2ed58cf2f170199eb91cb295b749b572023bd4ce",
+      "n_r1_datasets": 4,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "gse53987_3region_ltp_stouffer_z",
+    "primary_metric_value": -0.747768,
+    "primary_p_value": 0.4546,
+    "sis_tier": "B",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "PRESERVED_HONEST_BASELINE_CONTROL",
+    "upgrade_note": "Preserved_Unstratified_Bulk_Baseline_Rescued_By_ENeuro16_ENeuro57",
+    "focal_genes": [
+      "GRIN1",
+      "GRIN2A",
+      "DLG4",
+      "SLC1A2",
+      "AQP4"
+    ],
+    "primary_neural_stream": "ds003653",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7EU7",
+      "pdb_b": "7EOR",
+      "n_ca": 180,
+      "seq_identity": 0.2611111111111111,
+      "rmsd_A": 15.774641066625845,
+      "tm_score": 0.18143292205514397,
+      "lddt": 0.4296657381615599,
+      "mean_bfactor_a": 102.28056122448979,
+      "mean_bfactor_b": 187.7321168831169
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "GRIN1",
+        "GRIN2A",
+        "DLG4",
+        "SLC1A2",
+        "AQP4"
+      ],
+      "gtex_brain13_mean_log2tpm": 5.5731,
+      "gtex_periph12_mean_log2tpm": 0.9954,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 5.35369,
+      "twas_brain13_p": 8.617955461302983e-08,
+      "cgr_acat_p": 3.4471023788153824e-07,
+      "visium_observed_stat": 0.10912,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.023397,
+        "se_dl": 0.31701,
+        "z_dl": 0.073804,
+        "p_dl": 0.9411662291615277,
+        "tau2": 0.482152,
+        "i2_pct": 98.521,
+        "cochran_q": 270.48803,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": 0.03576,
+          "se_cr2": 0.1156,
+          "p_cr2": 0.7577142380208615
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.82046,
+          "se_cr2": 0.03625,
+          "p_cr2": 5.819705427256196e-32
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 3,
+          "beta_cr2": -0.28566,
+          "se_cr2": 0.0642,
+          "p_cr2": 1.4483702617990018e-05
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.2787,
+          "se_cr2": 0.19492,
+          "p_cr2": 0.1690094153081884
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 5,
+          "beta_cr2": -0.21914,
+          "se_cr2": 0.21974,
+          "p_cr2": 0.32900940371071363
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.002367,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 1.85806,
+      "mr_anderson_rubin_p": 0.9322790137070942,
+      "mr_ivw_p": 0.45027763930661235,
+      "ldsc_cis_enrichment_ratio": 4.6812,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.2363,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 3.447182184521193e-07,
+      "enter_core_acat_omnibus_p": 3.4471023788153824e-07,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "dfbaa40325735ffdd2cd97ab8f020ca5931ab38e5a961d81d1a68c952ca38cf0",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-008",
+      "bridge_title": "Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap",
+      "hypothesis_id": "HYP-EC-0008",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro03_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro03",
+        "wave": "W1",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.10912,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro03_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro03",
+        "wave": "W1",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.002367,
+        "p_value": 0.9411662291615277,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro03_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro03",
+        "wave": "W1",
+        "domain_id": "ND03_Synaptic_LTP_Glia_Affective",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.18143292205514397,
+        "p_value": 8.617955461302983e-08,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

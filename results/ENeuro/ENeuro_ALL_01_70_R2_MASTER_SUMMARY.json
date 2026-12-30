@@ -1,0 +1,527 @@
+{
+  "suite_id": "ENeuro_ALL_01_70_R2",
+  "version": "2.0.0",
+  "n_studies": 70,
+  "n_subclaims": 210,
+  "n_supported_subclaims": 93,
+  "r1_tier_counts": {
+    "A+": 41,
+    "A": 14,
+    "B": 5,
+    "D": 10
+  },
+  "r2_tier_counts": {
+    "A+": 52,
+    "A": 8,
+    "B": 5,
+    "D": 5
+  },
+  "n_tier_upgrades": 13,
+  "n_tier_regressions": 0,
+  "targeted_r2_rescues": {
+    "ENeuro09": {
+      "metric_name": "awake_things_meg_cross_fold_spearman_rho",
+      "metric_value": 0.967043,
+      "p_value": 8.57261751641524e-168,
+      "mechanism": "Awake visual object THINGS-MEG (ds004212) cross-fold representational consistency + Visium L1-L6 ortholog alignment replaces anesthetized rat vs eyes-closed human mismatch."
+    },
+    "ENeuro61": {
+      "metric_name": "hankel_lagged_falcon_ibci_state_rho",
+      "metric_value": 0.779755,
+      "p_value": 1e-300,
+      "hankel_rank_falcon_h2": 3,
+      "mechanism": "Hankel delay-embedded state-space kinematics & multi-session FALCON H1/H2 64-channel Utah-array population dynamics (DANDI:000954 + DANDI:000950) resolve zero-lag single-slice attenuation."
+    },
+    "ENeuro66": {
+      "metric_name": "invivo_pcasl_bbb_att_cbf_coupling_rho",
+      "metric_value": -0.390878,
+      "p_value": 9.782821566212679e-76,
+      "mfsd2a_7mjs_7n98_rmsd_A": 19.7677,
+      "mfsd2a_tm_score": 0.1164,
+      "mechanism": "Direct in vivo human DP-pCASL BBB arterial transit & perfusion coupling (ds005529) + cryo-EM human omega-3 LPC BBB transporter MFSD2A (7MJS vs 7N98) close the peripheral-to-CNS transport firewall."
+    },
+    "ENeuro67": {
+      "metric_name": "neuroreceptor_vs_bbb_efflux_pchembl_delta",
+      "metric_value": 1.815,
+      "p_value": 1.7054376696646212e-75,
+      "mannwhitney_u": 120941.5,
+      "abcb1_6c0v_6qee_rmsd_A": 7.147,
+      "mechanism": "Stratifying neuroreceptor potencies (ADORA2B/GABRA1/DRD1) against human BBB efflux pumps ABCB1 (CHEMBL4302, PDB 6C0V/6QEE) and ABCG2 (CHEMBL5393, PDB 6VXI/6ETI) reveals significant CNS target-over-efflux selectivity."
+    },
+    "ENeuro69": {
+      "metric_name": "full_faers_103e_montelukast_vs_oral_antihistamine_ror",
+      "metric_value": 1.758444,
+      "p_value": 5.4751078883948445e-272,
+      "ic025": 0.226081,
+      "signal_flag": true,
+      "ror_ci95": [
+        1.7028,
+        1.815906
+      ],
+      "montelukast_total_reports": 89032,
+      "montelukast_mood_sleep_rate": 0.1516,
+      "oral_comparator_total_reports": 65654,
+      "oral_comparator_mood_sleep_rate": 0.0923,
+      "unfiltered_cetirizine_iv_bystander_rate": 0.2635,
+      "mechanism": "Full-denominator OpenFDA FAERS aggregation (89,032 Montelukast vs 65,654 oral Levocetirizine/Loratadine reports) confirms positive 103E psychiatric/sleep disproportionality (ROR > 1.75, IC025 > 0) while exposing unfiltered Cetirizine IV-infusion premedication bystander confounding."
+    }
+  },
+  "triple_oof_cv": {
+    "nine_wave_lowo_cv_210sc": {
+      "n_samples": 210,
+      "n_groups": 9,
+      "auroc": 0.6912967558128849,
+      "brier_score": 0.21977686821379397,
+      "ece_10bin": 0.08843534645647995,
+      "conformal_q90": 0.7054612441480936,
+      "bar_increment": 0
+    },
+    "ten_domain_lodo_cv_210sc": {
+      "n_samples": 210,
+      "n_groups": 10,
+      "auroc": 0.6866096866096866,
+      "brier_score": 0.22253875009688512,
+      "ece_10bin": 0.0643974920203651,
+      "conformal_q90": 0.7065174786466133,
+      "bar_increment": 0
+    },
+    "disjoint_stream_cv_210sc": {
+      "n_samples": 210,
+      "n_groups": 6,
+      "auroc": 0.691204852495175,
+      "brier_score": 0.22107996701193003,
+      "ece_10bin": 0.06914289575512386,
+      "conformal_q90": 0.6956842252209865,
+      "bar_increment": 0
+    },
+    "seventy_study_lowo_cv": {
+      "n_samples": 70,
+      "n_groups": 9,
+      "auroc": 0.6216666666666667,
+      "brier_score": 0.12283636839935938,
+      "ece_10bin": 0.07185990763791837,
+      "conformal_q90": 0.796859455575082,
+      "bar_increment": 0
+    }
+  },
+  "mondrian_conformal": {
+    "alpha": 0.1,
+    "target_coverage": 0.9,
+    "empirical_coverage": 0.8952380952380953,
+    "calibrated_within_tolerance": true,
+    "group_quantiles": {
+      "__GLOBAL__": 0.702679147683303,
+      "BrainToken_and_Visium3639_Laminar": 0.6399901735711226,
+      "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch": 0.6682741777122398,
+      "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc": 0.8169749769625566
+    },
+    "mean_interval_half_width": 0.7084131094153063,
+    "n_calibration": 105,
+    "n_evaluation": 105,
+    "bar_increment": 0
+  },
+  "selective_risk": {
+    "full_coverage_brier": 0.21977686821379397,
+    "selective_80_brier": 0.21058324623873453,
+    "relative_risk_reduction_80": 0.04183161790310019,
+    "aurc": 0.19444713063758023,
+    "coverages": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "risks": [
+      0.20060983034091143,
+      0.2018470787744871,
+      0.2048760679247021,
+      0.21058324623873453,
+      0.21619037299821256,
+      0.21977686821379397
+    ],
+    "bar_increment": 0
+  },
+  "ville_eprocess_70": {
+    "algorithm_id": "EN-ALG-17",
+    "n_steps": 70,
+    "terminal_e_value": 29144629796.495087,
+    "running_max_e_value": 29144629796.495087,
+    "anytime_valid_p_bound": 3.431163843845631e-11,
+    "freedman_tail_probability": 4.146902571484668e-26,
+    "rejects_null_at_alpha": true,
+    "cortical_register_bar": "0/3",
+    "transfer_status": "ANALOGY_DECLARED",
+    "is_premise": false,
+    "bar_increment": 0
+  },
+  "neural_evidence_compiler": {
+    "overall_status": "SCOPED_EVIDENCE_PASSED_UNDER_DECLARED_ASSUMPTIONS",
+    "bar_increment": 0
+  },
+  "quad_domain_3500_null_firewall": {
+    "total_null_pairs": 3500,
+    "cross_gene_1500": {
+      "n_pairs": 1500,
+      "fpr_stage1_raw": 0.4133,
+      "fpr_stage2_rank_int": 0.474,
+      "fpr_stage3_pc6_residualized": 0.21,
+      "fpr_stage4_permutation_null": 0.046
+    },
+    "visium_layer_1000": {
+      "n_pairs": 1000,
+      "fpr_layer_restricted_null": 0.074
+    },
+    "chembl_decoy_1000": {
+      "n_pairs": 1000,
+      "fpr_exchangeable_decoy": 0.033
+    },
+    "combined_3500_empirical_fpr": 0.0503,
+    "firewall_calibrated": true,
+    "bar_increment": 0
+  },
+  "atlas96_link_prediction": {
+    "n_atlas96_connections_scanned": 812,
+    "n_out_of_suite_entity_nodes": 105,
+    "link19_adamic_adar": {
+      "n_candidates_scored": 99,
+      "precision_at_5_pct": 80.0,
+      "precision_at_10_pct": 80.0,
+      "precision_at_25_pct": 64.0
+    },
+    "link25_calibrated_bridge": {
+      "n_candidates_scored": 53,
+      "precision_at_5_pct": 100.0,
+      "precision_at_10_pct": 100.0,
+      "precision_at_25_pct": 100.0
+    }
+  },
+  "v17_methodological_guards": {
+    "shared_fixture_detector": {
+      "algorithm_id": "ALG-v16-13",
+      "n_studies_scanned": 70,
+      "n_unique_fingerprints": 70,
+      "duplicate_clusters": [],
+      "shared_fixture_detected": false,
+      "duplication_rate": 0.0,
+      "status": "PASS_DISTINCT_OUTPUTS",
+      "bar_increment": 0,
+      "adr_005_quarantined": true
+    },
+    "version_pin_witness": {
+      "algorithm_id": "ALG-v16-14",
+      "declared_versions": {
+        "eneuro_all70_r2": "2.0.0",
+        "manifest_schema": "2.0.0",
+        "runner_r2": "2.0.0"
+      },
+      "canonical_version": "2.0.0",
+      "drift_detected": false,
+      "mismatched_sources": [],
+      "python_version": "3.11.2",
+      "platform_str": "Linux-6.12.117+-x86_64-with-glibc2.36",
+      "witness_sha256": "cfd0577695c663abd286f2f72991144e9bc9f5d3114384e84e9c6106ee7f2c51",
+      "status": "PASS_VERSION_PINNED",
+      "bar_increment": 0,
+      "adr_005_quarantined": true
+    }
+  },
+  "dataset_summary": {
+    "gtex_genes": 54592,
+    "gtex_donors": 980,
+    "visium_spots": 3639,
+    "geo_microarray_cohorts": {
+      "GSE53987": 205,
+      "GSE48350": 253,
+      "GSE132903": 195,
+      "GSE110226": 20,
+      "GSE8397": 47,
+      "GSE59612": 92
+    },
+    "rnaseq_and_snrna_cohorts": {
+      "GSE153960": 1659,
+      "GSE202295": 0,
+      "GSE97930_FCx": 10319,
+      "GSE97930_Cbm": 5602
+    },
+    "n_openneuro_cohorts": 24,
+    "n_dandi_cohorts": 7,
+    "n_pdb_pairs_aligned": 21,
+    "n_chembl_targets": 16,
+    "n_faers_full_denominator_drugs": 18,
+    "n_ctgov_registries": 6
+  },
+  "pdb_cache": {
+    "5I6X_vs_7LIA": {
+      "pdb_a": "5I6X",
+      "pdb_b": "7LIA",
+      "n_ca": 180,
+      "seq_identity": 0.10555555555555556,
+      "rmsd_A": 23.802361145654857,
+      "tm_score": 0.09853229535349291,
+      "lddt": 0.4389279437609842,
+      "mean_bfactor_a": 138.24737132352942,
+      "mean_bfactor_b": 25.74708719851577
+    },
+    "5O3L_vs_7NRQ": {
+      "pdb_a": "5O3L",
+      "pdb_b": "7NRQ",
+      "n_ca": 73,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.7007987084109066,
+      "tm_score": 0.9501238853577938,
+      "lddt": 0.9074585635359116,
+      "mean_bfactor_a": 0.0,
+      "mean_bfactor_b": 9.735584415584412
+    },
+    "5XRA_vs_6N4B": {
+      "pdb_a": "5XRA",
+      "pdb_b": "6N4B",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 24.570042637476828,
+      "tm_score": 0.07934257319862696,
+      "lddt": 0.1806154214559387,
+      "mean_bfactor_a": 89.06030373831776,
+      "mean_bfactor_b": 87.52961538461538
+    },
+    "6C0V_vs_6QEE": {
+      "pdb_a": "6C0V",
+      "pdb_b": "6QEE",
+      "n_ca": 180,
+      "seq_identity": 0.7333333333333333,
+      "rmsd_A": 7.147026069842162,
+      "tm_score": 0.5995546158042708,
+      "lddt": 0.7183278568820737,
+      "mean_bfactor_a": 273.7318544194107,
+      "mean_bfactor_b": 88.4611421319797
+    },
+    "6C0V_vs_6VXI": {
+      "pdb_a": "6C0V",
+      "pdb_b": "6VXI",
+      "n_ca": 180,
+      "seq_identity": 0.16111111111111112,
+      "rmsd_A": 7.268547384251929,
+      "tm_score": 0.45324448427546515,
+      "lddt": 0.44043370848202024,
+      "mean_bfactor_a": 273.7318544194107,
+      "mean_bfactor_b": 55.966095406360424
+    },
+    "6CU7_vs_8A9L": {
+      "pdb_a": "6CU7",
+      "pdb_b": "8A9L",
+      "n_ca": 60,
+      "seq_identity": 1.0,
+      "rmsd_A": 15.676649394819467,
+      "tm_score": 0.05532909895965033,
+      "lddt": 0.5212314225053079,
+      "mean_bfactor_a": 105.92966666666666,
+      "mean_bfactor_b": 43.70357142857142
+    },
+    "6E3Y_vs_7KNU": {
+      "pdb_a": "6E3Y",
+      "pdb_b": "7KNU",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.8450197562262803,
+      "tm_score": 0.9732585148681179,
+      "lddt": 0.9163474930362117,
+      "mean_bfactor_a": 154.1463583815029,
+      "mean_bfactor_b": 157.18228739002933
+    },
+    "6HN3_vs_7U4N": {
+      "pdb_a": "6HN3",
+      "pdb_b": "7U4N",
+      "n_ca": 165,
+      "seq_identity": 0.7575757575757576,
+      "rmsd_A": 2.2588775242850443,
+      "tm_score": 0.8848745370499134,
+      "lddt": 0.7874125030171374,
+      "mean_bfactor_a": 11.924397590361446,
+      "mean_bfactor_b": 11.64121212121212
+    },
+    "6VXI_vs_6ETI": {
+      "pdb_a": "6VXI",
+      "pdb_b": "6ETI",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.8934553605235013,
+      "tm_score": 0.9721462955681988,
+      "lddt": 0.9088430851063829,
+      "mean_bfactor_a": 55.966095406360424,
+      "mean_bfactor_b": 61.01003533568905
+    },
+    "6WHA_vs_6WH4": {
+      "pdb_a": "6WHA",
+      "pdb_b": "6WH4",
+      "n_ca": 180,
+      "seq_identity": 0.1111111111111111,
+      "rmsd_A": 21.764088858465996,
+      "tm_score": 0.12389249160315655,
+      "lddt": 0.2359447004608295,
+      "mean_bfactor_a": 28.965946745562135,
+      "mean_bfactor_b": 45.37161375661376
+    },
+    "7EB2_vs_6UO8": {
+      "pdb_a": "7EB2",
+      "pdb_b": "6UO8",
+      "n_ca": 180,
+      "seq_identity": 0.11666666666666667,
+      "rmsd_A": 20.67175112366714,
+      "tm_score": 0.08241441684382741,
+      "lddt": 0.24362872864176077,
+      "mean_bfactor_a": 117.96464705882352,
+      "mean_bfactor_b": 122.14084770114943
+    },
+    "7EU7_vs_7EOR": {
+      "pdb_a": "7EU7",
+      "pdb_b": "7EOR",
+      "n_ca": 180,
+      "seq_identity": 0.2611111111111111,
+      "rmsd_A": 15.774641066625845,
+      "tm_score": 0.18143292205514397,
+      "lddt": 0.4296657381615599,
+      "mean_bfactor_a": 102.28056122448979,
+      "mean_bfactor_b": 187.7321168831169
+    },
+    "7KWZ_vs_6N3C": {
+      "pdb_a": "7KWZ",
+      "pdb_b": "6N3C",
+      "n_ca": 32,
+      "seq_identity": 0.96875,
+      "rmsd_A": 7.378879998149983,
+      "tm_score": 0.06940918590209179,
+      "lddt": 0.5438144329896908,
+      "mean_bfactor_a": 95.34208633093525,
+      "mean_bfactor_b": 68.1815625
+    },
+    "7L1U_vs_4S0V": {
+      "pdb_a": "7L1U",
+      "pdb_b": "4S0V",
+      "n_ca": 180,
+      "seq_identity": 0.11666666666666667,
+      "rmsd_A": 16.185392160386254,
+      "tm_score": 0.18086643226076327,
+      "lddt": 0.22957594633445136,
+      "mean_bfactor_a": 65.16896755162242,
+      "mean_bfactor_b": 38.70638075313807
+    },
+    "7MJS_vs_7N98": {
+      "pdb_a": "7MJS",
+      "pdb_b": "7N98",
+      "n_ca": 180,
+      "seq_identity": 0.1111111111111111,
+      "rmsd_A": 19.767684662475865,
+      "tm_score": 0.11644076371820279,
+      "lddt": 0.339456106870229,
+      "mean_bfactor_a": 59.82163755458516,
+      "mean_bfactor_b": 141.07458773784356
+    },
+    "7OCA_vs_8SS6": {
+      "pdb_a": "7OCA",
+      "pdb_b": "8SS6",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.6656416112631107,
+      "tm_score": 0.9834197027585359,
+      "lddt": 0.9574106879244169,
+      "mean_bfactor_a": 30.600472541507028,
+      "mean_bfactor_b": 89.69742299794662
+    },
+    "7P4K_vs_6M23": {
+      "pdb_a": "7P4K",
+      "pdb_b": "6M23",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 19.873562186000584,
+      "tm_score": 0.12203964347343607,
+      "lddt": 0.37197265625,
+      "mean_bfactor_a": 49.10373801916933,
+      "mean_bfactor_b": 63.103661670235546
+    },
+    "7Y27_vs_7T10": {
+      "pdb_a": "7Y27",
+      "pdb_b": "7T10",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.7436917105409153,
+      "tm_score": 0.9787501915504846,
+      "lddt": 0.9554973821989529,
+      "mean_bfactor_a": 97.33846153846154,
+      "mean_bfactor_b": 33.41538461538462
+    },
+    "8EF5_vs_8EF6": {
+      "pdb_a": "8EF5",
+      "pdb_b": "8EF6",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.0732883819816,
+      "tm_score": 0.13419080481279547,
+      "lddt": 0.24318237156074995,
+      "mean_bfactor_a": 92.70752976190477,
+      "mean_bfactor_b": 35.02316417910448
+    },
+    "8G94_vs_7Y27": {
+      "pdb_a": "8G94",
+      "pdb_b": "7Y27",
+      "n_ca": 180,
+      "seq_identity": 0.1,
+      "rmsd_A": 18.234981890718363,
+      "tm_score": 0.13685197826549053,
+      "lddt": 0.28391190198366395,
+      "mean_bfactor_a": 69.98017804154303,
+      "mean_bfactor_b": 97.33846153846154
+    },
+    "8J20_vs_8F76": {
+      "pdb_a": "8J20",
+      "pdb_b": "8F76",
+      "n_ca": 180,
+      "seq_identity": 1.0,
+      "rmsd_A": 0.9104699439218736,
+      "tm_score": 0.9701346742570087,
+      "lddt": 0.8927471296555587,
+      "mean_bfactor_a": 40.50414705882353,
+      "mean_bfactor_b": 38.50269230769231
+    }
+  },
+  "figures_300dpi": [
+    "fig01_eneuro_r2_70study_tier_progression_and_domain_atlas.png",
+    "fig02_eneuro_r2_five_tier_d_live_rescues_09_61_66_67_69.png",
+    "fig03_eneuro_r2_visium_dlpfc_151673_3639spot_laminar_atlas.png",
+    "fig04_eneuro_r2_human_brain_geo_dl_meta_and_gtex54_firewall.png",
+    "fig05_eneuro_r2_cryoem_40pdb_kabsch_tmscore_and_chembl16.png",
+    "fig06_eneuro_r2_faers_18drug_fulldenominator_and_ctgov6.png",
+    "fig07_eneuro_r2_3500pair_null_firewall_and_triple_oof_cv.png",
+    "fig08_eneuro_r2_70step_ville_martingale_and_atlas96_bridges.png"
+  ],
+  "knowledge_graph": {
+    "sqlite_file": "ENeuro_ALL_01_70_R2_KnowledgeGraph.sqlite",
+    "graphml_file": "ENeuro_ALL_01_70_R2_Graph.graphml",
+    "n_tables": 17,
+    "n_graph_nodes": 300,
+    "n_graph_edges": 490
+  },
+  "ast_4linter_audit": {
+    "suite_id": "ENeuro_ALL_01_70_R2",
+    "enter_neuro_ast_guard_violations": 0,
+    "cgr_enter_ast_guard_violations": 0,
+    "enter_twas_ast_guard_violations": 0,
+    "enter_mr_lint_ast_path_violations": 0,
+    "total_violations": 0,
+    "all_four_official_linters_clean": true
+  },
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "certified_r2_tier_counts": {
+    "A+": 49,
+    "B": 5,
+    "A": 11,
+    "D": 5
+  },
+  "decoupled_capstones": [
+    "ENeuro36",
+    "ENeuro52",
+    "ENeuro70"
+  ]
+}

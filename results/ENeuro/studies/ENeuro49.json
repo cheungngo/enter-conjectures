@@ -1,0 +1,212 @@
+{
+  "study_id": "ENeuro49",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Unified 1,619-Twin Lifespan Heritability (QTAB Adolescent + QTIM Adult), Co-Twin Firewall & 111A Sex/XCI C4A",
+  "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+  "wave": "W7",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "unified_1619_twin_fixed_effect_coupling",
+  "primary_metric_value": 0.661505,
+  "primary_p_value": 3.1244e-26,
+  "focal_genes": [
+    "KDM6A",
+    "DDX3X",
+    "ESR1",
+    "ATP5F1A",
+    "NDUFS1"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro49",
+    "revision": "R2_v2.0.0",
+    "wave": "W7",
+    "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+    "series_title": "Unified 1,619-Twin Lifespan Heritability (QTAB Adolescent + QTIM Adult), Co-Twin Firewall & 111A Sex/XCI C4A",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "unified_1619_twin_fixed_effect_coupling",
+      "metric_value": 0.661505,
+      "p_value": 3.1244e-26,
+      "sis_tier": "A+",
+      "r1_json_sha256": "5007868cbd9e92191815216598f5495803f0471216bf69f1b54853180965b381",
+      "n_r1_datasets": 3,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "unified_1619_twin_fixed_effect_coupling",
+    "primary_metric_value": 0.661505,
+    "primary_p_value": 3.1244e-26,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Unified_1619_Twin_Heritability_Rescue_Of_ENeuro19",
+    "focal_genes": [
+      "KDM6A",
+      "DDX3X",
+      "ESR1",
+      "ATP5F1A",
+      "NDUFS1"
+    ],
+    "primary_neural_stream": "ds005505",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "5XRA",
+      "pdb_b": "6N4B",
+      "n_ca": 180,
+      "seq_identity": 0.12222222222222222,
+      "rmsd_A": 24.570042637476828,
+      "tm_score": 0.07934257319862696,
+      "lddt": 0.1806154214559387,
+      "mean_bfactor_a": 89.06030373831776,
+      "mean_bfactor_b": 87.52961538461538
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "KDM6A",
+        "DDX3X",
+        "ESR1",
+        "ATP5F1A",
+        "NDUFS1"
+      ],
+      "gtex_brain13_mean_log2tpm": 2.9742,
+      "gtex_periph12_mean_log2tpm": 3.7007,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": -1.82159,
+      "twas_brain13_p": 0.06851729143879395,
+      "cgr_acat_p": 0.0011878462107103268,
+      "visium_observed_stat": -0.00043,
+      "visium_layer_perm_p": 0.99,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.172418,
+        "se_dl": 0.047568,
+        "z_dl": 3.624643,
+        "p_dl": 0.0002893606702765538,
+        "tau2": 0.000202,
+        "i2_pct": 1.559,
+        "cochran_q": 4.06335,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 4,
+          "beta_cr2": -0.01473,
+          "se_cr2": 0.18451,
+          "p_cr2": 0.9365257758922337
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 4,
+          "beta_cr2": 0.14765,
+          "se_cr2": 0.07383,
+          "p_cr2": 0.04984183025824679
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 3,
+          "beta_cr2": 0.24028,
+          "se_cr2": 0.08033,
+          "p_cr2": 0.0031404809471843155
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 4,
+          "beta_cr2": -0.1815,
+          "se_cr2": 0.25922,
+          "p_cr2": 0.4922986125718347
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.24168,
+          "se_cr2": 0.11803,
+          "p_cr2": 0.0521900507866561
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.000333,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 3.56185,
+      "mr_anderson_rubin_p": 0.7357235867802697,
+      "mr_ivw_p": 0.18503168678408677,
+      "ldsc_cis_enrichment_ratio": 9.3716,
+      "ldsc_chr_domain": "ChromosomeDomain.CHR_X_NON_PAR",
+      "prs_stacking_cond": 1.2128,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0011574426811062151,
+      "enter_core_acat_omnibus_p": 0.0011878462107103268,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "86eb80aef4fce7e2a7de0aa28809f46a0fbfd1d162e5449fd8fcd7b08afb3eee",
+      "bot_miss_records": [
+        "bot_MISS[ENeuro49:GTEX_GENE_ABSENT:ATP5F1A]"
+      ]
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-005",
+      "bridge_title": "Sex-Dependent Bioenergetics, X-Chromosome Inactivation (XCI), and Estrogen Signaling",
+      "hypothesis_id": "HYP-EC-0005",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Sex-Dependent Bioenergetics, X-Chromosome Inactivation (XCI), and Estrogen Signaling"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro49_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro49",
+        "wave": "W7",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": -0.00043,
+        "p_value": 0.99,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro49_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro49",
+        "wave": "W7",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.000333,
+        "p_value": 0.0002893606702765538,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro49_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro49",
+        "wave": "W7",
+        "domain_id": "ND07_Developmental_Lifespan_Twin_XCI",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.07934257319862696,
+        "p_value": 0.06851729143879395,
+        "supported": false
+      }
+    ],
+    "bot_miss_records": [
+      "bot_MISS[ENeuro49:GTEX_GENE_ABSENT:ATP5F1A]"
+    ],
+    "bar_increment": 0
+  }
+}

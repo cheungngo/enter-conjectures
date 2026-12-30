@@ -3409,6 +3409,20 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "ENeuro" / "ENeuro_ALL_01_70_R2_MASTER_SUMMARY.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-151",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite ENeuro (ENeuro01..ENeuro70)",
+                source_artifact="results/ENeuro/ENeuro_ALL_01_70_R2_MASTER_SUMMARY.json",
+                reported_value="ENeuro_ALL_01_70_R2 (v2.0.0): 70 studies (52 A+ / 8 A / 5 B / 5 D, 70/70 S1_GOLD) with 7 hardcoded /tmp/ path references across pipeline & test harness.",
+                verified_value="Suite ENeuro hardened (0-assert src/suite_eneuro/ + verify_eneuro_r2.py, 7 /tmp/ leaks eliminated via ENEURO_WORK_ROOT/repo-relative paths, 91 Merkle-sealed files) and 3 unified master-atlas/certification capstones (ENeuro36, ENeuro52, ENeuro70) decoupled A+ -> A (49 A+ / 11 A / 5 B / 5 D, 70/70 S1_GOLD).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-151 ENeuro_ALL_01_70_R2 integration applied in enter-conjectures-grader v2.139.0.",
+            )
+        )
+
     return issues
 
 

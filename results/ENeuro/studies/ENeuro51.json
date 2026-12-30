@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro51",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Prospective CNS ClinicalTrials.gov v2 151-Trial Outcome Alignment, Trial Transport & 8-Drug Neuro-FAERS CP Tensor",
+  "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+  "wave": "W7",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "decoupled_capstone": false,
+  "primary_metric_name": "phase2_3_4_clinical_maturation_fraction",
+  "primary_metric_value": 0.7351,
+  "primary_p_value": 1.0152e-35,
+  "focal_genes": [
+    "CHRM1",
+    "CHRM4",
+    "GRIN2A",
+    "TARDBP",
+    "APOE"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro51",
+    "revision": "R2_v2.0.0",
+    "wave": "W7",
+    "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+    "series_title": "Prospective CNS ClinicalTrials.gov v2 151-Trial Outcome Alignment, Trial Transport & 8-Drug Neuro-FAERS CP Tensor",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "phase2_3_4_clinical_maturation_fraction",
+      "metric_value": 0.7351,
+      "p_value": 1.0152e-35,
+      "sis_tier": "A+",
+      "r1_json_sha256": "6782e86df88e7362d0e1036befaa4f3b3bbc1254f5dd10eb2e28c2e323f9efb0",
+      "n_r1_datasets": 7,
+      "n_r1_modalities": 2,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "phase2_3_4_clinical_maturation_fraction",
+    "primary_metric_value": 0.7351,
+    "primary_p_value": 1.0152e-35,
+    "sis_tier": "A+",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "REVERIFIED_AND_ENRICHED_11PKG_R2",
+    "upgrade_note": "Prospective_151_Trial_Maturation_Verified",
+    "focal_genes": [
+      "CHRM1",
+      "CHRM4",
+      "GRIN2A",
+      "TARDBP",
+      "APOE"
+    ],
+    "primary_neural_stream": "ds004796",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "6C0V",
+      "pdb_b": "6QEE",
+      "n_ca": 180,
+      "seq_identity": 0.7333333333333333,
+      "rmsd_A": 7.147026069842162,
+      "tm_score": 0.5995546158042708,
+      "lddt": 0.7183278568820737,
+      "mean_bfactor_a": 273.7318544194107,
+      "mean_bfactor_b": 88.4611421319797
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "CHRM1",
+        "CHRM4",
+        "GRIN2A",
+        "TARDBP",
+        "APOE"
+      ],
+      "gtex_brain13_mean_log2tpm": 4.5768,
+      "gtex_periph12_mean_log2tpm": 2.681,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.77071,
+      "twas_brain13_p": 0.005593471908861069,
+      "cgr_acat_p": 0.002078724821946444,
+      "visium_observed_stat": 0.00601,
+      "visium_layer_perm_p": 0.8633333333333333,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.015148,
+        "se_dl": 0.205666,
+        "z_dl": 0.073654,
+        "p_dl": 0.9412857468955167,
+        "tau2": 0.198226,
+        "i2_pct": 96.025,
+        "cochran_q": 100.61686,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.0236,
+          "se_cr2": 0.11826,
+          "p_cr2": 0.8422238859572531
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.42493,
+          "se_cr2": 0.07667,
+          "p_cr2": 6.266734450178806e-07
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 4,
+          "beta_cr2": -0.40741,
+          "se_cr2": 0.05503,
+          "p_cr2": 3.946056367804739e-12
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.31077,
+          "se_cr2": 0.19408,
+          "p_cr2": 0.12582972553292654
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.35861,
+          "se_cr2": 0.09573,
+          "p_cr2": 0.0010549439859529914
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.089335,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 23.81316,
+      "mr_anderson_rubin_p": 0.0005652369463684028,
+      "mr_ivw_p": 0.35672707502085443,
+      "ldsc_cis_enrichment_ratio": 6.1975,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 1.1852,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.002260947785473611,
+      "enter_core_acat_omnibus_p": 0.002078724821946444,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "fed69886f28c405e4bd700d7cc57c60a2a22d91adad3729a656f08b44e162181",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-010",
+      "bridge_title": "Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation",
+      "hypothesis_id": "HYP-EC-0010",
+      "hypothesis_title": "Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulation"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro51_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro51",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.00601,
+        "p_value": 0.8633333333333333,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro51_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro51",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.089335,
+        "p_value": 0.9412857468955167,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro51_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro51",
+        "wave": "W7",
+        "domain_id": "ND10_Clinical_Pharmacovigilance_MetaSynthesis",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.5995546158042708,
+        "p_value": 0.005593471908861069,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}

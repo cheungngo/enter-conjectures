@@ -1,25 +1,21 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
+# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
 
-- **Source Connection:** `CONN-00795` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.59` | **Priority Score:** `78.95`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00806` (`LINK-25`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.61` | **Priority Score:** `74.45`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 16 suites.
+Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 8 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)
-- `CONN02Cv0` (CONN02C)
-- `CONN04Cv0` (CONN04C)
-- `EMOL09vL` (EMOL09)
-- `EMOL12vC` (EMOL12)
-- `jGeroSci051` (jGeroSci)
-- `jMolPSY016` (jMolPSY)
-- `jTranslPSY012` (jTranslPSY)
-- `jnpjAging022` (jnpjAging)
-- `jnpjPONCO008` (jnpjPONCO)
-- `jnpjPONCO076` (jnpjPONCO)
-- `jnpjSCHZ032` (jnpjSCHZ)
+- `CONN02v0` (CONN02)
+- `EMOL13vC` (EMOL13)
+- `ENeuro32` (ENeuro)
+- `jGeroSci032` (jGeroSci)
+- `jnpjPONCO020` (jnpjPONCO)
+- `rAging055` (rAging)
+- `rBH036` (rBH)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

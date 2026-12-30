@@ -1,0 +1,208 @@
+{
+  "study_id": "ENeuro13",
+  "suite": "ENeuro",
+  "release": "ENeuro_ALL_01_70_R2",
+  "repo_version": "155.0.0",
+  "drift_id": "DRIFT-151",
+  "title": "Propofol Deep Sedation vs Wakefulness fMRI & Awake Mouse Neuropixels mouse/spike Cross-Species Audit",
+  "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+  "wave": "W2",
+  "source_rigor_tier": "S1_GOLD",
+  "certified_rigor_tier": "S1_GOLD",
+  "source_finding_tier": "B",
+  "certified_finding_tier": "B",
+  "decoupled_capstone": false,
+  "primary_metric_name": "propofol_vs_awake_within_human_abs_paired_t",
+  "primary_metric_value": 1.743051,
+  "primary_p_value": 0.11284,
+  "focal_genes": [
+    "GABRA1",
+    "GABRB2",
+    "GABRG2",
+    "ADORA1",
+    "KCNK9"
+  ],
+  "bar_increment": 0,
+  "source_payload": {
+    "study_id": "ENeuro13",
+    "revision": "R2_v2.0.0",
+    "wave": "W2",
+    "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+    "series_title": "Propofol Deep Sedation vs Wakefulness fMRI & Awake Mouse Neuropixels mouse/spike Cross-Species Audit",
+    "rigor_grade": "S1_GOLD",
+    "r1_baseline": {
+      "metric_name": "propofol_vs_awake_within_human_abs_paired_t",
+      "metric_value": 1.743051,
+      "p_value": 0.11284,
+      "sis_tier": "B",
+      "r1_json_sha256": "69291fd60ac0efd6efaf88b289aa047f2febc8f401a3bd38b0203ae74cbba944",
+      "n_r1_datasets": 3,
+      "n_r1_modalities": 1,
+      "n_r1_anchors": 4
+    },
+    "primary_metric_name": "propofol_vs_awake_within_human_abs_paired_t",
+    "primary_metric_value": 1.743051,
+    "primary_p_value": 0.11284,
+    "sis_tier": "B",
+    "tier_upgraded_vs_r1": false,
+    "rescue_status": "PRESERVED_HONEST_BASELINE_CONTROL",
+    "upgrade_note": "Preserved_SmallN_Sedation_Baseline_Rescued_By_ENeuro55",
+    "focal_genes": [
+      "GABRA1",
+      "GABRB2",
+      "GABRG2",
+      "ADORA1",
+      "KCNK9"
+    ],
+    "primary_neural_stream": "ds003171",
+    "cryoem_kabsch_audit": {
+      "pdb_a": "7EB2",
+      "pdb_b": "6UO8",
+      "n_ca": 180,
+      "seq_identity": 0.11666666666666667,
+      "rmsd_A": 20.67175112366714,
+      "tm_score": 0.08241441684382741,
+      "lddt": 0.24362872864176077,
+      "mean_bfactor_a": 117.96464705882352,
+      "mean_bfactor_b": 122.14084770114943
+    },
+    "enter_genomics_11pkg_and_identify": {
+      "focal_genes": [
+        "GABRA1",
+        "GABRB2",
+        "GABRG2",
+        "ADORA1",
+        "KCNK9"
+      ],
+      "gtex_brain13_mean_log2tpm": 3.3584,
+      "gtex_periph12_mean_log2tpm": 0.2616,
+      "cgr_floor_fraction_above": 1.0,
+      "cgr_tost_p": 0.5,
+      "twas_brain13_z": 2.73737,
+      "twas_brain13_p": 0.00619326041819695,
+      "cgr_acat_p": 0.0012202427179755677,
+      "visium_observed_stat": 0.27587,
+      "visium_layer_perm_p": 0.0033333333333333335,
+      "geo_dl_meta": {
+        "k_cohorts": 5,
+        "beta_dl": 0.060939,
+        "se_dl": 0.328527,
+        "z_dl": 0.185493,
+        "p_dl": 0.8528423586113338,
+        "tau2": 0.517669,
+        "i2_pct": 98.541,
+        "cochran_q": 274.14723,
+        "status": "ESTIMATED_DL_RANDOM_EFFECTS"
+      },
+      "geo_cohort_contrasts": [
+        {
+          "cohort": "GSE53987",
+          "n_obs": 205,
+          "n_genes": 5,
+          "beta_cr2": -0.05773,
+          "se_cr2": 0.13553,
+          "p_cr2": 0.6710320839391486
+        },
+        {
+          "cohort": "GSE48350",
+          "n_obs": 253,
+          "n_genes": 5,
+          "beta_cr2": 0.83929,
+          "se_cr2": 0.03953,
+          "p_cr2": 2.0715298102518144e-30
+        },
+        {
+          "cohort": "GSE132903",
+          "n_obs": 195,
+          "n_genes": 5,
+          "beta_cr2": -0.29568,
+          "se_cr2": 0.06165,
+          "p_cr2": 3.2169822970614394e-06
+        },
+        {
+          "cohort": "GSE110226",
+          "n_obs": 20,
+          "n_genes": 5,
+          "beta_cr2": -0.284,
+          "se_cr2": 0.19546,
+          "p_cr2": 0.1625471345205426
+        },
+        {
+          "cohort": "GSE8397",
+          "n_obs": 47,
+          "n_genes": 4,
+          "beta_cr2": 0.07615,
+          "se_cr2": 0.22677,
+          "p_cr2": 0.7400538559740799
+        }
+      ],
+      "coloc_120blk_pp_h4": 0.017771,
+      "coloc_completeness": "COMPLETE",
+      "coloc_prior_stability": "STABLE_FAIL",
+      "mr_anderson_rubin_stat": 24.91371,
+      "mr_anderson_rubin_p": 0.00035424673401694554,
+      "mr_ivw_p": 0.005469850918175641,
+      "ldsc_cis_enrichment_ratio": 6.4347,
+      "ldsc_chr_domain": "ChromosomeDomain.AUTOSOMAL",
+      "prs_stacking_cond": 2.3699,
+      "prs_stacking_status": "COMBINED_PREDICTION_STABLE",
+      "magma_min_bh_fdr": 0.0014169869360677822,
+      "enter_core_acat_omnibus_p": 0.0012202427179755677,
+      "enter_identify_v011": {
+        "contrast_survives_nuisance": true,
+        "hankel_numerical_rank": 1,
+        "fano_minimax_lower_bound": 0.0,
+        "assouad_lower_bound": 0.0,
+        "sequential_record_complete": true,
+        "minimum_evidence_cut_size": 3,
+        "partial_id_interval": [
+          -1.0,
+          1.0
+        ]
+      },
+      "fmap_bundle_sha256": "a0f9fb05bc94cfacb3edc390f9722edea064631c2a3a3ec69077bd6c446df4be",
+      "bot_miss_records": []
+    },
+    "targeted_r2_rescue_detail": null,
+    "enter_conjectures_v154_anchors": {
+      "bridge_id": "BRIDGE-004",
+      "bridge_title": "Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience",
+      "hypothesis_id": "HYP-EC-0022",
+      "hypothesis_title": "Resolve CONTEXT_DEPENDENCE on GENE:ABAT: CLM-107AvA-000 vs CLM-107BvX-000"
+    },
+    "subclaims": [
+      {
+        "subclaim_id": "ENeuro13_SC1_NEURO_SPATIAL",
+        "study_id": "ENeuro13",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "BrainToken_and_Visium3639_Laminar",
+        "stat_value": 0.27587,
+        "p_value": 0.0033333333333333335,
+        "supported": true
+      },
+      {
+        "subclaim_id": "ENeuro13_SC2_MULTIOMIC_COLOC_MR",
+        "study_id": "ENeuro13",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "HumanBrain_GEO_DL_Meta_and_120Blk_Coloc",
+        "stat_value": 0.017771,
+        "p_value": 0.8528423586113338,
+        "supported": false
+      },
+      {
+        "subclaim_id": "ENeuro13_SC3_IDENTIFY_STRUCTURAL",
+        "study_id": "ENeuro13",
+        "wave": "W2",
+        "domain_id": "ND05_Neurovascular_Glymphatic_BBB",
+        "axis": "ENTER_IDENTIFY_v011_and_CryoEM_Kabsch",
+        "stat_value": 0.08241441684382741,
+        "p_value": 0.00619326041819695,
+        "supported": true
+      }
+    ],
+    "bot_miss_records": [],
+    "bar_increment": 0
+  }
+}
