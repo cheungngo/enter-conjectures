@@ -1,11 +1,11 @@
-# BRIDGE-013: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 8 suites (8 studies)
+# BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 10 studies
 
-- **Source Connection:** `CONN-00032` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.61` | **Priority Score:** `73.75`
+- **Source Connection:** `CONN-00774` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.64` | **Priority Score:** `75.05`
 - **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:JPH2 across 8 suites.
+Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:JPH2 across 9 suites.
 
 ## Supporting Studies
 - `ATLAS_V9` (UNKNOWN)
@@ -16,6 +16,8 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `jnpjPONCO020` (jnpjPONCO)
 - `rAging055` (rAging)
 - `rBH036` (rBH)
+- `symmap553` (SymMap)
+- `symmap617` (SymMap)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

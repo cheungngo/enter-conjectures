@@ -1,5 +1,5 @@
 # Pathway Context Pack: POLYAMINE_HYPUSINATION (`PATHWAY:POLYAMINE_HYPUSINATION`)
-- Studies: 10 | Suites: 10
+- Studies: 11 | Suites: 11
 
 ## Claims
 - `CLM-084CvN-000` (084CvN/084C): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Polyamine/Hypusination (M13), Autophagy (M14) & Senescence vs Quiescence'}`
@@ -22,3 +22,5 @@
 - `CLM-rAging209-001` (rAging209/rAging): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rAging209', 'summary': 'Telomere Position Effect TPE_OLD <-> EIF5A Polyamine Hypusination (HYP-EC-0042, AA=4.96) Across Human Aging Tissues (W3/U; 25 live GEO cohorts n=2,594 + Deelen2019 GWAS + enter-mol v0.9.0 47 ChEMBL/25 PDB + 5,000-pair pe'}`
 - `CLM-rOnc009-000` (rOnc009/rOnc): REPORTS_PRIMARY_FINDING `{'summary': 'PROLIFERATION FIREWALL SEPARATES LINEAGE-SELECTIVE KRAS FROM PAN-ESSENTIAL HYPUSINATION/CCT: Across 227 PDAC/Lung/CRC DepMap 24Q4 lines (113 KRAS-hotspot-mutant), KRAS itself shows massive proliferation-independent mutant selectivity (d_adj=-2.21), whereas EIF', 'title': 'Pan-RAS / KRAS Adaptive Resistance (Daraxonrasib Era): EMT, VEGF-A, CCT/TRiC (TENS-0029) & Polyamine-Hypusination (ODC1/EIF5A/DOHH)'}`
 - `CLM-rOnc009-001` (rOnc009/rOnc): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'rOnc009', 'summary': 'PROLIFERATION FIREWALL SEPARATES LINEAGE-SELECTIVE KRAS FROM PAN-ESSENTIAL HYPUSINATION/CCT: Across 227 PDAC/Lung/CRC DepMap 24Q4 lines (113 KRAS-hotspot-mutant), KRAS itself shows massive proliferation-independent mutan'}`
+- `CLM-symmap537-000` (symmap537/SymMap): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (SymMap_501_1000_R3 DRIFT-153 live multi-omic + enter-mol v1.0.0 + enter-genomics gate passed, Tier A+, W6)', 'title': 'Epitranscriptomic m6A & Polyamine-Hypusination (WTAP, EIF5A, DOHH, ODC1) Splicing Crosstalk'}`
+- `CLM-symmap537-001` (symmap537/SymMap): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'symmap537', 'summary': 'PASS (SymMap_501_1000_R3 DRIFT-153 live multi-omic + enter-mol v1.0.0 + enter-genomics gate passed, Tier A+, W6)'}`

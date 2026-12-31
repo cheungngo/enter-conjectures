@@ -16,7 +16,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0010` | `CONTEXT_DEPENDENCE` | `GENE:BRCA1` | BRCA1 shows positive support in 084CvK (084C, grade A+) but refuted/negative outcome in jBJCancer311 (jBJCancer, grade D |
 | `TENS-0011` | `CONTEXT_DEPENDENCE` | `GENE:C4A` | C4A shows positive support in 074DvE (074D, grade A+) but refuted/negative outcome in 110EvS (110E, grade D). |
 | `TENS-0012` | `ORTHOGONAL_AXIS_TENSION` | `GENE:C9orf72` | C9orf72 shows positive support in 110EvAA (110E, grade A+) but refuted/negative outcome in 110EvG (110E, grade D). |
-| `TENS-0013` | `INSUFFICIENT_POWER` | `GENE:CCDC71L` | CCDC71L is positive in 083EvA (083E) but null/indeterminate in 083DvA (083D). |
+| `TENS-0013` | `CONTEXT_DEPENDENCE` | `GENE:CCDC71L` | CCDC71L shows positive support in 083EvA (083E, grade A) but refuted/negative outcome in symmap730 (SymMap, grade D). |
 | `TENS-0014` | `CONTEXT_DEPENDENCE` | `GENE:CCT3` | CCT3 shows positive support in 084DvS (084D, grade A+) but refuted/negative outcome in jBJCancer106 (jBJCancer, grade D) |
 | `TENS-0015` | `CONTEXT_DEPENDENCE` | `GENE:CD28` | CD28 shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jGeroSci043 (jGeroSci, grade  |
 | `TENS-0016` | `CONTEXT_DEPENDENCE` | `GENE:CD40` | CD40 shows positive support in 084EvAE (084E, grade A+) but refuted/negative outcome in ASD004 (ASD, grade D). |

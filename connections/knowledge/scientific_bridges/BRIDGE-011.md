@@ -1,8 +1,8 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 10 suites (24 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 10 suites (27 studies)
 
 - **Source Connection:** `CONN-00013` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `73.75`
-- **Flags:** `NONE`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.64` | **Priority Score:** `73.75`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
 Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 10 suites.

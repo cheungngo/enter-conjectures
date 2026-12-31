@@ -1,25 +1,20 @@
-# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene SYN1 converges across 11 suites (32 studies)
+# BRIDGE-020: Data-Driven Bridge (LINK-01): Shared gene ATP2A1 converges across 7 suites (7 studies)
 
-- **Source Connection:** `CONN-00060` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.57` | **Priority Score:** `78.25`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00002` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.58` | **Priority Score:** `73.75`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:SYN1 across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP2A1 across 7 suites.
 
 ## Supporting Studies
-- `104AvA` (104A)
-- `ASD439` (ASD)
-- `jGeroSci005` (jGeroSci)
-- `jMolPSY036` (jMolPSY)
-- `jMolPSY307` (jMolPSY)
-- `jTranslPSY160` (jTranslPSY)
-- `jnpjAging032` (jnpjAging)
-- `pttChiMed006` (pttChiMed)
-- `pttChiMed105` (pttChiMed)
-- `pttChiMed125` (pttChiMed)
-- `rAging019` (rAging)
-- `rAging108` (rAging)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN15vA` (CONN15)
+- `EMOL13vC` (EMOL13)
+- `jGeroSci032` (jGeroSci)
+- `jnpjPONCO008` (jnpjPONCO)
+- `rAging055` (rAging)
+- `symmap558` (SymMap)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

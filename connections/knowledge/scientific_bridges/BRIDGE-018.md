@@ -1,7 +1,7 @@
-# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 69 studies
+# BRIDGE-018: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 77 studies
 
-- **Source Connection:** `CONN-00761` (`LINK-20`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.6` | **Priority Score:** `79.55`
+- **Source Connection:** `CONN-00766` (`LINK-20`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.61` | **Priority Score:** `79.55`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary

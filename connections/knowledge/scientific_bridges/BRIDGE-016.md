@@ -1,21 +1,25 @@
-# BRIDGE-016: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
+# BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 13 suites (65 studies)
 
-- **Source Connection:** `CONN-00806` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.61` | **Priority Score:** `74.45`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00039` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `73.75`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 8 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 13 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02v0` (CONN02)
-- `EMOL13vC` (EMOL13)
-- `ENeuro32` (ENeuro)
-- `jGeroSci032` (jGeroSci)
-- `jnpjPONCO020` (jnpjPONCO)
-- `rAging055` (rAging)
-- `rBH036` (rBH)
+- `011EvBC` (011E)
+- `086SvC` (086S)
+- `ASD008` (ASD)
+- `ASD244` (ASD)
+- `ASD294` (ASD)
+- `ASD400` (ASD)
+- `ASD437` (ASD)
+- `ASD485` (ASD)
+- `CONN07AvP` (CONN07A)
+- `EMOL12vC` (EMOL12)
+- `jGeroSci091` (jGeroSci)
+- `jMolPSY065` (jMolPSY)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

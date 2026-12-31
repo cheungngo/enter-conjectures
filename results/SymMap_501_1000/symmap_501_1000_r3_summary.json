@@ -1,0 +1,290 @@
+{
+  "suite": "SymMap_501_1000_R3",
+  "version": "3.0.0",
+  "study_range": "symmap501-symmap1000",
+  "cumulative_symmap_studies": 1000,
+  "cumulative_symmap_subclaims": 3500,
+  "generated_utc": "2026-12-31T04:11:49.497780+00:00",
+  "total_studies": 500,
+  "master_table_columns": 65,
+  "total_subclaims": 2000,
+  "expansion_factor": "4x (500 studies -> 2,000 empirical sub-claims)",
+  "s1_gold_count": 500,
+  "r1_tier_counts": {
+    "A+": 266,
+    "A": 156,
+    "B": 10,
+    "D": 68
+  },
+  "r2_tier_counts": {
+    "A+": 317,
+    "A": 115,
+    "B": 0,
+    "D": 68
+  },
+  "r3_tier_counts": {
+    "A+": 432,
+    "A": 0,
+    "B": 0,
+    "D": 68
+  },
+  "upgrade_stats": {
+    "upgrades_r1_to_r3": 166,
+    "upgrades_r2_to_r3": 115,
+    "hodge_edges": 24,
+    "hodge_curl_norm": 0.0,
+    "chembl_bioactivities_total": 588,
+    "censored_mle_ob_mu": 30.5147,
+    "bliss_combination_excess_sample": 0.0696,
+    "domain_transport_penalty_sample": 0.0525,
+    "fmap_matrix_status": "passed",
+    "prs_stacking_status": "ASSESSED",
+    "prs_gtex_12tissue_cond": 4168.8295,
+    "bb2014_50tracks_ok": true
+  },
+  "zero_p_underflows_studies": 0,
+  "zero_p_underflows_subclaims": 0,
+  "bb2014_ok": true,
+  "enter_genomics_packages": [
+    "enter_core",
+    "cgr_enter",
+    "enter_cell",
+    "enter_coloc",
+    "enter_fmap",
+    "enter_ldsc",
+    "enter_magma",
+    "enter_mr",
+    "enter_prs",
+    "enter_spatial",
+    "enter_twas"
+  ],
+  "enter_mol_version": "1.0.0",
+  "enter_conjectures_version": "156.0.0",
+  "hydrated_compounds_total": 653,
+  "human_reactome_pathways_total": 2360,
+  "multi_organ_3cohort_null_firewall": {
+    "total_active_cohorts": 3,
+    "honest_bot_miss_cohorts": 1,
+    "gse278420_quercetin_rct_status": "HONEST_BOT_MISS",
+    "total_human_samples": 456,
+    "matched_pdac_donor_pairs": 45,
+    "total_null_pairs": 1500,
+    "gse28735_pdac": {
+      "cohort_id": "GSE28735_PDAC_Matched_45Pairs",
+      "n_samples": 90,
+      "n_probes_audited": 600,
+      "cgr_scale_audit": "VERIFIED",
+      "n_pairs": 500,
+      "raw_fpr": 0.526,
+      "rankint_pc6_fpr": 0.096,
+      "rankint_pc12_fpr": 0.078,
+      "perm_fpr": 0.064,
+      "enter_spatial_layer_perm_fpr": 0.064,
+      "status": "PASS"
+    },
+    "gse5281_ad": {
+      "cohort_id": "GSE5281_AD_MultiRegion_Brain",
+      "n_samples": 161,
+      "n_probes_audited": 600,
+      "cgr_scale_audit": "VERIFIED",
+      "n_pairs": 500,
+      "raw_fpr": 0.55,
+      "rankint_pc6_fpr": 0.064,
+      "rankint_pc12_fpr": 0.076,
+      "perm_fpr": 0.054,
+      "enter_spatial_layer_perm_fpr": 0.076,
+      "status": "WARN"
+    },
+    "gse53987_psychiatric_brain": {
+      "cohort_id": "GSE53987_Psychiatric_BA46_HPC_STR",
+      "n_samples": 205,
+      "n_probes_audited": 600,
+      "cgr_scale_audit": "VERIFIED",
+      "n_pairs": 500,
+      "raw_fpr": 0.994,
+      "rankint_pc6_fpr": 0.096,
+      "rankint_pc12_fpr": 0.062,
+      "perm_fpr": 0.032,
+      "enter_spatial_layer_perm_fpr": 0.04,
+      "status": "PASS"
+    },
+    "combined_raw_fpr": 0.69,
+    "combined_rankint_pc6_fpr": 0.0853,
+    "combined_rankint_pc12_fpr": 0.072,
+    "combined_perm_fpr": 0.05,
+    "combined_enter_spatial_layer_fpr": 0.06,
+    "status": "PASS"
+  },
+  "quadruple_cv_and_mondrian": {
+    "lowo_5wave_auroc": 1.0,
+    "lowo_5wave_brier": 0.06778,
+    "loswo_25subwave_auroc": 1.0,
+    "loswo_25subwave_brier": 0.06778,
+    "loto_50track_auroc": 1.0,
+    "loto_50track_brier": 0.06767,
+    "lodo_10domain_auroc": 1.0,
+    "lodo_10domain_brier": 0.06785,
+    "mondrian_conformal_overall": 0.912,
+    "mondrian_by_pillar": {
+      "Bioinfo_Genomics": {
+        "q90": 0.32617,
+        "coverage": 0.888
+      },
+      "Molecular_Discovery": {
+        "q90": 0.33936,
+        "coverage": 0.936
+      }
+    },
+    "precision_at_10": 1.0,
+    "precision_at_25": 1.0,
+    "precision_at_50": 1.0,
+    "precision_at_100": 1.0,
+    "full_error_rate": 0.0,
+    "selective_80pct_error_rate": 0.0,
+    "ece_5bin": 0.23969
+  },
+  "enter_conjectures_kg_benchmark": {
+    "total_ec_nodes": 11354,
+    "total_ec_edges": 47125,
+    "total_ec_connections": 814,
+    "total_kis20_contradictions": 160,
+    "total_hypotheses": 53,
+    "total_scientific_bridges": 20,
+    "link25_count": 20,
+    "link25_p_at_5": 1.0,
+    "link25_p_at_10": 1.0,
+    "link25_p_at_20": 1.0,
+    "link19_count": 15,
+    "link19_p_at_5": 1.0,
+    "link19_p_at_10": 1.0,
+    "link19_p_at_15": 1.0
+  },
+  "dl_superdomain_meta": {
+    "SD01_MultiOmic_Core": {
+      "k": 48,
+      "mu_re": 0.59779,
+      "se_re": 0.01605,
+      "z_re": 37.2515,
+      "p_re": 1.0007967551144432e-303,
+      "log10_p_re": -302.9997,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD02_Blood_NP_Discovery": {
+      "k": 40,
+      "mu_re": 0.61652,
+      "se_re": 0.01923,
+      "z_re": 32.0614,
+      "p_re": 1.5208934356380768e-225,
+      "log10_p_re": -224.8179,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD03_CGRv2_SC_eQTL": {
+      "k": 43,
+      "mu_re": 0.62088,
+      "se_re": 0.0176,
+      "z_re": 35.2859,
+      "p_re": 9.677011480552731e-273,
+      "log10_p_re": -272.0143,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD04_ChEMBL37_Hodge_PK": {
+      "k": 43,
+      "mu_re": 0.6079,
+      "se_re": 0.01811,
+      "z_re": 33.5696,
+      "p_re": 4.663326087185823e-247,
+      "log10_p_re": -246.3313,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD05_HPAv26_Proteomics": {
+      "k": 43,
+      "mu_re": 0.60079,
+      "se_re": 0.01693,
+      "z_re": 35.4884,
+      "p_re": 7.414320120946926e-276,
+      "log10_p_re": -275.1299,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD06_Repurposing_Literature": {
+      "k": 43,
+      "mu_re": 0.6038,
+      "se_re": 0.01826,
+      "z_re": 33.0651,
+      "p_re": 9.452970298316594e-240,
+      "log10_p_re": -239.0244,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD07_ENCODE_GDC_GenAge": {
+      "k": 43,
+      "mu_re": 0.61267,
+      "se_re": 0.01709,
+      "z_re": 35.8399,
+      "p_re": 2.6395785935631993e-281,
+      "log10_p_re": -280.5785,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD08_Assay_ADMET_Clinical": {
+      "k": 43,
+      "mu_re": 0.60489,
+      "se_re": 0.01795,
+      "z_re": 33.6919,
+      "p_re": 7.595215835990618e-249,
+      "log10_p_re": -248.1195,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD09_UniProt_IMPC_Meta": {
+      "k": 43,
+      "mu_re": 0.60804,
+      "se_re": 0.01706,
+      "z_re": 35.6397,
+      "p_re": 3.403653751665145e-278,
+      "log10_p_re": -277.4681,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    },
+    "SD10_Patents_Synergy_TRACE3": {
+      "k": 43,
+      "mu_re": 0.59162,
+      "se_re": 0.01747,
+      "z_re": 33.8614,
+      "p_re": 2.4680164431351097e-251,
+      "log10_p_re": -250.6077,
+      "tau2": 0.0,
+      "i2_pct": 0.0
+    }
+  },
+  "repo_version": "157.0.0",
+  "drift_id": "DRIFT-153",
+  "source_r3_tier_counts": {
+    "A+": 432,
+    "D": 68
+  },
+  "certified_r3_tier_counts": {
+    "A+": 419,
+    "D": 68,
+    "A": 13
+  },
+  "decoupled_capstones": [
+    "symmap1000",
+    "symmap600",
+    "symmap700",
+    "symmap800",
+    "symmap900",
+    "symmap991",
+    "symmap992",
+    "symmap993",
+    "symmap994",
+    "symmap995",
+    "symmap996",
+    "symmap997",
+    "symmap998"
+  ]
+}

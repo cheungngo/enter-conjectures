@@ -12,7 +12,7 @@
 - **TENS-0010** [`CONTEXT_DEPENDENCE`] (GENE:BRCA1): BRCA1 shows positive support in 084CvK (084C, grade A+) but refuted/negative outcome in jBJCancer311 (jBJCancer, grade D). (Claims: `CLM-084CvK-000` vs `CLM-jBJCancer311-000`)
 - **TENS-0011** [`CONTEXT_DEPENDENCE`] (GENE:C4A): C4A shows positive support in 074DvE (074D, grade A+) but refuted/negative outcome in 110EvS (110E, grade D). (Claims: `CLM-074DvE-000` vs `CLM-110EvS-000`)
 - **TENS-0012** [`ORTHOGONAL_AXIS_TENSION`] (GENE:C9orf72): C9orf72 shows positive support in 110EvAA (110E, grade A+) but refuted/negative outcome in 110EvG (110E, grade D). (Claims: `CLM-110EvAA-000` vs `CLM-110EvG-000`)
-- **TENS-0013** [`INSUFFICIENT_POWER`] (GENE:CCDC71L): CCDC71L is positive in 083EvA (083E) but null/indeterminate in 083DvA (083D). (Claims: `CLM-083EvA-000` vs `CLM-083DvA-000`)
+- **TENS-0013** [`CONTEXT_DEPENDENCE`] (GENE:CCDC71L): CCDC71L shows positive support in 083EvA (083E, grade A) but refuted/negative outcome in symmap730 (SymMap, grade D). (Claims: `CLM-083EvA-000` vs `CLM-symmap730-000`)
 - **TENS-0014** [`CONTEXT_DEPENDENCE`] (GENE:CCT3): CCT3 shows positive support in 084DvS (084D, grade A+) but refuted/negative outcome in jBJCancer106 (jBJCancer, grade D). (Claims: `CLM-084DvS-000` vs `CLM-jBJCancer106-000`)
 - **TENS-0015** [`CONTEXT_DEPENDENCE`] (GENE:CD28): CD28 shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jGeroSci043 (jGeroSci, grade D). (Claims: `CLM-CONN15vA-000` vs `CLM-jGeroSci043-000`)
 - **TENS-0016** [`CONTEXT_DEPENDENCE`] (GENE:CD40): CD40 shows positive support in 084EvAE (084E, grade A+) but refuted/negative outcome in ASD004 (ASD, grade D). (Claims: `CLM-084EvAE-000` vs `CLM-ASD004-000`)

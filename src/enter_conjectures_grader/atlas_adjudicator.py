@@ -3437,6 +3437,20 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "SymMap_501_1000" / "symmap_501_1000_r3_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-153",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite SymMap 501-1000 (symmap501..symmap1000)",
+                source_artifact="results/SymMap_501_1000/symmap_501_1000_r3_summary.json",
+                reported_value="SymMap_501_1000_R3 (v3.0.0): 500 studies (432 A+ / 0 A / 68 D, 500/500 S1_GOLD, 0 bare asserts, 0 /tmp/ leaks).",
+                verified_value="SymMap 501-1000 verified (0-assert src/suite_symmap_501_1000/ + verify_symmap_501_1000_r3.py, 516 quad-alias Merkle-sealed files) and 13 macro-wave/T100 governance & capstone studies (symmap600, 700, 800, 900, 991-998, 1000) decoupled A+ -> A (419 A+ / 13 A / 68 D, 500/500 S1_GOLD; first 1,000-study single suite in enter-conjectures).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-153 SymMap_501_1000_R3 integration applied in enter-conjectures-grader v2.141.0.",
+            )
+        )
+
     return issues
 
 

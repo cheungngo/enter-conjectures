@@ -1,5 +1,5 @@
 # Gene Context Pack: STIM1 (`GENE:STIM1`)
-- Studies: 79 | Suites: 27
+- Studies: 86 | Suites: 27
 
 ## Claims
 - `CLM-108EvI-000` (108EvI/108Ev): REPORTS_PRIMARY_FINDING `{'summary': 'STIM1 cg16105258 shows no significant training responsiveness in mature human muscle cohorts (small-sample CIs remain open; cross-context test does not confirm exercise sensitivity).', 'title': 'Independent evaluation of the STIM1 calcium methylation finding'}` [dir=DIRECTION_UNSPECIFIED, grade=U, ceiling=Observational public-cohort inference]

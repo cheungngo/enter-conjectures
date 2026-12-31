@@ -1,5 +1,5 @@
 # Gene Context Pack: ODC1 (`GENE:ODC1`)
-- Studies: 91 | Suites: 31
+- Studies: 94 | Suites: 31
 
 ## Claims
 - `CLM-108HvY-000` (108HvY/108Hv): REPORTS_PRIMARY_FINDING `{'summary': 'Live Open Targets v4 GraphQL query across 36 targets: A16 OXPHOS has 9/10 SM-tractable targets (7 clinical candidates), A28 Polyamine has 8/8 SM-tractable (2 clinical candidates, e.g. eflornithine/ODC1), A08 Lamina has 4/10 SM-tractable (0 candidates), vs CCT Grade D neg ctrl (0 clinical candidates)', 'title': 'Suite 108Hv Study (108HvY)'}` [dir=DIRECTION_UNSPECIFIED, grade=C, ceiling=Observational public-cohort inference]
