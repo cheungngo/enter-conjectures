@@ -20,25 +20,25 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v153_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "157.0.0", f"Expected 157.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.141.0", f"Expected 2.141.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.141.0", f"Expected grader 2.141.0, got {enter_conjectures_grader.__version__}")
-    _check(len(enter_conjectures.__suites__) == 158, f"Expected 158 suites, got {len(enter_conjectures.__suites__)}")
+    _check(enter_conjectures.__version__ == "158.0.0", f"Expected 157.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.142.0", f"Expected 2.141.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.142.0", f"Expected grader 2.141.0, got {enter_conjectures_grader.__version__}")
+    _check(len(enter_conjectures.__suites__) == 159, f"Expected 159 suites, got {len(enter_conjectures.__suites__)}")
     _check("SymMap" in enter_conjectures.__suites__, "SymMap missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_10743.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10743_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_11743.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 10743, f"Expected 10743 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 10743, f"Expected 10743 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 11743, f"Expected 11743 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 11743, f"Expected 11743 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 153, f"Expected 153 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 154, f"Expected 154 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-147" for d in dr_list), "DRIFT-147 missing from drift audit")
 
 
 def test_symmap_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_10743_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_10743.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_11743.json").read_text(encoding="utf-8"))
     sm_s = [s for s in sg["studies"] if s["suite"] == "SymMap"]
     sm_f = [f for f in fg["findings"] if f["suite"] == "SymMap"]
 
@@ -118,15 +118,15 @@ def test_v153_enter_connections_and_readme_convergence() -> None:
     kis = json.loads((REPO / "connections/knowledge/kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("all_passed") is True, f"KIS validation failed: {kis}")
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v157.0.0", f"Expected v157.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v158.0.0", f"Expected v157.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 157.0.0",
-        "total_studies: 10743",
-        "total_suites: 158",
-        "s1_gold_studies: 10569",
-        "tier_a_plus_findings: 6617",
+        "version: 158.0.0",
+        "total_studies: 11743",
+        "total_suites: 159",
+        "s1_gold_studies: 11569",
+        "tier_a_plus_findings: 7371",
         "## Suite `SymMap`",
         "DRIFT-147",
     ):

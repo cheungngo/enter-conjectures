@@ -1,5 +1,5 @@
 # Gene Context Pack: ESR1 (`GENE:ESR1`)
-- Studies: 91 | Suites: 26
+- Studies: 98 | Suites: 27
 
 ## Claims
 - `CLM-111CvD-000` (111CvD/111C): REPORTS_PRIMARY_FINDING `{'summary': 'Suite 111C-R2 (111CvD, 11/11 enter-genomics): SUPPORTED_REPLICATED [upgrades=2]', 'title': 'Estrogen Receptor (GPER1/ESR1/ESR2), ER-Ca2+ Plasticity & GTEx v2 54-Tissue Specificity'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

@@ -3451,6 +3451,20 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "DrUccADHD" / "DrUccADHD_ALL_1000_R3_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-154",
+                category="NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite DrUccADHD (DrUccADHD001..DrUccADHD1000)",
+                source_artifact="results/DrUccADHD/DrUccADHD_ALL_1000_R3_summary.json",
+                reported_value="DrUccADHD_ALL_1000_R3 (v3.0.0-MILLENNIUM-R3): 1,000 studies (772 A+ / 110 A / 7 B / 111 D, 1,000/1,000 S1_GOLD, 6,000 sub-claims, 0 bare asserts, 1 hardcoded /working_dir path).",
+                verified_value="DrUccADHD verified (container path remediated in src/suite_drucc_adhd/run_drucc_adhd_all_1000_r3.py, 0-assert verify_drucc_adhd_all_1000_r3.py, 1,016 quad-alias Merkle-sealed files) and 18 wave-end packaging/AST-governance/T100 capstone studies (DrUccADHD100, 200, 299, 399, 499, 599, 699, 799, 899, 991-999) decoupled A+ -> A (754 A+ / 128 A / 7 B / 111 D, 1,000/1,000 S1_GOLD; all 111 honest Tier D firewalled studies preserved).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-154 DrUccADHD_ALL_1000_R3 integration applied in enter-conjectures-grader v2.142.0.",
+            )
+        )
+
     return issues
 
 

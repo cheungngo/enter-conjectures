@@ -1,7 +1,7 @@
 # PATHWAY Dossier: PROTEOSTASIS
 
 - **Canonical ID:** `PATHWAY:PROTEOSTASIS`
-- **Studies:** 72 | **Suites:** 30
+- **Studies:** 77 | **Suites:** 31
 
 ## Linked Atomic Claims
 - `CLM-084CvO-000` (`084CvO` / `084C`): REPORTS_PRIMARY_FINDING `{'summary': 'COMPLETED (084C v2.0.0, internal_grade=A, bot_MISS=0)', 'title': 'Chaperonin CCT/TRiC Coordination & Proteostasis (M20)'}`

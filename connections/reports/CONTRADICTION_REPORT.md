@@ -9,7 +9,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0003` | `METADATA_CONFLICT` | `SRC-DISC` | Upstream source discrepancy detected. |
 | `TENS-0004` | `CONTEXT_DEPENDENCE` | `GENE:ABAT` | ABAT shows positive support in 107AvA (107A, grade A+) but refuted/negative outcome in 107BvX (107B, grade D). |
 | `TENS-0005` | `CONTEXT_DEPENDENCE` | `GENE:ATP2A2` | ATP2A2 shows positive support in 084DvT (084D, grade A+) but refuted/negative outcome in CONN02vD (CONN02, grade D). |
-| `TENS-0006` | `CONTEXT_DEPENDENCE` | `GENE:ATP5F1A` | ATP5F1A shows positive support in CONN02Cv0 (CONN02C, grade A+) but refuted/negative outcome in ENeuro94 (ENeuro, grade  |
+| `TENS-0006` | `CONTEXT_DEPENDENCE` | `GENE:ATP5F1A` | ATP5F1A shows positive support in CONN02Cv0 (CONN02C, grade A+) but refuted/negative outcome in DrUccADHD006 (DrUccADHD, |
 | `TENS-0007` | `CONTEXT_DEPENDENCE` | `GENE:ATP5F1B` | ATP5F1B shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jTranslPSY012 (jTranslPSY, |
 | `TENS-0008` | `CONTEXT_DEPENDENCE` | `GENE:B2M` | B2M shows positive support in 109AvN (109A, grade A) but refuted/negative outcome in jBJCancer021 (jBJCancer, grade D). |
 | `TENS-0009` | `CONTEXT_DEPENDENCE` | `GENE:BARD1` | BARD1 shows positive support in 084CvK (084C, grade A+) but refuted/negative outcome in rNutr386 (rNutr, grade D). |
@@ -17,7 +17,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0011` | `CONTEXT_DEPENDENCE` | `GENE:C4A` | C4A shows positive support in 074DvE (074D, grade A+) but refuted/negative outcome in 110EvS (110E, grade D). |
 | `TENS-0012` | `ORTHOGONAL_AXIS_TENSION` | `GENE:C9orf72` | C9orf72 shows positive support in 110EvAA (110E, grade A+) but refuted/negative outcome in 110EvG (110E, grade D). |
 | `TENS-0013` | `CONTEXT_DEPENDENCE` | `GENE:CCDC71L` | CCDC71L shows positive support in 083EvA (083E, grade A) but refuted/negative outcome in symmap730 (SymMap, grade D). |
-| `TENS-0014` | `CONTEXT_DEPENDENCE` | `GENE:CCT3` | CCT3 shows positive support in 084DvS (084D, grade A+) but refuted/negative outcome in jBJCancer106 (jBJCancer, grade D) |
+| `TENS-0014` | `CONTEXT_DEPENDENCE` | `GENE:CCT3` | CCT3 shows positive support in 084DvS (084D, grade A+) but refuted/negative outcome in DrUccADHD067 (DrUccADHD, grade D) |
 | `TENS-0015` | `CONTEXT_DEPENDENCE` | `GENE:CD28` | CD28 shows positive support in CONN15vA (CONN15, grade A+) but refuted/negative outcome in jGeroSci043 (jGeroSci, grade  |
 | `TENS-0016` | `CONTEXT_DEPENDENCE` | `GENE:CD40` | CD40 shows positive support in 084EvAE (084E, grade A+) but refuted/negative outcome in ASD004 (ASD, grade D). |
 | `TENS-0017` | `CONTEXT_DEPENDENCE` | `GENE:DOHH` | DOHH shows positive support in 083FvD (083F, grade A+) but refuted/negative outcome in symmap040 (SymMap, grade D). |
@@ -27,7 +27,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0021` | `CONTEXT_DEPENDENCE` | `GENE:ESR2` | ESR2 shows positive support in 111CvD (111C, grade A+) but refuted/negative outcome in pttChiMed343 (pttChiMed, grade D) |
 | `TENS-0022` | `CONTEXT_DEPENDENCE` | `GENE:FAAH` | FAAH shows positive support in 104AvA (104A, grade A+) but refuted/negative outcome in jMolPSY419 (jMolPSY, grade D). |
 | `TENS-0023` | `CONTEXT_DEPENDENCE` | `GENE:FLG` | FLG shows positive support in ASD177 (ASD, grade A+) but refuted/negative outcome in jGeroSci094 (jGeroSci, grade D). |
-| `TENS-0024` | `CONTEXT_DEPENDENCE` | `GENE:FOXRED2` | FOXRED2 shows positive support in 108JvK (108J, grade A+) but refuted/negative outcome in jMolPSY052 (jMolPSY, grade D). |
+| `TENS-0024` | `CONTEXT_DEPENDENCE` | `GENE:FOXRED2` | FOXRED2 shows positive support in 108JvK (108J, grade A+) but refuted/negative outcome in DrUccADHD095 (DrUccADHD, grade |
 | `TENS-0025` | `CONTEXT_DEPENDENCE` | `GENE:GLP1R` | GLP1R shows positive support in ASD187 (ASD, grade B) but refuted/negative outcome in CONN02vD (CONN02, grade D). |
 | `TENS-0026` | `CONTEXT_DEPENDENCE` | `GENE:GPER1` | GPER1 shows positive support in 111CvD (111C, grade A+) but refuted/negative outcome in jnpjPONCO184 (jnpjPONCO, grade D |
 | `TENS-0027` | `CONTEXT_DEPENDENCE` | `GENE:GPR139` | GPR139 shows positive support in 110AvH (110A, grade A+) but refuted/negative outcome in CONN15vC (CONN15, grade D). |
@@ -42,7 +42,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0036` | `CONTEXT_DEPENDENCE` | `GENE:LINC03112` | LINC03112 shows positive support in 110BvA (110B, grade A+) but refuted/negative outcome in CONN15vC (CONN15, grade D). |
 | `TENS-0037` | `CONTEXT_DEPENDENCE` | `GENE:LMNA` | LMNA shows positive support in ASD054 (ASD, grade A+) but refuted/negative outcome in 108IvC (108I, grade D). |
 | `TENS-0038` | `CONTEXT_DEPENDENCE` | `GENE:LMNB1` | LMNB1 shows positive support in ASD054 (ASD, grade A+) but refuted/negative outcome in jBJCancer043 (jBJCancer, grade D) |
-| `TENS-0039` | `CONTEXT_DEPENDENCE` | `GENE:MAPK3` | MAPK3 shows positive support in 011EvBC (011E, grade A+) but refuted/negative outcome in pttChiMed276 (pttChiMed, grade  |
+| `TENS-0039` | `CONTEXT_DEPENDENCE` | `GENE:MAPK3` | MAPK3 shows positive support in 011EvBC (011E, grade A+) but refuted/negative outcome in DrUccADHD114 (DrUccADHD, grade  |
 | `TENS-0040` | `CONTEXT_DEPENDENCE` | `GENE:NAMPT` | NAMPT shows positive support in 082AvD (082A, grade A+) but refuted/negative outcome in ASD035 (ASD, grade D). |
 | `TENS-0041` | `CONTEXT_DEPENDENCE` | `GENE:NDUFS1` | NDUFS1 shows positive support in CONN05CvD (CONN05C, grade A+) but refuted/negative outcome in ASD004 (ASD, grade D). |
 | `TENS-0042` | `CONTEXT_DEPENDENCE` | `GENE:NFKB1` | NFKB1 shows positive support in 109FvJ (109F, grade A+) but refuted/negative outcome in jBJCancer025 (jBJCancer, grade D |
@@ -66,8 +66,8 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0060` | `CONTEXT_DEPENDENCE` | `GENE:TBK1` | TBK1 shows positive support in 113AvJ (113A, grade A+) but refuted/negative outcome in jBJCancer241 (jBJCancer, grade D) |
 | `TENS-0061` | `ORTHOGONAL_AXIS_TENSION` | `GENE:TCF7` | TCF7 shows positive support in jBJCancer022 (jBJCancer, grade B) but refuted/negative outcome in jBJCancer215 (jBJCancer |
 | `TENS-0062` | `CONTEXT_DEPENDENCE` | `GENE:TCP1` | TCP1 shows positive support in EMOL01vV (EMOL01, grade A+) but refuted/negative outcome in jBJCancer106 (jBJCancer, grad |
-| `TENS-0063` | `CONTEXT_DEPENDENCE` | `GENE:TP53` | TP53 shows positive support in EMOL11vB (EMOL11, grade B) but refuted/negative outcome in jBJCancer002 (jBJCancer, grade |
-| `TENS-0064` | `CONTEXT_DEPENDENCE` | `GENE:TXNDC16` | TXNDC16 shows positive support in 108JvN (108J, grade A) but refuted/negative outcome in jTranslPSY153 (jTranslPSY, grad |
+| `TENS-0063` | `CONTEXT_DEPENDENCE` | `GENE:TP53` | TP53 shows positive support in DrUccADHD938 (DrUccADHD, grade A+) but refuted/negative outcome in jBJCancer002 (jBJCance |
+| `TENS-0064` | `CONTEXT_DEPENDENCE` | `GENE:TXNDC16` | TXNDC16 shows positive support in 108JvN (108J, grade A) but refuted/negative outcome in DrUccADHD095 (DrUccADHD, grade  |
 | `TENS-0065` | `CONTEXT_DEPENDENCE` | `GENE:UNC13A` | UNC13A shows positive support in 110EvAA (110E, grade A+) but refuted/negative outcome in CONN04vB (CONN04, grade D). |
 | `TENS-0066` | `CONTEXT_DEPENDENCE` | `GENE:VHL` | VHL shows positive support in 109DvC (109D, grade A) but refuted/negative outcome in jGeroSci158 (jGeroSci, grade D). |
 | `TENS-0067` | `CONTEXT_DEPENDENCE` | `PATHWAY:AUTOPHAGY` | AUTOPHAGY shows positive support in 084CvN (084C, grade A+) but refuted/negative outcome in jBJCancer239 (jBJCancer, gra |

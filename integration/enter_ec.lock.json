@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "150.0.0",
+  "enter_conjectures_version": "158.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 10743,
+  "total_studies": 11743,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -137,8 +137,8 @@
       "C6"
     ]
   },
-  "version": "157.0.0",
-  "total_suites": 158,
+  "version": "158.0.0",
+  "total_suites": 159,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
     "enter_genomics_version": "0.9.0",
@@ -721,9 +721,9 @@
     "bridge006_firewall_split": "8/8 ERAD CNS-balanced vs 8/8 KYN peripheral-bias",
     "ursodiol_bystander_inflation": 50.284
   },
-  "grader_version": "2.141.0",
-  "drift_issues": 130,
-  "latest_suite": "EMOL11 (Phase III Second Suite, 27 studies)",
+  "grader_version": "2.142.0",
+  "drift_issues": 154,
+  "latest_suite": "DrUccADHD (DrUccADHD_ALL_1000_R3, 1,000 studies)",
   "suite_conn04c_r1": {
     "version": "1.0.0",
     "studies": 9,
@@ -1748,5 +1748,31 @@
       "sealed": 30,
       "root": "195401cce7948d79e3eec6ebcb4c35235f82addb2668fd7cbf1656483e0c6464"
     }
+  },
+  "suite_drucc_adhd_all_1000_r3": {
+    "suite": "DrUccADHD",
+    "release": "DrUccADHD_ALL_1000_R3",
+    "version": "3.0.0-MILLENNIUM-R3",
+    "repo_release": "v158.0.0",
+    "study_range": "DrUccADHD001-DrUccADHD1000",
+    "studies": 1000,
+    "subclaims": 6000,
+    "s1_gold": 1000,
+    "drift_id": "DRIFT-154",
+    "decoupled_governance_capstones": 18,
+    "source_tiers": {
+      "D": 111,
+      "A+": 772,
+      "A": 110,
+      "B": 7
+    },
+    "certified_tiers": {
+      "D": 111,
+      "A+": 754,
+      "A": 128,
+      "B": 7
+    },
+    "sealed_files": 1016,
+    "merkle_root_sha256": "f6a5e74e9e40cf7c0e15efab9afbf988d3d1df31881a024b1e51c57f3a095d5a"
   }
 }

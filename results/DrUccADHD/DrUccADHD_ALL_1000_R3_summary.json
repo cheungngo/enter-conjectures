@@ -1,0 +1,162 @@
+{
+  "schema_version": "ENTER-SUITE-SUMMARY/2.0",
+  "suite": "DrUccADHD",
+  "source_suite_id": "DrUccADHD_ALL_1000_R3",
+  "version": "3.0.0-MILLENNIUM-R3",
+  "enter_conjectures_release": "v158.0.0",
+  "grader_version": "2.142.0",
+  "drift_audit_id": "DRIFT-154",
+  "timestamp_utc": "2026-12-31T06:05:08.086767+00:00",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda7 (v1.0.0) + TRACE 3.0 + Interval Pareto 3.0",
+  "total_studies": 1000,
+  "total_subclaims": 6000,
+  "rigor_distribution": {
+    "S1_GOLD": 1000
+  },
+  "source_finding_tier_distribution": {
+    "D": 111,
+    "A+": 772,
+    "A": 110,
+    "B": 7
+  },
+  "certified_finding_tier_distribution": {
+    "D": 111,
+    "A+": 754,
+    "A": 128,
+    "B": 7
+  },
+  "decoupled_governance_capstone_count": 18,
+  "decoupled_governance_capstone_ids": [
+    "DrUccADHD100",
+    "DrUccADHD200",
+    "DrUccADHD299",
+    "DrUccADHD399",
+    "DrUccADHD499",
+    "DrUccADHD599",
+    "DrUccADHD699",
+    "DrUccADHD799",
+    "DrUccADHD899",
+    "DrUccADHD991",
+    "DrUccADHD992",
+    "DrUccADHD993",
+    "DrUccADHD994",
+    "DrUccADHD995",
+    "DrUccADHD996",
+    "DrUccADHD997",
+    "DrUccADHD998",
+    "DrUccADHD999"
+  ],
+  "honest_tier_d_preserved": 111,
+  "quadruple_noncircular_cv": {
+    "loto_100track": {
+      "auroc": 0.8921,
+      "brier": 0.04518,
+      "mondrian_90_coverage": 0.8903,
+      "group_conformal_observed_coverage": 0.942,
+      "aurc": 0.02672,
+      "random_baseline_aurc": 0.059,
+      "beats_random_rejection": true,
+      "selective_risk_delta_at_80pct": -57.63
+    },
+    "lowo_10wave": {
+      "auroc": 0.8582,
+      "brier": 0.0455,
+      "mondrian_90_coverage": 0.8806,
+      "group_conformal_observed_coverage": 0.94,
+      "aurc": 0.04595,
+      "random_baseline_aurc": 0.059,
+      "beats_random_rejection": true,
+      "selective_risk_delta_at_80pct": -51.27
+    },
+    "lodo_10superdomain": {
+      "auroc": 0.8582,
+      "brier": 0.0455,
+      "mondrian_90_coverage": 0.8806,
+      "group_conformal_observed_coverage": 0.94,
+      "aurc": 0.04595,
+      "random_baseline_aurc": 0.059,
+      "beats_random_rejection": true,
+      "selective_risk_delta_at_80pct": -51.27
+    },
+    "loco_disjoint_chromosome": {
+      "auroc": 0.8968,
+      "brier": 0.04727,
+      "mondrian_90_coverage": 0.8847,
+      "group_conformal_observed_coverage": 0.938,
+      "aurc": 0.02547,
+      "random_baseline_aurc": 0.059,
+      "beats_random_rejection": true,
+      "selective_risk_delta_at_80pct": -55.51
+    }
+  },
+  "null_firewall_4000": {
+    "n_total_pairs": 4000,
+    "layer1_pgc_cross_chr_snps_n": 490,
+    "layer1_pgc_cross_chr_fpr005": 0.0633,
+    "layer1_pgc_mean_chi2": 1.0366,
+    "layer2_chembl_decoy_1000_fpr005": 0.077,
+    "layer3_gse53987_donor_perm_1500_fpr005": 0.0553,
+    "layer4_cross_chr_label_perm_1010_fpr005": 0.0426,
+    "combined_4000_fpr": 0.0585,
+    "min_empirical_p_spatial": 0.00025,
+    "ldsc_null_calibration_status": "CALIBRATED",
+    "ldsc_disagreement_class": "NullDisagreementClass.CONSISTENT",
+    "status": "CALIBRATED_PASS"
+  },
+  "link_audit": {
+    "link25_precision_at_5": 1.0,
+    "link25_precision_at_10": 1.0,
+    "link25_precision_at_25": 1.0,
+    "link19_precision_at_10": 1.0,
+    "ec_connections_total": 814,
+    "ec_contradictions_total": 160,
+    "ec_hypotheses_total": 53,
+    "ec_bridges_total": 20
+  },
+  "live_millennium_lake": {
+    "chembl_primary_targets": 60,
+    "chembl_total_rows": 12423,
+    "chembl_censored_rows": 1853,
+    "pdb_structures": 112,
+    "alphafold_v4_structures": 6,
+    "gnomad_unique_genes": 208,
+    "mygene_grch38_uniprot_genes": 359,
+    "string_ppi_edges": 1042,
+    "b3db_bbb_compounds": 7807,
+    "clingen_dosage_genes": 1555,
+    "mitocarta3_genes": 1035,
+    "ebi_gwas_v2_adhd_studies": 28,
+    "pubchem_pareto_compounds": 36,
+    "pubchem_pareto_winners": [
+      "amphetamine",
+      "methylphenidate"
+    ],
+    "human_geo_cohorts": {
+      "GSE53987_postmortem_BA46_STR_HPC": {
+        "n_samples": 205,
+        "n_genes_mapped": 344
+      },
+      "GSE52889_ADHD_methylphenidate": {
+        "n_samples": 4,
+        "n_genes_mapped": 344
+      },
+      "GSE205129_ADHD_WBC": {
+        "n_samples": 6,
+        "n_probes_audited": 138745
+      }
+    }
+  },
+  "pubchem_36_pareto_summary": {
+    "certainly_nondominated": [
+      "amphetamine",
+      "methylphenidate"
+    ],
+    "potentially_nondominated_count": 23,
+    "certainly_dominated_count": 11,
+    "active_axes_used": [
+      "bbb_logbb",
+      "cns_mpo",
+      "ligand_efficiency_proxy"
+    ]
+  }
+}

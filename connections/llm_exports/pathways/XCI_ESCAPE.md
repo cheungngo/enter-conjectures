@@ -1,5 +1,5 @@
 # Pathway Context Pack: XCI_ESCAPE (`PATHWAY:XCI_ESCAPE`)
-- Studies: 20 | Suites: 8
+- Studies: 22 | Suites: 9
 
 ## Claims
 - `CLM-011CvM-000` (011CvM/011C): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (011C v2.0.0, ENTER-SIS 4.4, outcome=REFUTED_OR_NULL, bot_MISS=0)', 'title': 'Sex and Chromosome X Developmental Architecture (Expression Sex Differences != XCI Escape)'}`
@@ -26,4 +26,4 @@
 - `CLM-ASD081-001` (ASD081/ASD): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD081', 'summary': 'Y-Chromosome Male-Specific Genes (`UTY`, `DDX3Y`, `NLGN4Y`, `KDM5D`) vs. X-Homolog Compensation (Wave 2, Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids; p=3.11e-03, q_BH500=3.30e-03; native enter-geno'}`
 - `CLM-ASD082-000` (ASD082/ASD): REPORTS_PRIMARY_FINDING `{'summary': 'Sex-Differential 450K DNA Methylation at Autosomal Bioenergetic & XCI Loci (`GSE53162`/`53924`/`38608`) (Wave 2, Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids; p=6.82e-06, q_BH500=8.65e-06; native enter-genomics R3)', 'title': 'Sex-Differential 450K DNA Methylation at Autosomal Bioenergetic & XCI Loci (`GSE53162`/`53924`/`38608`)'}`
 - `CLM-ASD082-001` (ASD082/ASD): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD082', 'summary': 'Sex-Differential 450K DNA Methylation at Autosomal Bioenergetic & XCI Loci (`GSE53162`/`53924`/`38608`) (Wave 2, Sex-Differential Bioenergetics, XCI Escape, `ESR2` & Neurosteroids; p=6.82e-06, q_BH500=8.65e-06; native en'}`
-- `CLM-jnpjPONCO051-000` (jnpjPONCO051/jnpjPONCO): REPORTS_PRIMARY_FINDING `{'summary': "Pan-Cancer Sex-Stratified XCI Escape (KDM6A/DDX3X) Bioenergetic Audit (BRIDGE-005, CONN14) — Non-sex-specific tumors (n_F=1379, n_M=2063): Female KDM6A XCI-escape elevation Cohen's d=0.8751 (p=1.82e-148).", 'title': 'Pan-Cancer Sex-Stratified XCI Escape (KDM6A/DDX3X) Bioenergetic Audit (BRIDGE-005, CONN14)'}`
+- `CLM-DrUccADHD092-000` (DrUccADHD092/DrUccADHD): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (DrUccADHD_ALL_1000_R3 DRIFT-154 live multi-omic + GEO/PubChem/ChEMBL/PDB + enter-mol v1.0.0 gate passed, Tier A+, W1)', 'title': 'Sex-Dependent 4:1 ADHD Bias & XCI-Escape Audit (KDM6A/DDX3X/USP9X/MAOA/MAOB; HYP-EC-0005/TENS-0083)'}`

@@ -4,7 +4,7 @@
 - **Evidence Tier:** `K1_CANONICAL_CONVERGENT`
 - **Causal Ceiling:** `L2_OBSERVATIONAL_ASSOCIATION`
 - **Priority Score:** `98.0`
-- **Matched Live Studies:** 951 across 51 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 109F)
+- **Matched Live Studies:** 962 across 52 suites (083H, 084C, 084D, 084E, 104D, 108Ev, 109A, 109B, 109C, 109D, 109E, 109F)
 
 ## Summary
 Links somatic cancer dependency and immune-evasion signatures with HIV host restriction and compensatory transcriptional resilience.
@@ -26,7 +26,6 @@ Links somatic cancer dependency and immune-evasion signatures with HIV host rest
 ## Contradictory / Opposing Evidence
 - `TENS-0008`
 - `TENS-0010`
-- `TENS-0014`
 - `TENS-0034`
 - `TENS-0035`
 - `TENS-0038`
@@ -34,6 +33,7 @@ Links somatic cancer dependency and immune-evasion signatures with HIV host rest
 - `TENS-0049`
 - `TENS-0055`
 - `TENS-0060`
+- `TENS-0061`
 
 ## Missing Evidence & Bottlenecks
 - Independent multi-ancestry replication cohort not yet verified across all matched suites

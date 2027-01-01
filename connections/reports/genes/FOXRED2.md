@@ -1,7 +1,7 @@
 # GENE Dossier: FOXRED2
 
 - **Canonical ID:** `GENE:FOXRED2`
-- **Studies:** 28 | **Suites:** 11
+- **Studies:** 114 | **Suites:** 29
 
 ## Linked Atomic Claims
 - `CLM-108JvK-000` (`108JvK` / `108J`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (108J-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)', 'title': 'Exact FOXRED2-6-Bromotryptophan Predecessor Audit (EC-002 -> 108J)'}`
@@ -10,6 +10,8 @@
 - `CLM-108JvM-001` (`108JvM` / `108J`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108JvM', 'summary': 'PASS (108J-R2, ENTER-SIS 4.4, verdict=PARTIALLY_SUPPORTED, bot_MISS=0)'}`
 - `CLM-108JvN-000` (`108JvN` / `108J`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (108J-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)', 'title': 'Symmetric FOXRED2 vs TXNDC16 Competing-Locus Adjudication'}`
 - `CLM-108JvN-001` (`108JvN` / `108J`): IMPLICATED_IN_STUDY_FINDING `{'study_id': '108JvN', 'summary': 'PASS (108J-R2, ENTER-SIS 4.4, verdict=SUPPORTED, bot_MISS=0)'}`
+- `CLM-ASD045-000` (`ASD045` / `ASD`): REPORTS_PRIMARY_FINDING `{'summary': 'ERAD & Protein Quality Control (`FOXRED2`–`TXNDC16`–`SEL1L`–`SYVN1`) in ASD Cortical Neurons (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=6.18e-04, q_BH500=6.75e-04; native enter-genomics R3)', 'title': 'ERAD & Protein Quality Control (`FOXRED2`–`TXNDC16`–`SEL1L`–`SYVN1`) in ASD Cortical Neurons'}`
+- `CLM-ASD045-001` (`ASD045` / `ASD`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ASD045', 'summary': 'ERAD & Protein Quality Control (`FOXRED2`–`TXNDC16`–`SEL1L`–`SYVN1`) in ASD Cortical Neurons (Wave 2, Excitotoxicity, ER–$\\text{Ca}^{2+}$, ERAD & Synaptic Proteostasis; p=6.18e-04, q_BH500=6.75e-04; native enter-genomics'}`
 - `CLM-CONN03CvA-000` (`CONN03CvA` / `CONN03C`): REPORTS_PRIMARY_FINDING `{'summary': 'Paralog divergence in GSE125583 AD fusiform (N=289) & GSE174367 AD PFC (61,472 nuclei): TXNDC16<->CGR01 strengthens after RBFOX3+glia+AD control (+0.325->+0.489, p=8.91e-19), FOXRED2 collapses (+0.556->-0.023)', 'title': 'FOXRED2/TXNDC16 ERAD Coupling to CGR01-ER Ca2+ & SIRT5-CCT in AD Fusiform (GSE125583, N=289) & AD PFC snRNA (GSE174367)'}`
 - `CLM-CONN03CvA-001` (`CONN03CvA` / `CONN03C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN03CvA', 'summary': 'Paralog divergence in GSE125583 AD fusiform (N=289) & GSE174367 AD PFC (61,472 nuclei): TXNDC16<->CGR01 strengthens after RBFOX3+glia+AD control (+0.325->+0.489, p=8.91e-19), FOXRED2 collapses (+0.556->-0.023)'}`
 - `CLM-CONN03CvB-000` (`CONN03CvB` / `CONN03C`): REPORTS_PRIMARY_FINDING `{'summary': '3/3 cross-disorder Steiger replication (GSE125583 AD Z=+3.60, GSE80655 Psych Z=+7.95, GSE68719 PD Z=+3.42): TXNDC16 couples more strongly to core ERAD (SEL1L/SYVN1/VCP) than kynurenine (IDO1/KMO/KYNU)', 'title': 'Cross-Disorder Replication of FOXRED2/TXNDC16 ERAD vs Kynurenine Stress (GSE80655 N=281 & GSE68719 N=73)'}`
@@ -22,5 +24,3 @@
 - `CLM-CONN03CvE-001` (`CONN03CvE` / `CONN03C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN03CvE', 'summary': 'BRIDGE-006 GTEx v8 54-tissue peripheral-to-CNS firewall achieves 100% split: 8/8 ERAD genes CNS_INTRINSIC_BALANCED (FOXRED2 0.19x, TXNDC16 0.29x) vs 8/8 kynurenine genes PERIPHERAL_POWER_BIAS_RISK (TDO2 251.7x, KYNU 75.5'}`
 - `CLM-CONN05CvB-000` (`CONN05CvB` / `CONN05C`): REPORTS_PRIMARY_FINDING `{'summary': '12-locus x 5-ancestry portability & Fst atlas: 5/11 eQTL-mapped loci flagged AFR_LD_PORTABILITY_DECAY_FLAG (OAS1 0.048, FOXRED2 0.077, SRL 0.244 Fst=0.1804, APOBEC3G 0.367, ORAI1 0.381), 6 portable, IL7R bot_MISS[no_eqtl_rsid]', 'title': '12-Locus x 5-Ancestry (EUR/EAS/AFR/AMR/SAS) Allele-Frequency (Fst) & LD Portability Atlas'}`
 - `CLM-CONN05CvB-001` (`CONN05CvB` / `CONN05C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05CvB', 'summary': '12-locus x 5-ancestry portability & Fst atlas: 5/11 eQTL-mapped loci flagged AFR_LD_PORTABILITY_DECAY_FLAG (OAS1 0.048, FOXRED2 0.077, SRL 0.244 Fst=0.1804, APOBEC3G 0.367, ORAI1 0.381), 6 portable, IL7R bot_MISS[no_eqtl'}`
-- `CLM-CONN05CvF-000` (`CONN05CvF` / `CONN05C`): REPORTS_PRIMARY_FINDING `{'summary': '54-tissue GTEx v8 Peripheral-to-CNS Power Bias Firewall across 16 targets: 4 PERIPHERAL_POWER_BIAS_RISK (IL7R 148.5x, APOBEC3G 22.1x, ORAI1 12.3x, OAS1 7.9x), 6 Balanced, 6 CNS_ENRICHED_BLOOD_BLIND (FOXRED2 0.024x, ABAT 0.040x)', 'title': 'Multi-Tissue GTEx v8 (54 Tissues) Peripheral-to-CNS Power Bias Atlas Across 12 Flagship CONN + 4 Tension Targets'}`
-- `CLM-CONN05CvF-001` (`CONN05CvF` / `CONN05C`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN05CvF', 'summary': '54-tissue GTEx v8 Peripheral-to-CNS Power Bias Firewall across 16 targets: 4 PERIPHERAL_POWER_BIAS_RISK (IL7R 148.5x, APOBEC3G 22.1x, ORAI1 12.3x, OAS1 7.9x), 6 Balanced, 6 CNS_ENRICHED_BLOOD_BLIND (FOXRED2 0.024x, ABAT '}`
