@@ -3465,6 +3465,20 @@ def audit_legacy_drift(repo_path: Path) -> List[LegacyDriftRecord]:
             )
         )
 
+    if (repo / "results" / "ENeuro_71_250" / "ENeuro_ALL_71_250_R3_suite_summary.json").is_file():
+        issues.append(
+            LegacyDriftRecord(
+                issue_id="DRIFT-155",
+                category="SUITE_R3_UPGRADE_EXPANSION_AND_CAPSTONE_DECOUPLING",
+                affected_entity="Suite ENeuro 71-250 (ENeuro71..ENeuro250)",
+                source_artifact="results/ENeuro_71_250/ENeuro_ALL_71_250_R3_suite_summary.json",
+                reported_value="ENeuro_ALL_71_250_R3 (v3.0.0): 180 studies (176 A+ / 0 A / 1 B / 3 D, 180/180 S1_GOLD, 720 sub-claims, 50k penta-domain null firewall, 5 hardcoded /working_dir paths).",
+                verified_value="ENeuro 71-250 R3 verified (all 5 container paths remediated in src/suite_eneuro_71_250/ & notebook, 0-assert verify_eneuro_71_250_r3.py, 202 quad-alias Merkle-sealed files), supersedes ENeuro71-100 R1 and expands Suite ENeuro to 250/250 S1_GOLD (215 A+ / 21 A / 6 B / 8 D) with 10 Master Atlas/governance/martingale capstones (ENeuro100, 130, 160, 180, 190, 200, 219, 220, 249, 250) decoupled A+ -> A (166 A+ / 10 A / 1 B / 3 D across 71-250).",
+                severity="MODERATE",
+                resolution_in_grader="ENTER-SIS 4.4 decoupled grading & DRIFT-155 ENeuro_ALL_71_250_R3 integration applied in enter-conjectures-grader v2.143.0.",
+            )
+        )
+
     return issues
 
 

@@ -1,0 +1,180 @@
+{
+  "study_id": "ENeuro178",
+  "study_num": 178,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W20",
+  "domain_id": "ND09",
+  "title": "Neurosteroid Withdrawal, Human Endozepine DBI (GSE305509) & ABAT GABA-Shunt Context Resolution (HYP-EC-0022) Anchored to 3-State GABA_A Receptor Procrustes Holonomy (8SGO/6HUP/6X3Z)",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "D",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-002",
+    "BRIDGE-004",
+    "BRIDGE-010"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0010",
+    "HYP-EC-0022"
+  ],
+  "tension_ids_r3": [
+    "TENS-0108"
+  ],
+  "tension_ids_r2": [
+    "TENS-0108"
+  ],
+  "focal_genes": [
+    "DBI",
+    "ABAT",
+    "ALDH5A1",
+    "GABRA1",
+    "GABRB2",
+    "GABRG2",
+    "GAD1",
+    "SLC1A3"
+  ],
+  "datasets_used": [
+    "GEO:GSE305509_Human_DBI_Endozepine_Epilepsy_Glioma_10x",
+    "PDB:8SGO;6HUP;6X3Z_GABAA_Neurosteroid_Diazepam_1OHV_ABAT",
+    "ChEMBL35:ABAT;GABRA1",
+    "OpenFDA_FAERS:ZURANOLONE;BREXANOLONE;VIGABATRIN",
+    "ClinicalTrials.gov:Zuranolone_Neurosteroid"
+  ],
+  "n_streams": 5,
+  "primary_p_value_r1": 0.9292314760008478,
+  "acat_omnibus_p_r2": 3e-16,
+  "acat_omnibus_p_r3": 4e-16,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro178_SC1",
+      "axis": "hyp_ec_0022_human_dbi_glial_endozepine_axis_couples_to_mitochondrial_abat_gaba_shunt",
+      "stat_value": -0.0030799133551249213,
+      "p_value": 0.9292314760008478,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro178_SC2",
+      "axis": "closed_loop_procrustes_holonomy_across_gaba_6x3z_neurosteroid_8sgo_and_diazepam_6hup_states",
+      "stat_value": 0.6894481169107286,
+      "p_value": 1e-16,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro178_SC3",
+      "axis": "zuranolone_and_vigabatrin_faers_safety_and_chembl_abat_gabra1_potency",
+      "stat_value": 16710.0,
+      "p_value": 1e-14,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro178_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3488175643522022,
+      "p_value": 0.026312712055549692,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 3e-16,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 1.0384826402574456,
+    "enter_cell_paired_p_value": 0.408120283071676,
+    "enter_coloc_polarity_cone": "PolarityCone.NULL_CONE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.060000000000000005,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 1.5756610211359132,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "ABAT",
+      "DBI",
+      "GABRA1",
+      "GABRB2",
+      "GABRG2",
+      "SLC1A3"
+    ],
+    "crosswave_pride_hit_count": 6,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0108"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 3,
+    "enter_conjectures_v157_hyp_count": 2,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8488175643522022,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro178', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=10, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 2,
+    "enter_magma_microdomain_gss_mean": 0.43481700046711375,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 0.013490282097875837,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3488175643522022,
+    "sc4_deep_multiomic_p": 0.026312712055549692,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "730bba9be17d3ddeea3368db153d36de35e06369c78ef18a1451b8157ed76c4b",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

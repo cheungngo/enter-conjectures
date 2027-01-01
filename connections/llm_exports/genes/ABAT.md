@@ -1,5 +1,5 @@
 # Gene Context Pack: ABAT (`GENE:ABAT`)
-- Studies: 74 | Suites: 28
+- Studies: 77 | Suites: 28
 
 ## Claims
 - `CLM-107AvA-000` (107AvA/107A): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (107A vNext, ENTER-SIS 4.4, outcome=REPLICATED_MULTI_OMIC, bot_MISS=3)', 'title': 'Live GTEx v10 (eQTL Catalogue R8) Multi-Tissue cis-eQTL & sQTL (66 Signals, 17 Strong IVs; ABAT rs1273387 F=106.8)'}` [dir=DIRECTION_UNSPECIFIED, grade=A+, ceiling=Observational public-cohort inference]

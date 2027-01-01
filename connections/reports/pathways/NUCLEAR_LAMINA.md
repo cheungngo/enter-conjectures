@@ -1,7 +1,7 @@
 # PATHWAY Dossier: NUCLEAR_LAMINA
 
 - **Canonical ID:** `PATHWAY:NUCLEAR_LAMINA`
-- **Studies:** 55 | **Suites:** 23
+- **Studies:** 59 | **Suites:** 23
 
 ## Linked Atomic Claims
 - `CLM-083HvI-000` (`083HvI` / `083H`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability — COMPLETED_EMPIRICAL', 'title': 'Nuclear Lamina, Subtelomeric Architecture and Regulatory Instability'}`
@@ -22,5 +22,5 @@
 - `CLM-CONN11vF-001` (`CONN11vF` / `CONN11`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'CONN11vF', 'summary': 'SUPPORTED_PROTEIN_VALIDATION: HPA v26.0 confirms nuclear-lamina, ER/SR, plasma-membrane, and IHC antibody support across all 8 CONN11 proteins.'}`
 - `CLM-EGC-sci-v17X-03-entergeno-000` (`EGC-sci-v17X-03-entergeno` / `ENTERGENO3`): REPORTS_PRIMARY_FINDING `{'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]', 'title': 'Nuclear Lamina Cohort-Deletion Stability Audit'}`
 - `CLM-EGC-sci-v17X-03-entergeno-001` (`EGC-sci-v17X-03-entergeno` / `ENTERGENO3`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'EGC-sci-v17X-03-entergeno', 'summary': 'Nuclear Lamina Cohort-Deletion Stability Audit [EMPIRICAL_DEPOSITED_REPLAY, R6]'}`
-- `CLM-ENeuro35-000` (`ENeuro35` / `ENeuro`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (ENeuro_ALL_01_70_R2 DRIFT-151 live public multi-modal neural-molecular gate passed, Tier A+)', 'title': '16-Modality Fannes-Audenaert-Petz Quantization Audit, 80/80 Algorithm Closure & GSE53890 Nuclear-Lamina Senescence'}`
-- `CLM-ENeuro35-001` (`ENeuro35` / `ENeuro`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ENeuro35', 'summary': 'PASS (ENeuro_ALL_01_70_R2 DRIFT-151 live public multi-modal neural-molecular gate passed, Tier A+)'}`
+- `CLM-ENeuro171-000` (`ENeuro171` / `ENeuro`): REPORTS_PRIMARY_FINDING `{'summary': 'PASS (ENeuro_ALL_71_250_R3 DRIFT-155 live multi-modal neural-molecular R3 gate passed, Tier A+, W20)', 'title': 'ER Store-Operated Ca2+ Entry (STIM1/ORAI1, 7KR5/4HKR) <-> Nuclear Lamina (LMNA/LMNB1, 7R5K) & ERAD TXNDC16 Testing HYP-EC-0042 & HYP-EC-0048'}`
+- `CLM-ENeuro171-001` (`ENeuro171` / `ENeuro`): IMPLICATED_IN_STUDY_FINDING `{'study_id': 'ENeuro171', 'summary': 'PASS (ENeuro_ALL_71_250_R3 DRIFT-155 live multi-modal neural-molecular R3 gate passed, Tier A+, W20)'}`

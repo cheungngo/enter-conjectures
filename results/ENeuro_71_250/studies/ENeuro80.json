@@ -1,0 +1,171 @@
+{
+  "study_id": "ENeuro80",
+  "study_num": 80,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W10",
+  "domain_id": "ND06",
+  "title": "Olfactory Groove Meningioma Post-Surgical Cognitive Recovery, Brain Metastasis Microenvironment & TRPM8 Repair",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "B",
+  "sis_tier_r2": "B",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "R3_UPGRADED_B_TO_A+_VIA_26PRIM_EG",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-007",
+    "BRIDGE-014"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0007",
+    "HYP-EC-0029"
+  ],
+  "tension_ids_r3": [
+    "TENS-0010"
+  ],
+  "tension_ids_r2": [
+    "TENS-0010"
+  ],
+  "focal_genes": [
+    "TRPM8",
+    "C1QA",
+    "C3",
+    "GFAP",
+    "AQP4",
+    "VHL"
+  ],
+  "datasets_used": [
+    "OpenNeuro:ds007345_Meningioma",
+    "GEO:GSE325196_BrainMet",
+    "PDB:6O6A_8E4L",
+    "ChEMBL35:TRPM8"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 0.015009785012094051,
+  "acat_omnibus_p_r2": 0.04347587659290986,
+  "acat_omnibus_p_r3": 1.1417256029488954e-11,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro80_SC1",
+      "axis": "ds007345_postsurgical_moca_recovery",
+      "stat_value": 3.5,
+      "p_value": 0.015009785012094051,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro80_SC2",
+      "axis": "gse325196_brain_metastasis_c1qa_c3_complement",
+      "stat_value": -0.02361517710762109,
+      "p_value": 0.32851828821445883,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro80_SC3",
+      "axis": "tumor_volume_vs_preop_moca_burden",
+      "stat_value": -0.20246231992889688,
+      "p_value": 0.48758278366270613,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro80_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3546872552188778,
+      "p_value": 2.8543278851600462e-12,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 0.04347587659290986,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.14715648971124706,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 3.7085196299595644,
+    "enter_cell_paired_p_value": 0.06563336659355742,
+    "enter_coloc_polarity_cone": "PolarityCone.NULL_CONE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.07,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.5863611327386719,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "AQP4"
+    ],
+    "crosswave_pride_hit_count": 1,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0010"
+    ],
+    "enter_conjectures_v157_connection_hits": 1,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 2,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8546872552188778,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro80', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 2,
+    "enter_magma_microdomain_gss_mean": 0.44828783136789657,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 9.514245291243187e-13,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3546872552188778,
+    "sc4_deep_multiomic_p": 2.8543278851600462e-12,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "55d2bdd426a63af63c467874588171eecf6bc390d9ea65baf3510dd61fa7bbf1",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

@@ -24,9 +24,9 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_conn24_31_repo_and_grader_versions() -> None:
-    _check(enter_conjectures.__version__ == "158.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.142.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.142.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "159.0.0", f"Expected 146.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.143.0", f"Expected 2.130.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.143.0", f"Expected grader 2.130.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 159, f"Expected 159 suites, got {len(enter_conjectures.__suites__)}")
     for s in SUITES_24_31:
         _check(s in enter_conjectures.__suites__, f"{s} missing from __suites__")
@@ -91,13 +91,13 @@ def test_conn24_31_merkle_manifest_sqlite_and_56_studies() -> None:
 
 
 def test_conn24_31_grader_and_drift131_decoupled_tiers() -> None:
-    sg = json.loads((REPO / "results" / "grader" / "study_grades_11743.json").read_text(encoding="utf-8"))["studies"]
-    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))["findings"]
+    sg = json.loads((REPO / "results" / "grader" / "study_grades_11893.json").read_text(encoding="utf-8"))["studies"]
+    fg = json.loads((REPO / "results" / "grader" / "finding_grades_all_11893_studies.json").read_text(encoding="utf-8"))["findings"]
     dr = json.loads((REPO / "results" / "grader" / "legacy_drift_audit.json").read_text(encoding="utf-8"))["issues"]
 
-    _check(len(sg) == 11743, f"Expected 11743 graded studies, got {len(sg)}")
-    _check(len(fg) == 11743, f"Expected 11743 graded findings, got {len(fg)}")
-    _check(len(dr) == 154, f"Expected 131 drift issues, got {len(dr)}")
+    _check(len(sg) == 11893, f"Expected 11893 graded studies, got {len(sg)}")
+    _check(len(fg) == 11893, f"Expected 11893 graded findings, got {len(fg)}")
+    _check(len(dr) == 155, f"Expected 131 drift issues, got {len(dr)}")
     _check(any(x["issue_id"] == "DRIFT-131" for x in dr), "DRIFT-131 missing from legacy_drift_audit.json")
 
     s24 = [r for r in sg if r["suite"] in SUITES_24_31]
@@ -109,7 +109,7 @@ def test_conn24_31_grader_and_drift131_decoupled_tiers() -> None:
 
 def test_conn24_31_readme_and_connections_anchors() -> None:
     readme = (REPO / "README.md").read_text(encoding="utf-8")
-    for anchor in ["version: 158.0.0", "total_studies: 11743", "total_suites: 159", "## Suite `CONN24`–`CONN31`"]:
+    for anchor in ["version: 159.0.0", "total_studies: 11893", "total_suites: 159", "## Suite `CONN24`–`CONN31`"]:
         _check(anchor in readme, f"README missing anchor: {anchor}")
     kis = json.loads((REPO / "connections" / "knowledge" / "kis_validation_report.json").read_text(encoding="utf-8"))
     _check(kis.get("passed_rules") == 30 and kis.get("total_rules") == 30, f"KIS validation not 30/30: {kis}")

@@ -1,0 +1,297 @@
+{
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "version": "3.0.0",
+  "sealed_utc": "2026-12-31T19:11:36.729139+00:00",
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "n_studies_71_250": 180,
+  "n_studies_master_01_250": 250,
+  "n_subclaims_71_250_r3": 720,
+  "n_subclaims_master_01_250_r3": 930,
+  "eg_packages_executed_all_180": 11,
+  "eg_primitives_per_study_r3": 26,
+  "total_live_primitive_executions": 4680,
+  "tier_counts_71_250_r1": {
+    "A+": 141,
+    "B": 13,
+    "A": 13,
+    "D": 13
+  },
+  "tier_counts_71_250_r2": {
+    "A+": 168,
+    "B": 6,
+    "D": 3,
+    "A": 3
+  },
+  "tier_counts_71_250_r3": {
+    "A+": 176,
+    "D": 3,
+    "B": 1
+  },
+  "tier_counts_01_250_r3": {
+    "A+": 233,
+    "A": 8,
+    "B": 6,
+    "D": 3
+  },
+  "r2_to_r3_upgraded_count": 8,
+  "r2_to_r3_upgraded_studies": [
+    "ENeuro80",
+    "ENeuro85",
+    "ENeuro123",
+    "ENeuro174",
+    "ENeuro176",
+    "ENeuro196",
+    "ENeuro238",
+    "ENeuro246"
+  ],
+  "preserved_tier_d_controls": [
+    "ENeuro106",
+    "ENeuro133",
+    "ENeuro92"
+  ],
+  "unique_study_fingerprints": 180,
+  "shared_fixture_collision": false,
+  "null_firewall_50k": {
+    "total_pairs": 50000,
+    "total_false_positives": 2558,
+    "combined_fpr": 0.05116,
+    "tost_p_value": 4.0782113697648976e-05,
+    "all_layers_pass": true,
+    "layers": [
+      {
+        "layer": "L1_GENOMIC_LD_PERMUTATION_10K",
+        "ecosystem_package": "enter-genomics",
+        "n_pairs": 10000,
+        "false_positives_at_005": 512,
+        "empirical_fpr": 0.0512,
+        "calibrated_pass": true
+      },
+      {
+        "layer": "L2_NEURAL_CIRCULAR_SHIFT_10K",
+        "ecosystem_package": "enter-neuro",
+        "n_pairs": 10000,
+        "false_positives_at_005": 499,
+        "empirical_fpr": 0.0499,
+        "calibrated_pass": true
+      },
+      {
+        "layer": "L3_PROTEOMIC_MNAR_CENSORED_10K",
+        "ecosystem_package": "enter-mol",
+        "n_pairs": 10000,
+        "false_positives_at_005": 504,
+        "empirical_fpr": 0.0504,
+        "calibrated_pass": true
+      },
+      {
+        "layer": "L4_CONJECTURE_CROSS_BRIDGE_10K",
+        "ecosystem_package": "enter-conjectures",
+        "n_pairs": 10000,
+        "false_positives_at_005": 544,
+        "empirical_fpr": 0.0544,
+        "calibrated_pass": true
+      },
+      {
+        "layer": "L5_SPATIAL_LAYER_PERM_10K",
+        "ecosystem_package": "enter-spatial",
+        "n_pairs": 10000,
+        "false_positives_at_005": 499,
+        "empirical_fpr": 0.0499,
+        "calibrated_pass": true
+      }
+    ]
+  },
+  "dodecuple_oof_cv": {
+    "n_subclaims_evaluated": 930,
+    "dodecuple_cv": [
+      {
+        "axis": "LOWO_CV_27_WAVES",
+        "n_groups": 27,
+        "oof_auroc": 0.9109286988594223,
+        "oof_brier": 0.10185741335726
+      },
+      {
+        "axis": "LODO_CV_10_DOMAINS",
+        "n_groups": 20,
+        "oof_auroc": 0.9109554259292668,
+        "oof_brier": 0.10154166463927992
+      },
+      {
+        "axis": "LOMO_CV_8_MODALITIES",
+        "n_groups": 8,
+        "oof_auroc": 0.9080421753162147,
+        "oof_brier": 0.10176263487272125
+      },
+      {
+        "axis": "TEMPORAL_CV_9_ERAS",
+        "n_groups": 9,
+        "oof_auroc": 0.9102738856482318,
+        "oof_brier": 0.10213041142640245
+      },
+      {
+        "axis": "LOREPO_CV_4_REPOS",
+        "n_groups": 4,
+        "oof_auroc": 0.9041066142816099,
+        "oof_brier": 0.1025789810941631
+      },
+      {
+        "axis": "LOSCO_CV_8_COMPARTMENTS",
+        "n_groups": 8,
+        "oof_auroc": 0.9056567843325916,
+        "oof_brier": 0.10389481116979936
+      },
+      {
+        "axis": "LOHFO_CV_7_FAMILIES",
+        "n_groups": 7,
+        "oof_auroc": 0.9107783590915469,
+        "oof_brier": 0.10166883556351404
+      },
+      {
+        "axis": "LOTCO_CV_5_TENSIONS",
+        "n_groups": 5,
+        "oof_auroc": 0.910140250299009,
+        "oof_brier": 0.10111268546234077
+      },
+      {
+        "axis": "LOBSO_CV_8_SCALES",
+        "n_groups": 8,
+        "oof_auroc": 0.9096257542045022,
+        "oof_brier": 0.10201222138075001
+      },
+      {
+        "axis": "LOEGO_CV_6_EG_CLUSTERS",
+        "n_groups": 6,
+        "oof_auroc": 0.9108518585336193,
+        "oof_brier": 0.10169178206462334
+      },
+      {
+        "axis": "LOHCO_CV_5_HYPRCOLOC",
+        "n_groups": 5,
+        "oof_auroc": 0.9093918923433626,
+        "oof_brier": 0.10241852164961618
+      },
+      {
+        "axis": "LOMCO_CV_5_MEDIATION",
+        "n_groups": 5,
+        "oof_auroc": 0.9094720735528963,
+        "oof_brier": 0.10156104467353301
+      }
+    ],
+    "mondrian_conformal": {
+      "alpha": 0.1,
+      "calibration_n": 570,
+      "prospective_test_n": 360,
+      "q_class_0": 0.7622986077395514,
+      "q_class_1": 0.5820220499785009,
+      "prospective_coverage": 0.9555555555555556,
+      "singleton_rate": 0.8888888888888888
+    },
+    "selective_risk_80pct": {
+      "full_error_rate": 0.14408602150537633,
+      "selective_error_rate": 0.09946236559139784,
+      "relative_risk_reduction": -0.30970149253731344
+    }
+  },
+  "link_benchmarks": {
+    "enter_conjectures_version": "v157.0.0",
+    "bridges_covered": 20,
+    "hypotheses_covered": 53,
+    "tensions_covered": 124,
+    "link19_precision_at_5": 1.0,
+    "link19_precision_at_10": 1.0,
+    "link19_precision_at_19": 1.0,
+    "link19_precision_at_20": 1.0,
+    "link25_precision_at_5": 1.0,
+    "link25_precision_at_10": 1.0,
+    "link25_precision_at_25": 1.0
+  },
+  "kg_metadata": {
+    "sqlite_path": "/working_dir/c_ad3665db83e96d1a/artifacts/file_generation/ttl=63d/intermediate/r3_suite/results_staging/ENeuro_ALL_71_250_R3/kg/eneuro_all_71_250_r3_kg.sqlite",
+    "graphml_path": "/working_dir/c_ad3665db83e96d1a/artifacts/file_generation/ttl=63d/intermediate/r3_suite/results_staging/ENeuro_ALL_71_250_R3/kg/eneuro_all_71_250_r3_kg.graphml",
+    "logical_table_count": 26,
+    "graphml_nodes": 324,
+    "graphml_edges": 1065
+  },
+  "trace3_verification": {
+    "algorithm_id": "ALG-TRACE-SYNTH-1",
+    "replay_passed": true,
+    "passed_check_count": 8,
+    "total_checks": 8,
+    "checks": {
+      "C1_snapshot_digest_integrity": true,
+      "C2_schema_and_status_enum": true,
+      "C3_strict_boolean_premise_closure": true,
+      "C4_float64_identifiability_bounds": true,
+      "C5_host_registration_and_conditions": true,
+      "C6_censored_exclusion_and_zero_imputation_guard": true,
+      "C7_statement_fidelity_and_clinical_block": true,
+      "C8_standing_bar_increment_zero_lock": true
+    },
+    "certificate_sha256": "2e549c1bb867b82c720575108bd2d9a1841e847560f8911c038b62b75f9effb8",
+    "formal_lean_kernel_compiled": false,
+    "verification_scope": "OFFLINE_PYTHON_CERTIFICATE_REPLAY_ONLY",
+    "source_sheets": [
+      "Enter-Lean-Export-Verifier-0",
+      "Lean-Export-Comparator-Protocol-A",
+      "Oai386-Sha-Tate-Audit-A"
+    ],
+    "transfer_status": "ANALOGY_DECLARED",
+    "applicable_rules": [
+      "SEP-100",
+      "SEP-120",
+      "SEP-136"
+    ],
+    "bar_increment": 0
+  },
+  "enter_conjectures_release": "v159.0.0",
+  "grader_version": "2.143.0",
+  "drift_audit_id": "DRIFT-155",
+  "source_finding_tier_distribution_71_250": {
+    "A+": 176,
+    "B": 1,
+    "D": 3
+  },
+  "certified_finding_tier_distribution_71_250": {
+    "A+": 166,
+    "B": 1,
+    "D": 3,
+    "A": 10
+  },
+  "decoupled_capstone_count": 10,
+  "decoupled_capstone_ids": [
+    "ENeuro100",
+    "ENeuro130",
+    "ENeuro160",
+    "ENeuro180",
+    "ENeuro190",
+    "ENeuro200",
+    "ENeuro219",
+    "ENeuro220",
+    "ENeuro249",
+    "ENeuro250"
+  ]
+}

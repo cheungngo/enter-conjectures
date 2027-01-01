@@ -60,46 +60,46 @@
 - Studies (30): 011CvI, 011CvL, 011DvAD, 011DvAF, 011EvAX, 011EvAZ, 011EvP, 074DvC, 082AvG, 083DvB
 - Alternative explanations: FAERS reporting bias, stimulated reporting, and indication confounding; Trial failure due to pharmacokinetics/BBB penetrance rather than invalid target biology
 
-## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 11 suites (29 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 11 suites.
-- Studies (20): 084DvS, 084EvP, DrUccADHD067, DrUccADHD246, jBJCancer077, jBJCancer106, jGeroSci060, jnpjPONCO067, pttChiMed099, pttChiMed114
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-012: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 10 suites (11 studies)
+## BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 10 suites (13 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:JPH2 across 10 suites.
-- Studies (11): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055, rBH036, symmap553
+- Studies (13): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro116, ENeuro202, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-013: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 11 studies
+## BRIDGE-012: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangulated across 13 studies
 - Tier: `K1_ESTABLISHED` | Priority: `75.05` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:JPH2 across 10 suites.
-- Studies (11): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055, rBH036, symmap553
+- Studies (13): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro116, ENeuro202, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
+## BRIDGE-013: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
 - Tier: `K1_ESTABLISHED` | Priority: `74.45` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 10 suites.
-- Studies (11): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055, rBH036, symmap553
+- Studies (13): ATLAS_V9, CONN02v0, DrUccADHD045, EMOL13vC, ENeuro116, ENeuro202, ENeuro32, jGeroSci032, jnpjPONCO020, rAging055
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 9 suites (44 studies)
+## BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 12 suites (31 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 12 suites.
+- Studies (20): 084DvS, 084EvP, DrUccADHD067, DrUccADHD246, ENeuro118, ENeuro201, jBJCancer077, jBJCancer106, jGeroSci060, jnpjPONCO067
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 9 suites (47 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:EPHX2 across 9 suites.
-- Studies (20): 104DvP, DrUccADHD024, DrUccADHD050, DrUccADHD145, DrUccADHD158, DrUccADHD195, DrUccADHD244, DrUccADHD258, ENeuro30, ENeuro82
+- Studies (20): 104DvP, DrUccADHD024, DrUccADHD050, DrUccADHD145, DrUccADHD158, DrUccADHD195, DrUccADHD244, DrUccADHD258, ENeuro120, ENeuro179
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 18 suites (81 studies)
+## BRIDGE-016: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 15 suites (71 studies)
+- Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
+- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 15 suites.
+- Studies (20): 011EvBC, 086SvC, ASD008, ASD244, ASD294, ASD400, ASD437, ASD485, CONN07AvP, DrUccADHD015
+- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
+
+## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 18 suites (84 studies)
 - Tier: `K1_ESTABLISHED` | Priority: `78.25` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:ATP5F1A across 18 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro85
-- Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
-
-## BRIDGE-017: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 14 suites (68 studies)
-- Tier: `K1_ESTABLISHED` | Priority: `73.75` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
-- Summary: Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:MAPK3 across 14 suites.
-- Studies (20): 011EvBC, 086SvC, ASD008, ASD244, ASD294, ASD400, ASD437, ASD485, CONN07AvP, DrUccADHD015
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro170
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-018: Data-Driven Bridge (LINK-01): Shared gene PDE4B converges across 5 suites (8 studies)
@@ -108,14 +108,14 @@
 - Studies (8): DrUccADHD255, DrUccADHD754, DrUccADHD776, jGeroSci168, jMolPSY404, jMolPSY408, rAging362, symmap546
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
-## BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 81 studies
+## BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 84 studies
 - Tier: `K1_ESTABLISHED` | Priority: `79.55` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GENE:ATP5F1A across 18 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro85
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro170
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant
 
 ## BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 - Tier: `K1_ESTABLISHED` | Priority: `78.95` | Ceiling: `L2_OBSERVATIONAL_ASSOCIATION`
 - Summary: Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:ATP5F1A across 18 suites.
-- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro85
+- Studies (20): ATLAS_V9, CONN02Cv0, CONN04Cv0, DrUccADHD006, DrUccADHD045, DrUccADHD091, DrUccADHD235, EMOL09vL, EMOL12vC, ENeuro170
 - Alternative explanations: Shared public cohort or reference panel reuse (check flags); Entity-level co-occurrence without verified shared causal variant

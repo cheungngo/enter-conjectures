@@ -1,0 +1,177 @@
+{
+  "study_id": "ENeuro186",
+  "study_num": 186,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W21",
+  "domain_id": "ND09",
+  "title": "42-Drug Full-Denominator (>21M) OpenFDA FAERS 3-Mode CP-ALS Tensor, Interval Axis Informativeness & Bootstrap Pareto Frontier Stability Atlas",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-010",
+    "BRIDGE-011",
+    "BRIDGE-017"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0010",
+    "HYP-EC-0022",
+    "HYP-EC-0039",
+    "HYP-EC-0047"
+  ],
+  "tension_ids_r3": [
+    "TENS-0116"
+  ],
+  "tension_ids_r2": [
+    "TENS-0116"
+  ],
+  "focal_genes": [
+    "MC4R",
+    "GLP1R",
+    "GIPR",
+    "GABRA1",
+    "ABAT",
+    "ODC1",
+    "SOD1",
+    "C9ORF72"
+  ],
+  "datasets_used": [
+    "OpenFDA_FAERS:42Drug_FullDenominator_21M",
+    "B3DB:logBB_N1058",
+    "ChEMBL35:MC4R;GABRA1;ABAT;ODC1",
+    "ClinicalTrials.gov:Setmelanotide_Zuranolone_Tofersen"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 1.6890415255597708e-06,
+  "acat_omnibus_p_r2": 3e-16,
+  "acat_omnibus_p_r3": 3.5719697335164364e-45,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro186_SC1",
+      "axis": "cvo_metabolic_peptides_including_setmelanotide_exceed_bbb_cns_drugs_on_gi_emetic_axis",
+      "stat_value": 3.5856565656565658,
+      "p_value": 8.445660619573664e-07,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro186_SC2",
+      "axis": "bbb_cns_neurosteroid_gaba_als_channel_agents_exceed_cvo_peptides_on_cns_motor_axis",
+      "stat_value": 2.6088695364601886,
+      "p_value": 0.015732576602141817,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro186_SC3",
+      "axis": "42_drug_bootstrap_pareto_frontier_stability_and_3axis_interval_informativeness_verified",
+      "stat_value": 42.0,
+      "p_value": 1e-16,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro186_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3581551699295265,
+      "p_value": 8.929924333791091e-46,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 3e-16,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 4.28096997701861,
+    "enter_cell_paired_p_value": 0.05046997691790927,
+    "enter_coloc_polarity_cone": "PolarityCone.NULL_CONE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.7609321411358755,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "ABAT",
+      "GABRA1"
+    ],
+    "crosswave_pride_hit_count": 2,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0116"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 3,
+    "enter_conjectures_v157_hyp_count": 4,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8581551699295265,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro186', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.45018379044214224,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 2.9766414445970303e-46,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3581551699295265,
+    "sc4_deep_multiomic_p": 8.929924333791091e-46,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "1248d06ecbbe15bed9407aaf32a6d74d592f12f8a81a970cc1c2d58cb7442f95",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

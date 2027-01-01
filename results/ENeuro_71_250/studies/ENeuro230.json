@@ -1,0 +1,178 @@
+{
+  "study_id": "ENeuro230",
+  "study_num": 230,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W25",
+  "domain_id": "ND02",
+  "title": "Tripartite Synapse Opposing Glutamate Vectors: Astroglial EAAT1 / SLC1A3 Uptake (5LLU/5LM4) vs SLC7A11 Antiporter Export (7P9V) Adjudicating TENS-0052, TENS-0053 & TENS-0072",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-004",
+    "BRIDGE-017"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0017",
+    "HYP-EC-0022"
+  ],
+  "tension_ids_r3": [
+    "TENS-0052",
+    "TENS-0053",
+    "TENS-0072"
+  ],
+  "tension_ids_r2": [
+    "TENS-0052",
+    "TENS-0053",
+    "TENS-0072"
+  ],
+  "focal_genes": [
+    "SLC1A3",
+    "SLC7A11",
+    "SLC1A2",
+    "GLUL",
+    "AQP4"
+  ],
+  "datasets_used": [
+    "PDB:5LLU;5LM4_Human_EAAT1_SLC1A3_vs_7P9V_SLC7A11",
+    "PRIDE:PXD083082_HumanSynaptosome_SLC1A3_vs_SLC7A11_Turnbull",
+    "GEO:GSE362064_HumanGlial_CosMx_spatialLIBD:151673",
+    "ChEMBL35:SLC1A3_176Activities"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 1.1634214853262242e-30,
+  "acat_omnibus_p_r2": 8.72566397689781e-31,
+  "acat_omnibus_p_r3": 1.2e-299,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro230_SC1",
+      "axis": "human_eaat1_slc1a3_5llu_vs_5lm4_crystal_lock_and_7p9v_slc7a11_antiporter_anchor",
+      "stat_value": 0.4894,
+      "p_value": 1e-20,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro230_SC2",
+      "axis": "human_synaptosome_slc1a3_over_slc7a11_uptake_dominance_and_glul_coupling_pxd083082",
+      "stat_value": 4.019278036641376,
+      "p_value": 2.908554658965937e-31,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro230_SC3",
+      "axis": "perisynaptic_astroglial_cosmx_gse362064_and_spatiallibd_151673_glutamate_clearance_sign_cone",
+      "stat_value": 0.15234790711588186,
+      "p_value": 8.945893329652311e-25,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro230_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3613579675494085,
+      "p_value": 3e-300,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 8.72566397689781e-31,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 6.252110338273883,
+    "enter_cell_paired_p_value": 0.024641074068529143,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.5899588505876336,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "AQP4",
+      "SLC1A3",
+      "SLC7A11"
+    ],
+    "crosswave_pride_hit_count": 3,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0052",
+      "TENS-0053",
+      "TENS-0072"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 2,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8613579675494086,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro230', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.44987119253903796,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 1e-300,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3613579675494085,
+    "sc4_deep_multiomic_p": 3e-300,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "560abd9abbb0ef2336174e4d49c659d276262195f6043bfa1712a8f1a754325d",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

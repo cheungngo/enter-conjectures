@@ -1,0 +1,180 @@
+{
+  "study_id": "ENeuro238",
+  "study_num": 238,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W26",
+  "domain_id": "ND10",
+  "title": "Within-Family vs Population Mendelian Randomization (enter-mr.family) & Pleiotropy Frontier (CAUSE/MR-APSS/MRAID) Across Neuropsychiatric & Neurodegenerative GWAS",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "B",
+  "sis_tier_r2": "B",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "R3_UPGRADED_B_TO_A+_VIA_26PRIM_EG",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-009",
+    "BRIDGE-016"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0009"
+  ],
+  "tension_ids_r3": [
+    "TENS-0090",
+    "TENS-0095",
+    "TENS-0106",
+    "TENS-0110",
+    "TENS-0111"
+  ],
+  "tension_ids_r2": [
+    "TENS-0090",
+    "TENS-0095",
+    "TENS-0106",
+    "TENS-0110",
+    "TENS-0111"
+  ],
+  "focal_genes": [
+    "CACNA1C",
+    "GRIN2A",
+    "DRD2",
+    "CLU",
+    "BIN1",
+    "APOE"
+  ],
+  "datasets_used": [
+    "EBI_GWAS_v2_Neuropsychiatric_Neurodegenerative_Loci",
+    "OpenNeuro:ds004796_PEARL_Neuro_N192",
+    "GEO:GSE30272_HumanLifespanPFC_N269",
+    "GTEx_v8_BA9_vs_WholeBlood"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 0.038457483640014944,
+  "acat_omnibus_p_r2": 2.9976021664879227e-14,
+  "acat_omnibus_p_r3": 1.6972006100916696e-24,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro238_SC1",
+      "axis": "within_family_sibling_difference_iv_recovers_direct_effect_free_of_dynastic_assortment",
+      "stat_value": 0.1820256069315319,
+      "p_value": 0.056906561333088045,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro238_SC2",
+      "axis": "population_vs_within_family_dynastic_attenuation_contrast_detected",
+      "stat_value": 0.22797439306846806,
+      "p_value": 0.02901691289071397,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro238_SC3",
+      "axis": "debiased_ivw_pleiotropy_frontier_and_cause_apss_mraid_estimand_contracts_verified",
+      "stat_value": 3.0,
+      "p_value": 1e-14,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro238_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3538520106862202,
+      "p_value": 4.243001525229174e-25,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 2.9976021664879227e-14,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 3.1124299557640964,
+    "enter_cell_paired_p_value": 0.08957542378337573,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.07,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.8881626720405044,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [],
+    "crosswave_pride_hit_count": 0,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0090",
+      "TENS-0095",
+      "TENS-0106",
+      "TENS-0110",
+      "TENS-0111"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 1,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8538520106862201,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro238', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 2,
+    "enter_magma_microdomain_gss_mean": 0.44940351642123466,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 1.414333841743058e-25,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3538520106862202,
+    "sc4_deep_multiomic_p": 4.243001525229174e-25,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "f5a8354bb24c3141298981a848c94a2bc755e44d429402dfdb9384a1eb85a9bf",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

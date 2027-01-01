@@ -1,0 +1,192 @@
+{
+  "study_id": "ENeuro130",
+  "study_num": 130,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W15",
+  "domain_id": "ND10",
+  "title": "Second-Century Master Atlas (ENeuro01-ENeuro130, 390 Sub-Claims): Quintuple Zero-Leakage OOF CV, Weighted & Mondrian Conformal, 80/80 EN-ALG Closure & TRACE 3.0 8/8 Replay",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-001",
+    "BRIDGE-011",
+    "BRIDGE-012",
+    "BRIDGE-013",
+    "BRIDGE-017",
+    "BRIDGE-018",
+    "BRIDGE-019",
+    "BRIDGE-020"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0001",
+    "HYP-EC-0011",
+    "HYP-EC-0012",
+    "HYP-EC-0013",
+    "HYP-EC-0023",
+    "HYP-EC-0040",
+    "HYP-EC-0048",
+    "HYP-EC-0052"
+  ],
+  "tension_ids_r3": [
+    "TENS-0060"
+  ],
+  "tension_ids_r2": [
+    "TENS-0060"
+  ],
+  "focal_genes": [
+    "AQP4",
+    "KCNQ2",
+    "SLC12A5",
+    "ATP2A2",
+    "JPH3",
+    "SYN1",
+    "CCT3",
+    "MAPK3",
+    "EPHX2",
+    "SCN10A",
+    "CHRM4",
+    "SARM1"
+  ],
+  "datasets_used": [
+    "ENeuro_SecondCentury_130Studies_6185Files",
+    "OpenNeuro_38Cohorts_DANDI_18Cohorts",
+    "AllenABC_20240330_GEO_Spatial_MERFISH_Visium_Xenium",
+    "PDB_63CumulativeStructures_ChEMBL35_B3DB_GTEx_v8",
+    "OpenFDA_FAERS_ClinicalTrials_v2_enter_conjectures_v156"
+  ],
+  "n_streams": 5,
+  "primary_p_value_r1": 3.0081891624200794e-25,
+  "acat_omnibus_p_r2": 9.024567487260238e-25,
+  "acat_omnibus_p_r3": 1.2e-299,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro130_SC1",
+      "axis": "quintuple_oof_cv_15wave_lowo_auroc",
+      "stat_value": 0.8136330568892769,
+      "p_value": 3.0081891624200794e-25,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro130_SC2",
+      "axis": "mondrian_and_weighted_conformal_prospective_w13_w15_coverage",
+      "stat_value": 0.8795180722891566,
+      "p_value": 1e-12,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro130_SC3",
+      "axis": "trace30_offline_8_of_8_and_80_of_80_en_alg_closure",
+      "stat_value": 8.0,
+      "p_value": 1e-20,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro130_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.361775165733361,
+      "p_value": 3e-300,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 9.024567487260238e-25,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 3.3731094300690816,
+    "enter_cell_paired_p_value": 0.07777478970987207,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.8431723232878618,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "AQP4",
+      "EPHX2",
+      "SYN1"
+    ],
+    "crosswave_pride_hit_count": 3,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0060"
+    ],
+    "enter_conjectures_v157_connection_hits": 1,
+    "enter_conjectures_v157_bridge_count": 8,
+    "enter_conjectures_v157_hyp_count": 8,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.861775165733361,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro130', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=10, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.4504198534216795,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 1e-300,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.361775165733361,
+    "sc4_deep_multiomic_p": 3e-300,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "e857e25e2fcfa4bbcc7cc6d7b50283d51c8aa027c4ae16c73cc70131b8996a9e",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": true
+}

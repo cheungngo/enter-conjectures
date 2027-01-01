@@ -18,33 +18,33 @@ def _check(cond: bool, msg: str) -> None:
 
 
 def test_v155_package_and_grader_counts() -> None:
-    _check(enter_conjectures.__version__ == "158.0.0", f"Expected 157.0.0, got {enter_conjectures.__version__}")
-    _check(enter_conjectures.__grader_version__ == "2.142.0", f"Expected 2.141.0, got {enter_conjectures.__grader_version__}")
-    _check(enter_conjectures_grader.__version__ == "2.142.0", f"Expected grader 2.141.0, got {enter_conjectures_grader.__version__}")
+    _check(enter_conjectures.__version__ == "159.0.0", f"Expected 157.0.0, got {enter_conjectures.__version__}")
+    _check(enter_conjectures.__grader_version__ == "2.143.0", f"Expected 2.141.0, got {enter_conjectures.__grader_version__}")
+    _check(enter_conjectures_grader.__version__ == "2.143.0", f"Expected grader 2.141.0, got {enter_conjectures_grader.__version__}")
     _check(len(enter_conjectures.__suites__) == 159, f"Expected 159 suites, got {len(enter_conjectures.__suites__)}")
     _check("ENeuro" in enter_conjectures.__suites__, "ENeuro missing from __suites__")
 
-    sg = json.loads((REPO / "results/grader/study_grades_11743.json").read_text(encoding="utf-8"))
-    fg = json.loads((REPO / "results/grader/finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_11893.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_11893_studies.json").read_text(encoding="utf-8"))
     dr = json.loads((REPO / "results/grader/legacy_drift_audit.json").read_text(encoding="utf-8"))
-    _check(len(sg["studies"]) == 11743, f"Expected 11743 graded studies, got {len(sg['studies'])}")
-    _check(len(fg["findings"]) == 11743, f"Expected 11743 graded findings, got {len(fg['findings'])}")
+    _check(len(sg["studies"]) == 11893, f"Expected 11893 graded studies, got {len(sg['studies'])}")
+    _check(len(fg["findings"]) == 11893, f"Expected 11893 graded findings, got {len(fg['findings'])}")
     dr_list = dr["issues"] if isinstance(dr, dict) else dr
-    _check(len(dr_list) == 154, f"Expected 154 drift issues, got {len(dr_list)}")
+    _check(len(dr_list) == 155, f"Expected 155 drift issues, got {len(dr_list)}")
     _check(any(d.get("issue_id") == "DRIFT-151" for d in dr_list), "DRIFT-151 missing from drift audit")
 
 
 def test_eneuro_decoupled_grading_and_tiers() -> None:
-    fg = json.loads((REPO / "results/grader/finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))
-    sg = json.loads((REPO / "results/grader/study_grades_11743.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO / "results/grader/finding_grades_all_11893_studies.json").read_text(encoding="utf-8"))
+    sg = json.loads((REPO / "results/grader/study_grades_11893.json").read_text(encoding="utf-8"))
 
     en_s = [s for s in sg["studies"] if s["suite"] == "ENeuro"]
     en_f = [f for f in fg["findings"] if f["suite"] == "ENeuro"]
-    _check(len(en_s) == 100, f"Expected 70 ENeuro studies, got {len(en_s)}")
-    _check(len(en_f) == 100, f"Expected 70 ENeuro findings, got {len(en_f)}")
+    _check(len(en_s) == 250, f"Expected 70 ENeuro studies, got {len(en_s)}")
+    _check(len(en_f) == 250, f"Expected 70 ENeuro findings, got {len(en_f)}")
     _check(all(s["rigor_tier"] == "S1_GOLD" for s in en_s), "Non-S1_GOLD rigor tier in ENeuro")
     tiers = Counter(f["finding_tier"] for f in en_f)
-    exp = {"A+": 71, "A": 13, "B": 9, "D": 7}
+    exp = {"A+": 215, "A": 21, "B": 6, "D": 8}
     _check(dict(tiers) == exp, f"Unexpected ENeuro tiers: {dict(tiers)} != {exp}")
 
     by_id = {f["study_id"]: f["finding_tier"] for f in en_f}
@@ -99,16 +99,16 @@ def test_eneuro_kg_kis_and_readme_convergence() -> None:
     _check(kis.get("all_passed") is True and kis.get("passed_rules") == 30, f"KIS validation failed: {kis}")
 
     prov = json.loads((REPO / "connections/knowledge/provenance/source_manifest.json").read_text(encoding="utf-8"))
-    _check(prov.get("source_release") == "v158.0.0", f"Expected v157.0.0, got {prov.get('source_release')}")
+    _check(prov.get("source_release") == "v159.0.0", f"Expected v157.0.0, got {prov.get('source_release')}")
     _check(len(prov.get("discrepancies", [])) == 3, f"Expected 3 upstream discrepancies, got {len(prov.get('discrepancies', []))}")
 
     readme = (REPO / "README.md").read_text(encoding="utf-8")
     for anchor in (
-        "version: 158.0.0",
-        "total_studies: 11743",
+        "version: 159.0.0",
+        "total_studies: 11893",
         "total_suites: 159",
-        "s1_gold_studies: 11569",
-        "tier_a_plus_findings: 7371",
+        "s1_gold_studies: 11719",
+        "tier_a_plus_findings: 7515",
         "## Suite `ENeuro`",
         "DRIFT-151",
         "30/30",

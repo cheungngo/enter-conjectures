@@ -1,6 +1,6 @@
-# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 81 studies
+# BRIDGE-019: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) triangulated across 84 studies
 
-- **Source Connection:** `CONN-00767` (`LINK-20`)
+- **Source Connection:** `CONN-00769` (`LINK-20`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `79.55`
 - **Flags:** `HUB_PENALIZED`
 
@@ -17,9 +17,9 @@ Automatically discovered via LINK-20 (ATLAS_TARGET_TRIANGULATION) connecting GEN
 - `DrUccADHD235` (DrUccADHD)
 - `EMOL09vL` (EMOL09)
 - `EMOL12vC` (EMOL12)
-- `ENeuro85` (ENeuro)
-- `ENeuro93` (ENeuro)
-- `ENeuro94` (ENeuro)
+- `ENeuro170` (ENeuro)
+- `ENeuro175` (ENeuro)
+- `ENeuro205` (ENeuro)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

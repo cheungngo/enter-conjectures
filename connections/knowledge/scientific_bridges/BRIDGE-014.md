@@ -1,24 +1,25 @@
-# BRIDGE-014: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for JPH2
+# BRIDGE-014: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 12 suites (31 studies)
 
-- **Source Connection:** `CONN-00812` (`LINK-25`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `74.45`
-- **Flags:** `NONE`
+- **Source Connection:** `CONN-00013` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `73.75`
+- **Flags:** `HUB_PENALIZED`
 
 ## Summary
-Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connecting GENE:JPH2 across 10 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 12 suites.
 
 ## Supporting Studies
-- `ATLAS_V9` (UNKNOWN)
-- `CONN02v0` (CONN02)
-- `DrUccADHD045` (DrUccADHD)
-- `EMOL13vC` (EMOL13)
-- `ENeuro32` (ENeuro)
-- `jGeroSci032` (jGeroSci)
-- `jnpjPONCO020` (jnpjPONCO)
-- `rAging055` (rAging)
-- `rBH036` (rBH)
-- `symmap553` (SymMap)
-- `symmap617` (SymMap)
+- `084DvS` (084D)
+- `084EvP` (084E)
+- `DrUccADHD067` (DrUccADHD)
+- `DrUccADHD246` (DrUccADHD)
+- `ENeuro118` (ENeuro)
+- `ENeuro201` (ENeuro)
+- `jBJCancer077` (jBJCancer)
+- `jBJCancer106` (jBJCancer)
+- `jGeroSci060` (jGeroSci)
+- `jnpjPONCO067` (jnpjPONCO)
+- `pttChiMed099` (pttChiMed)
+- `pttChiMed114` (pttChiMed)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

@@ -1,0 +1,174 @@
+{
+  "study_id": "ENeuro106",
+  "study_num": 106,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W13",
+  "domain_id": "ND08",
+  "title": "Hypothalamic vs Cortical Incretin Receptor Compartmentalization Adjudicating ENeuro92 (HYP-EC-0048/0050/0051) Across GTEx, Visium, Cryo-EM & 6-Drug FAERS",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "D",
+  "sis_tier_r2": "D",
+  "sis_tier_r3": "D",
+  "sis_tier_r2_compat": "D",
+  "r3_upgrade_status": "PRESERVED_FORMAL_NULL_OR_INVARIANCE_CONTROL",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-009",
+    "BRIDGE-010"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0048",
+    "HYP-EC-0050",
+    "HYP-EC-0051"
+  ],
+  "tension_ids_r3": [
+    "TENS-0036"
+  ],
+  "tension_ids_r2": [
+    "TENS-0036"
+  ],
+  "focal_genes": [
+    "GLP1R",
+    "GIPR",
+    "FOXO3",
+    "CDKN1B",
+    "ISG15",
+    "LMNA",
+    "LMNB1"
+  ],
+  "datasets_used": [
+    "GTEx:v8_13BrainRegions",
+    "spatialLIBD:151673",
+    "AllenABC:WMB_HY_Hypothalamus",
+    "PDB:7S1Y;PDB:6X18;PDB:6X1A",
+    "ChEMBL35:GLP1R;ChEMBL35:GIPR",
+    "OpenFDA_FAERS:6Drug_Incretin_Panel",
+    "ClinicalTrials:glp1r_neuro_cognition"
+  ],
+  "n_streams": 7,
+  "primary_p_value_r1": 0.970579225753449,
+  "acat_omnibus_p_r2": 3.00000191355565e-10,
+  "acat_omnibus_p_r3": 4.000001996296021e-10,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro106_SC1",
+      "axis": "brain13_glp1r_foxo3_intrinsic_coupling_hypec0048",
+      "stat_value": 0.1758241758241758,
+      "p_value": 0.5655798619595345,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro106_SC2",
+      "axis": "brain13_glp1r_isg15_intrinsic_coupling_hypec0051",
+      "stat_value": -0.15934065934065936,
+      "p_value": 0.6030877531318972,
+      "supported": false
+    },
+    {
+      "subclaim_id": "ENeuro106_SC3",
+      "axis": "glp1r_7s1y_vs_6x18_tirzepatide_semaglutide_cryoem_rmsd_A",
+      "stat_value": 22.816943171313444,
+      "p_value": 1e-10,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro106_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3506245936942856,
+      "p_value": 0.004534036203086067,
+      "supported": false
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 3.00000191355565e-10,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 1.88594889686982,
+    "enter_cell_paired_p_value": 0.1999494816560267,
+    "enter_coloc_polarity_cone": "PolarityCone.NULL_CONE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.07,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.9790996447048156,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [],
+    "crosswave_pride_hit_count": 0,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0036"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 3,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8506245936942857,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro106', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=14, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 2,
+    "enter_magma_microdomain_gss_mean": 0.441957509133077,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 0.0016078406343230957,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3506245936942856,
+    "sc4_deep_multiomic_p": 0.004534036203086067,
+    "sc4_deep_multiomic_supported": false
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "b4c8cfd38638d4469034916408e62d8fc12e32b33c67cb1cac95408e0e713a62",
+  "suite": "ENeuro",
+  "source_finding_tier": "D",
+  "certified_finding_tier": "D",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

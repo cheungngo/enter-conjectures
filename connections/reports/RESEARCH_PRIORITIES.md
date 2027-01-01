@@ -12,30 +12,30 @@
 | `HYP-EC-0008` | `PRIORITIZED` | `K1_CANONICAL_CONVERGENT` | 98.0 | Test cross-suite mechanistic bridge: Cell-Type Composition Confounding as a Programme-Wide Epistemic Trap |
 | `HYP-EC-0009` | `PRIORITIZED` | `K1_CANONICAL_CONVERGENT` | 98.0 | Test cross-suite mechanistic bridge: LD Proxy & Horizontal Pleiotropy Boundaries in MR/Colocalization Triangul |
 | `HYP-EC-0010` | `PRIORITIZED` | `K1_CANONICAL_CONVERGENT` | 98.0 | Test cross-suite mechanistic bridge: Pharmacovigilance (FAERS) & ClinicalTrials.gov Translational Triangulatio |
-| `HYP-EC-0039` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: NUCLEAR_LAMINA <-> C9orf72 (Adamic-Adar=2. |
-| `HYP-EC-0040` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: VHL <-> NUP153 (Adamic-Adar=3.47) |
-| `HYP-EC-0041` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ATP5F1A <-> TXNDC16 (Adamic-Adar=3.23) |
-| `HYP-EC-0042` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> TPE_OLD (Adamic-Adar=3.00) |
-| `HYP-EC-0043` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ESR1 <-> LMNB1 (Adamic-Adar=2.81) |
-| `HYP-EC-0044` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> MAPK3 (Adamic-Adar=2.87) |
-| `HYP-EC-0045` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> QUIESCENCE (Adamic-Adar=2.70) |
-| `HYP-EC-0046` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> VHL (Adamic-Adar=3.30) |
-| `HYP-EC-0047` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> TP53 (Adamic-Adar=2.71) |
-| `HYP-EC-0048` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: TPE_OLD <-> TXNDC16 (Adamic-Adar=2.80) |
-| `HYP-EC-0049` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> ABAT (Adamic-Adar=2.51) |
-| `HYP-EC-0050` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: NUCLEAR_LAMINA <-> DOHH (Adamic-Adar=3.27) |
-| `HYP-EC-0051` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: TPE_OLD <-> C9orf72 (Adamic-Adar=2.54) |
-| `HYP-EC-0052` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> C9orf72 (Adamic-Adar=2.56) |
-| `HYP-EC-0053` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: NUCLEAR_LAMINA <-> CCDC71L (Adamic-Adar=2. |
+| `HYP-EC-0039` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ATP5F1A <-> C9orf72 (Adamic-Adar=2.72) |
+| `HYP-EC-0040` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: NUCLEAR_LAMINA <-> C9orf72 (Adamic-Adar=2. |
+| `HYP-EC-0041` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ATP5F1A <-> TXNDC16 (Adamic-Adar=3.22) |
+| `HYP-EC-0042` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ATP5F1A <-> TP53 (Adamic-Adar=2.73) |
+| `HYP-EC-0043` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> MAPK3 (Adamic-Adar=3.15) |
+| `HYP-EC-0044` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: IL7R <-> TPE_OLD (Adamic-Adar=2.98) |
+| `HYP-EC-0045` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ESR1 <-> LMNB1 (Adamic-Adar=2.79) |
+| `HYP-EC-0046` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: EIF5A <-> VHL (Adamic-Adar=2.75) |
+| `HYP-EC-0047` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: ODC1 <-> VHL (Adamic-Adar=3.77) |
+| `HYP-EC-0048` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> TP53 (Adamic-Adar=2.94) |
+| `HYP-EC-0049` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: CCDC71L <-> VHL (Adamic-Adar=3.03) |
+| `HYP-EC-0050` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: TPE_OLD <-> TXNDC16 (Adamic-Adar=2.79) |
+| `HYP-EC-0051` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: SARM1 <-> LMNB1 (Adamic-Adar=2.73) |
+| `HYP-EC-0052` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: LMNA <-> ABAT (Adamic-Adar=2.71) |
+| `HYP-EC-0053` | `PROPOSED` | `K4_SPECULATIVE_EXPLORATORY` | 82.3 | Investigate predicted unexplored link: Predicted unexplored bridge: STIM1 <-> HDAC1 (Adamic-Adar=2.69) |
 | `HYP-EC-0019` | `PRIORITIZED` | `K1_ESTABLISHED` | 79.55 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-20): Atlas v9 target ATP5F1A (tier UNKNOWN) tria |
 | `HYP-EC-0020` | `PRIORITIZED` | `K1_ESTABLISHED` | 78.95 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observa |
 | `HYP-EC-0015` | `PRIORITIZED` | `K1_ESTABLISHED` | 78.25 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 9 suites |
-| `HYP-EC-0016` | `PRIORITIZED` | `K1_ESTABLISHED` | 78.25 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 18 sui |
-| `HYP-EC-0013` | `PRIORITIZED` | `K1_ESTABLISHED` | 75.05 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangu |
-| `HYP-EC-0014` | `PROPOSED` | `K1_ESTABLISHED` | 74.45 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observa |
-| `HYP-EC-0011` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 11 suites |
-| `HYP-EC-0012` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 10 suites |
-| `HYP-EC-0017` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 14 suite |
+| `HYP-EC-0017` | `PRIORITIZED` | `K1_ESTABLISHED` | 78.25 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene ATP5F1A converges across 18 sui |
+| `HYP-EC-0012` | `PRIORITIZED` | `K1_ESTABLISHED` | 75.05 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-20): Atlas v9 target JPH2 (tier UNKNOWN) triangu |
+| `HYP-EC-0013` | `PROPOSED` | `K1_ESTABLISHED` | 74.45 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observa |
+| `HYP-EC-0011` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 10 suites |
+| `HYP-EC-0014` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 12 suites |
+| `HYP-EC-0016` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene MAPK3 converges across 15 suite |
 | `HYP-EC-0018` | `PROPOSED` | `K1_ESTABLISHED` | 73.75 | Test cross-suite mechanistic bridge: Data-Driven Bridge (LINK-01): Shared gene PDE4B converges across 5 suites |
 | `HYP-EC-0021` | `PRIORITIZED` | `KX_CONFLICTING` | 72.0 | Resolve METADATA_CONFLICT on SRC-DISC: upstream_metadata vs grader_json |
 | `HYP-EC-0022` | `PRIORITIZED` | `KX_CONFLICTING` | 72.0 | Resolve CONTEXT_DEPENDENCE on GENE:ABAT: CLM-107AvA-000 vs CLM-107BvX-000 |

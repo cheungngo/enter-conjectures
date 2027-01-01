@@ -1,13 +1,13 @@
 # ENTER-CONNECTIONS: Full Programme Overview Context Pack
 
 - **Upstream Repository:** `cheungngo/enter-conjectures`
-- **Upstream Release:** `v158.0.0`
+- **Upstream Release:** `v159.0.0`
 - **Upstream Commit:** `2335aff066bd680611dbd6d2483b5f2d009164aa`
-- **Grader Version:** `v2.142.0`
-- **Live Studies Indexed:** 11743 across 159 suites
-- **Atomic Claims:** 17610
-- **Canonical Entities:** 964
-- **Discovered Connections:** 820
+- **Grader Version:** `v2.143.0`
+- **Live Studies Indexed:** 11893 across 159 suites
+- **Atomic Claims:** 17880
+- **Canonical Entities:** 1025
+- **Discovered Connections:** 822
 - **Detected Contradictions/Tensions:** 160
 - **Scientific Bridges & Insights:** 20
 - **Falsifiable Hypotheses:** 53

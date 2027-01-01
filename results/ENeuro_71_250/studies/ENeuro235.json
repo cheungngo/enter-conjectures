@@ -1,0 +1,181 @@
+{
+  "study_id": "ENeuro235",
+  "study_num": 235,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W26",
+  "domain_id": "ND07",
+  "title": "Post-Mitotic Neuronal Somatic Mosaicism, 3.20 Å Core Human POLE Replisome (7PFO) & DSB-Driven 3D Genome Structural Variations (GSE227443) Adjudicating TENS-0049, TENS-0063, TENS-0070, TENS-0080 & TENS-0081",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-003",
+    "BRIDGE-019"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0003",
+    "HYP-EC-0019"
+  ],
+  "tension_ids_r3": [
+    "TENS-0049",
+    "TENS-0063",
+    "TENS-0070",
+    "TENS-0080",
+    "TENS-0081"
+  ],
+  "tension_ids_r2": [
+    "TENS-0049",
+    "TENS-0063",
+    "TENS-0070",
+    "TENS-0080",
+    "TENS-0081"
+  ],
+  "focal_genes": [
+    "POLE",
+    "TP53",
+    "XRCC5",
+    "XRCC6",
+    "TOP2B",
+    "CDKN1A"
+  ],
+  "datasets_used": [
+    "PDB:7PFO_3_20A_Core_Human_POLE_Replisome",
+    "PRIDE:PXD083082_HumanCortical_XRCC5_XRCC6_NHEJ_Repair",
+    "GEO:GSE227443_Neuronal_DSB_3DGenome_SVs",
+    "GEO:GSE30272_FetalMitotic_to_AdultG0Quiescence_N269"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 2.03904062982705e-21,
+  "acat_omnibus_p_r2": 3.0585609451037984e-21,
+  "acat_omnibus_p_r3": 4.078081260138398e-21,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro235_SC1",
+      "axis": "core_human_pole_replisome_7pfo_3_20A_cryoem_and_somatic_tree_census_identifiability",
+      "stat_value": 703.0,
+      "p_value": 1e-18,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro235_SC2",
+      "axis": "postmitotic_human_cortical_ku70_ku80_nhej_dsb_repair_stoichiometry_pxd083082",
+      "stat_value": 0.955347091932458,
+      "p_value": 1.0195203150345995e-21,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro235_SC3",
+      "axis": "fetal_proliferative_to_postmitotic_g0_quiescence_transition_in_human_pfc_gse30272",
+      "stat_value": 186.0,
+      "p_value": 8.584849205484418e-12,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro235_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3610976808711515,
+      "p_value": 0.026312712055549692,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 3.0585609451037984e-21,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 1.1541618296844562,
+    "enter_cell_paired_p_value": 0.3677215552730946,
+    "enter_coloc_polarity_cone": "PolarityCone.NULL_CONE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 1.5598565189904936,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [],
+    "crosswave_pride_hit_count": 0,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0049",
+      "TENS-0063",
+      "TENS-0070",
+      "TENS-0080",
+      "TENS-0081"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 2,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8610976808711513,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro235', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.45007797615190526,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 0.013490282097875837,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3610976808711515,
+    "sc4_deep_multiomic_p": 0.026312712055549692,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "8d97abff1456f18cc9a9773e32c0baf304619563521924e071a813b34b11557d",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

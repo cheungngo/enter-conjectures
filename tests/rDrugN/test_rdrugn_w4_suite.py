@@ -79,7 +79,7 @@ def test_04_w4_claims_manifest_and_decoupled_grader_53_studies():
     m = json.loads((RES_DIR / "SHA256_MANIFEST_rDrugN_W4.json").read_text(encoding="utf-8"), parse_constant=_reject_constant)
     _check(m.get("file_count") == 245, f"Expected 245 sealed files, got {m.get('file_count')}")
 
-    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_11743_studies.json").read_text(encoding="utf-8"))
+    fg = json.loads((REPO_ROOT / "results" / "grader" / "finding_grades_all_11893_studies.json").read_text(encoding="utf-8"))
     rows_fg = fg["findings"] if isinstance(fg, dict) and "findings" in fg else fg
     rd_fg = [r for r in rows_fg if r.get("suite") == "rDrugN"]
     _check(len(rd_fg) == 53, f"Expected 53 graded rDrugN studies, got {len(rd_fg)}")

@@ -1,6 +1,6 @@
 {
   "schema": "ENTER-EC-LOCK/1.0",
-  "enter_conjectures_version": "158.0.0",
+  "enter_conjectures_version": "159.0.0",
   "enter_genomics_version": "0.6.0",
   "scientific_interface_target": "ENTER-SIS 4.4 + ENTER-KIS 2.0",
   "bar_increment": 0,
@@ -9,7 +9,7 @@
   "legacy_studies_preserved": 147,
   "v8_entergeno_studies_preserved": 34,
   "v9_crosswalk_entergeno_studies_added": 59,
-  "total_studies": 11743,
+  "total_studies": 11893,
   "crosswalk_algorithms": [
     "ALG-01",
     "ALG-02",
@@ -137,7 +137,7 @@
       "C6"
     ]
   },
-  "version": "158.0.0",
+  "version": "159.0.0",
   "total_suites": 159,
   "suite_entergeno3": {
     "series": "ENTERGENO-3",
@@ -721,9 +721,9 @@
     "bridge006_firewall_split": "8/8 ERAD CNS-balanced vs 8/8 KYN peripheral-bias",
     "ursodiol_bystander_inflation": 50.284
   },
-  "grader_version": "2.142.0",
-  "drift_issues": 154,
-  "latest_suite": "DrUccADHD (DrUccADHD_ALL_1000_R3, 1,000 studies)",
+  "grader_version": "2.143.0",
+  "drift_issues": 155,
+  "latest_suite": "ENeuro (ENeuro_ALL_71_250_R3, 180 R3 studies -> 250 cumulative ENeuro studies)",
   "suite_conn04c_r1": {
     "version": "1.0.0",
     "studies": 9,
@@ -1774,5 +1774,33 @@
     },
     "sealed_files": 1016,
     "merkle_root_sha256": "f6a5e74e9e40cf7c0e15efab9afbf988d3d1df31881a024b1e51c57f3a095d5a"
+  },
+  "suite_eneuro_all_71_250_r3": {
+    "suite": "ENeuro",
+    "release": "ENeuro_ALL_71_250_R3",
+    "version": "3.0.0",
+    "repo_release": "v159.0.0",
+    "study_range": "ENeuro71-ENeuro250",
+    "studies_in_release": 180,
+    "net_studies_added": 150,
+    "cumulative_eneuro_studies": 250,
+    "subclaims_71_250": 720,
+    "cumulative_subclaims_01_250": 930,
+    "s1_gold": 180,
+    "drift_id": "DRIFT-155",
+    "decoupled_capstones": 10,
+    "source_tiers_71_250": {
+      "A+": 176,
+      "B": 1,
+      "D": 3
+    },
+    "certified_tiers_71_250": {
+      "A+": 166,
+      "B": 1,
+      "D": 3,
+      "A": 10
+    },
+    "sealed_files": 202,
+    "merkle_root_sha256": "5462b0531fd52c39ae1f5d42a160d99746f11a657374ac41f5c02e44e56e38ac"
   }
 }

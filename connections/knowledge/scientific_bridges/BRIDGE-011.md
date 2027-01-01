@@ -1,25 +1,25 @@
-# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene CCT3 converges across 11 suites (29 studies)
+# BRIDGE-011: Data-Driven Bridge (LINK-01): Shared gene JPH2 converges across 10 suites (13 studies)
 
-- **Source Connection:** `CONN-00013` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `73.75`
-- **Flags:** `HUB_PENALIZED`
+- **Source Connection:** `CONN-00032` (`LINK-01`)
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.67` | **Priority Score:** `73.75`
+- **Flags:** `NONE`
 
 ## Summary
-Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:CCT3 across 11 suites.
+Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE:JPH2 across 10 suites.
 
 ## Supporting Studies
-- `084DvS` (084D)
-- `084EvP` (084E)
-- `DrUccADHD067` (DrUccADHD)
-- `DrUccADHD246` (DrUccADHD)
-- `jBJCancer077` (jBJCancer)
-- `jBJCancer106` (jBJCancer)
-- `jGeroSci060` (jGeroSci)
-- `jnpjPONCO067` (jnpjPONCO)
-- `pttChiMed099` (pttChiMed)
-- `pttChiMed114` (pttChiMed)
-- `rAging107` (rAging)
-- `rAging212` (rAging)
+- `ATLAS_V9` (UNKNOWN)
+- `CONN02v0` (CONN02)
+- `DrUccADHD045` (DrUccADHD)
+- `EMOL13vC` (EMOL13)
+- `ENeuro116` (ENeuro)
+- `ENeuro202` (ENeuro)
+- `ENeuro32` (ENeuro)
+- `jGeroSci032` (jGeroSci)
+- `jnpjPONCO020` (jnpjPONCO)
+- `rAging055` (rAging)
+- `rBH036` (rBH)
+- `symmap553` (SymMap)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

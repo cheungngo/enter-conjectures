@@ -1,6 +1,6 @@
 # BRIDGE-020: Data-Driven Bridge (LINK-25): Triangulation of genetic-causal and observational evidence for ATP5F1A
 
-- **Source Connection:** `CONN-00803` (`LINK-25`)
+- **Source Connection:** `CONN-00805` (`LINK-25`)
 - **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.62` | **Priority Score:** `78.95`
 - **Flags:** `HUB_PENALIZED`
 
@@ -17,9 +17,9 @@ Automatically discovered via LINK-25 (CAUSAL_OBSERVATIONAL_TRIANGULATION) connec
 - `DrUccADHD235` (DrUccADHD)
 - `EMOL09vL` (EMOL09)
 - `EMOL12vC` (EMOL12)
-- `ENeuro85` (ENeuro)
-- `ENeuro93` (ENeuro)
-- `ENeuro94` (ENeuro)
+- `ENeuro170` (ENeuro)
+- `ENeuro175` (ENeuro)
+- `ENeuro205` (ENeuro)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)

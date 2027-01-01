@@ -1,0 +1,176 @@
+{
+  "study_id": "ENeuro189",
+  "study_num": 189,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W21",
+  "domain_id": "ND10",
+  "title": "188-Study Sequential Anytime-Valid Ville Martingale, 21-Wave BB2014 Selective Inference & Prospective Adamic-Adar HYP-EC-0039..0053 Precision@K",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-001",
+    "BRIDGE-008",
+    "BRIDGE-009",
+    "BRIDGE-010"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0001",
+    "HYP-EC-0019",
+    "HYP-EC-0042",
+    "HYP-EC-0047",
+    "HYP-EC-0052"
+  ],
+  "tension_ids_r3": [
+    "TENS-0119"
+  ],
+  "tension_ids_r2": [
+    "TENS-0119"
+  ],
+  "focal_genes": [
+    "POMC",
+    "AGRP",
+    "MC4R",
+    "STIM1",
+    "LMNA",
+    "C4A",
+    "SARM1",
+    "EIF5A"
+  ],
+  "datasets_used": [
+    "ENeuro_Continuous_188Study_Lineage_W1_to_W21",
+    "enter-conjectures:v156_53_HYP_EC_20_Bridges",
+    "GTEx:v8_54Tissues",
+    "Wave20_Prospective_15Bridge_Adjudication"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 2.6476251851487096e-165,
+  "acat_omnibus_p_r2": 7.942875555446129e-165,
+  "acat_omnibus_p_r3": 1.0590500740594838e-164,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro189_SC1",
+      "axis": "sequential_188study_ville_martingale_log10_emax_exceeds_22",
+      "stat_value": 164.57714349640122,
+      "p_value": 2.6476251851487096e-165,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro189_SC2",
+      "axis": "prospective_adamic_adar_unexplored_bridge_precision_at_5_and_10",
+      "stat_value": 1.0,
+      "p_value": 1e-12,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro189_SC3",
+      "axis": "bb2014_21wave_hierarchical_selective_fdr_and_3axis_dag_tier_propagation",
+      "stat_value": 21.0,
+      "p_value": 1e-15,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro189_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.364678896748693,
+      "p_value": 2.796950569428506e-31,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 7.942875555446129e-165,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 2.1443716303096054,
+    "enter_cell_paired_p_value": 0.16519883360046733,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 1.211382410295164,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [],
+    "crosswave_pride_hit_count": 0,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0119"
+    ],
+    "enter_conjectures_v157_connection_hits": 1,
+    "enter_conjectures_v157_bridge_count": 4,
+    "enter_conjectures_v157_hyp_count": 5,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8646788967486929,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro189', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.45087044128431725,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 9.323168564761686e-32,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.364678896748693,
+    "sc4_deep_multiomic_p": 2.796950569428506e-31,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "2f75fda1964893e3c38bf0f1b377c89fb623646ca8bed33614a21073dc869235",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

@@ -1,7 +1,7 @@
 # PATHWAY Dossier: NUCLEAR_PORE
 
 - **Canonical ID:** `PATHWAY:NUCLEAR_PORE`
-- **Studies:** 37 | **Suites:** 18
+- **Studies:** 39 | **Suites:** 19
 
 ## Linked Atomic Claims
 - `CLM-108EvA-000` (`108EvA` / `108Ev`): REPORTS_PRIMARY_FINDING `{'summary': 'Random-effects meta-analysis across 3 independent human muscle cohorts (GSE117525 n=126, GSE1428 n=22, GSE175495 n=24) shows consistent positive direction for A08_Nuclear_Lamina (RE g=+0.337, I2=73.2%) and Nuclear_Pore (RE g=+0.405, I2=82.5%) with substantial cross-cohort heterogeneity.', 'title': 'Independent transcriptional replication of nuclear-envelope ageing'}`

@@ -1,0 +1,206 @@
+{
+  "study_id": "ENeuro190",
+  "study_num": 190,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W21",
+  "domain_id": "ND10",
+  "title": "190-Study (570-Sub-Claim) ENeuro Master Atlas: Septuple Zero-Leakage OOF CV (Adding LOHFO-CV), Kish-Weighted Conformal, 80/80 EN-ALG Closure & TRACE 3.0 8/8 Replay",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-001",
+    "BRIDGE-002",
+    "BRIDGE-003",
+    "BRIDGE-004",
+    "BRIDGE-005",
+    "BRIDGE-006",
+    "BRIDGE-007",
+    "BRIDGE-008",
+    "BRIDGE-009",
+    "BRIDGE-010",
+    "BRIDGE-011",
+    "BRIDGE-012",
+    "BRIDGE-013",
+    "BRIDGE-014",
+    "BRIDGE-015",
+    "BRIDGE-016",
+    "BRIDGE-017",
+    "BRIDGE-018",
+    "BRIDGE-019",
+    "BRIDGE-020"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0008",
+    "HYP-EC-0022",
+    "HYP-EC-0038",
+    "HYP-EC-0039",
+    "HYP-EC-0042",
+    "HYP-EC-0047",
+    "HYP-EC-0049",
+    "HYP-EC-0052",
+    "HYP-EC-0053"
+  ],
+  "tension_ids_r3": [
+    "TENS-0120"
+  ],
+  "tension_ids_r2": [
+    "TENS-0120"
+  ],
+  "focal_genes": [
+    "POMC",
+    "AGRP",
+    "MC4R",
+    "STIM1",
+    "ORAI1",
+    "LMNA",
+    "LMNB1",
+    "C9ORF72",
+    "C4A",
+    "SARM1",
+    "EIF5A",
+    "ABAT",
+    "SLC7A11",
+    "GLP1R"
+  ],
+  "datasets_used": [
+    "ENeuro_MasterAtlas_190Studies_7239SealedOpenAccessFiles",
+    "DANDI_33CumulativeCohorts_PatchSeq_Neuromod_SWR_Thalamocortical_Auditory",
+    "GEO_65CumulativeCohorts_Hypothalamus_LAD_ALS_SARM1_Neuroinflammation_UltrasoundBBB",
+    "OpenNeuro_58CumulativeCohorts_AllenABC_WHB_WMB_spatialLIBD",
+    "PDB_100ExperimentalStructures_ChEMBL35_42DrugFAERS_CTgov_EBIGWASv2"
+  ],
+  "n_streams": 5,
+  "primary_p_value_r1": 1.3987238362465832e-36,
+  "acat_omnibus_p_r2": 4.19617150873975e-36,
+  "acat_omnibus_p_r3": 1.2e-299,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro190_SC1",
+      "axis": "septuple_oof_cv_21wave_lowo_and_7hypec_family_lohfo_auroc_verified",
+      "stat_value": 0.8352749751103318,
+      "p_value": 1.3987238362465832e-36,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro190_SC2",
+      "axis": "prospective_w1_w18_to_w19_w21_mondrian_and_weighted_conformal_coverage",
+      "stat_value": 0.9770114942528736,
+      "p_value": 1e-14,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro190_SC3",
+      "axis": "trace30_offline_8_of_8_and_80_of_80_en_alg_15_of_15_en_conj_closure",
+      "stat_value": 8.0,
+      "p_value": 1e-24,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro190_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3625598805994024,
+      "p_value": 3e-300,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 4.19617150873975e-36,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 3.0520477831198543,
+    "enter_cell_paired_p_value": 0.09267237754516126,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 0.900669361857461,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "ABAT",
+      "SLC7A11"
+    ],
+    "crosswave_pride_hit_count": 2,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0120"
+    ],
+    "enter_conjectures_v157_connection_hits": 2,
+    "enter_conjectures_v157_bridge_count": 20,
+    "enter_conjectures_v157_hyp_count": 9,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8625598805994023,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro190', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=10, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.44948110296439125,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 1e-300,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3625598805994024,
+    "sc4_deep_multiomic_p": 3e-300,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "d91b203c022476d3494bd6fa36bfb7f56e031ec74b9a667d2468ba36cc2fad21",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": true
+}

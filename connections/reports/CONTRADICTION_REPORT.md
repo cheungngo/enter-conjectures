@@ -33,7 +33,7 @@ All contradictions are preserved without automatic resolution (`ENTER-KIS 1.0` `
 | `TENS-0027` | `CONTEXT_DEPENDENCE` | `GENE:GPR139` | GPR139 shows positive support in 110AvH (110A, grade A+) but refuted/negative outcome in CONN15vC (CONN15, grade D). |
 | `TENS-0028` | `CONTEXT_DEPENDENCE` | `GENE:GRIA3` | GRIA3 shows positive support in 102BvBp2 (102B, grade A+) but refuted/negative outcome in jnpjPONCO069 (jnpjPONCO, grade |
 | `TENS-0029` | `ORTHOGONAL_AXIS_TENSION` | `GENE:HDAC1` | HDAC1 shows positive support in 107BvV (107B, grade A+) but refuted/negative outcome in 107BvX (107B, grade D). |
-| `TENS-0030` | `CONTEXT_DEPENDENCE` | `GENE:HLA-B` | HLA-B shows positive support in jMolPSY293 (jMolPSY, grade A+) but refuted/negative outcome in pttChiMed147 (pttChiMed,  |
+| `TENS-0030` | `CONTEXT_DEPENDENCE` | `GENE:HLA-B` | HLA-B shows positive support in ENeuro226 (ENeuro, grade A+) but refuted/negative outcome in pttChiMed147 (pttChiMed, gr |
 | `TENS-0031` | `CONTEXT_DEPENDENCE` | `GENE:HOMER1` | HOMER1 shows positive support in 105AvC (105A, grade A+) but refuted/negative outcome in jnpjPONCO069 (jnpjPONCO, grade  |
 | `TENS-0032` | `CONTEXT_DEPENDENCE` | `GENE:IL7R` | IL7R shows positive support in 109FvE (109F, grade A+) but refuted/negative outcome in jGeroSci040 (jGeroSci, grade D). |
 | `TENS-0033` | `CONTEXT_DEPENDENCE` | `GENE:KCNH2` | KCNH2 shows positive support in ASD149 (ASD, grade A+) but refuted/negative outcome in jMolPSY319 (jMolPSY, grade D). |

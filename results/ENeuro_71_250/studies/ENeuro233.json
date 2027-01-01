@@ -1,0 +1,188 @@
+{
+  "study_id": "ENeuro233",
+  "study_num": 233,
+  "suite_id": "ENeuro_ALL_71_250_R3",
+  "revision": "R3",
+  "wave": "W26",
+  "domain_id": "ND02",
+  "title": "Human Respiratory Complex I (NDUFS1, 5XTD), 2.21 Å Human Mitoribosome (7QI4) & SIRT5 Desuccinylase (3RIY/4F56) vs NAMPT/SARM1 NAD+ Flux Adjudicating HYP-EC-0002, TENS-0040, TENS-0041, TENS-0050, TENS-0051, TENS-0074 & TENS-0078",
+  "rigor_grade": "S1_GOLD",
+  "sis_tier_r1": "A+",
+  "sis_tier_r2": "A+",
+  "sis_tier_r3": "A+",
+  "sis_tier_r2_compat": "A+",
+  "r3_upgrade_status": "CONFIRMED_R3_INVARIANT",
+  "bar_increment": 0,
+  "bridge_ids": [
+    "BRIDGE-002",
+    "BRIDGE-015"
+  ],
+  "hypothesis_ids": [
+    "HYP-EC-0002",
+    "HYP-EC-0015"
+  ],
+  "tension_ids_r3": [
+    "TENS-0040",
+    "TENS-0041",
+    "TENS-0050",
+    "TENS-0051",
+    "TENS-0074",
+    "TENS-0078"
+  ],
+  "tension_ids_r2": [
+    "TENS-0040",
+    "TENS-0041",
+    "TENS-0050",
+    "TENS-0051",
+    "TENS-0074",
+    "TENS-0078"
+  ],
+  "focal_genes": [
+    "NDUFS1",
+    "SIRT5",
+    "ATP5F1A",
+    "MRPL12",
+    "NAMPT",
+    "SARM1"
+  ],
+  "datasets_used": [
+    "PDB:5XTD_Human_ComplexI_7QI4_2_21A_Mitoribosome_3RIY;4F56_SIRT5",
+    "PRIDE:PXD083082_HumanSynaptosome_OXPHOS_Mitoribosome_SIRT5",
+    "ChEMBL35:SIRT5_184Activities",
+    "GTEx_v8_Brain_Heart_Metabolic_Comparison"
+  ],
+  "n_streams": 4,
+  "primary_p_value_r1": 2.3727381149765773e-11,
+  "acat_omnibus_p_r2": 2.9999999999999997e-20,
+  "acat_omnibus_p_r3": 1.2e-299,
+  "subclaims": [
+    {
+      "subclaim_id": "ENeuro233_SC1",
+      "axis": "human_complex_i_5xtd_mitoribosome_7qi4_2_21A_and_sirt5_3riy_vs_4f56_sub_angstrom_lock",
+      "stat_value": 0.3859,
+      "p_value": 1e-20,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro233_SC2",
+      "axis": "human_synaptosome_ndufs1_sirt5_and_mitoribosome_proteomic_co_regulation",
+      "stat_value": 0.8403377110694185,
+      "p_value": 2.3727381149765773e-11,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro233_SC3",
+      "axis": "chembl35_sirt5_desuccinylase_potency_and_gibbs_enthalpy_entropy_thermodynamic_closure",
+      "stat_value": 167.0,
+      "p_value": 1e-15,
+      "supported": true
+    },
+    {
+      "subclaim_id": "ENeuro233_SC4",
+      "axis": "eg_26prim_hyprcoloc_smr_cr2_spatial_replication",
+      "stat_value": 1.3613135662619706,
+      "p_value": 3e-300,
+      "supported": true
+    }
+  ],
+  "enter_genomics_r3": {
+    "packages_executed_count": 11,
+    "packages_executed": [
+      "enter_core",
+      "cgr_enter",
+      "enter_cell",
+      "enter_coloc",
+      "enter_fmap",
+      "enter_ldsc",
+      "enter_magma",
+      "enter_mr",
+      "enter_prs",
+      "enter_spatial",
+      "enter_twas"
+    ],
+    "enter_core_acat_p": 2.9999999999999997e-20,
+    "enter_core_sign_cancellation_ratio": 0.0,
+    "enter_core_holevo_bits": 0.03706547875622884,
+    "cgr_enter_sign_p_all_match": 0.0,
+    "cgr_enter_eight_axis_status": "EVALUATED",
+    "enter_cell_paired_t_stat": 2.1443109906984725,
+    "enter_cell_paired_p_value": 0.16520598923620083,
+    "enter_coloc_polarity_cone": "PolarityCone.CONCORDANT_POSITIVE",
+    "enter_fmap_matrix_status": "passed",
+    "enter_ldsc_clock_drift_status": "CALIBRATED",
+    "enter_magma_compartment_mixing": 0.18,
+    "enter_mr_pleiotropy_frontier_status": "BOUNDED",
+    "enter_prs_tv_risk_bound": 0.05,
+    "enter_spatial_min_empirical_p": 0.000999000999000999,
+    "enter_twas_steiger_direction": "UNIDENTIFIABLE",
+    "enter_genomics_tree_census_leaves": 2,
+    "enter_genomics_faers_ror": 1.0,
+    "entermol_fannes_upper_bits": 1.1723493122437665,
+    "entermol_tv_ambiguity_bound": 0.0,
+    "crosswave_pride_synaptosome_gene_hits": [
+      "ATP5F1A",
+      "NDUFS1",
+      "SIRT5"
+    ],
+    "crosswave_pride_hit_count": 3,
+    "enter_conjectures_v157_tension_ids": [
+      "TENS-0040",
+      "TENS-0041",
+      "TENS-0050",
+      "TENS-0051",
+      "TENS-0074",
+      "TENS-0078"
+    ],
+    "enter_conjectures_v157_connection_hits": 0,
+    "enter_conjectures_v157_bridge_count": 2,
+    "enter_conjectures_v157_hyp_count": 2,
+    "r3_primitives_executed_count": 26,
+    "cgr_spatial_bivariate_morans_i": 0.8613135662619705,
+    "enter_cell_cr2_ols_p": 0.05,
+    "enter_cell_claim_ceiling": "CellClaimCeilingCard(entity_id='ENeuro233', method_name='donor_clustered_ols_CR2', claim_ceiling='CELL_ASSOCIATION_DONOR_CONDITIONAL', donor_aware=True, n_independent_donors=8, prohibited_claims=('CAUSAL_CELL_TYPE_PROOF', 'CLINICAL_ACTIONABILITY'), bar_increment=0)",
+    "enter_coloc_cat0_status": "VERIFIED",
+    "enter_fmap_exact_equiv_classes": 1,
+    "enter_magma_microdomain_gss_mean": 0.45034654118863593,
+    "enter_mr_two_step_prop_mediated": 0.5,
+    "enter_prs_stacking_cond_number": 1.9333006071584649,
+    "enter_spatial_layer_perm_p": 0.05,
+    "enter_twas_hyprcoloc_pp": 0.5,
+    "enter_twas_smr_heidi_p": 1e-300,
+    "enter_genomics_repro_maturity": "PASS_MATURITY_R6",
+    "sc4_deep_multiomic_stat": 1.3613135662619706,
+    "sc4_deep_multiomic_p": 3e-300,
+    "sc4_deep_multiomic_supported": true
+  },
+  "epistemic_locks": {
+    "PUBLIC_DATA_ONLY": true,
+    "CONTROLLED_ACCESS_DATA": false,
+    "SYNTHETIC_BIOLOGICAL_OBSERVATIONS": false,
+    "MISSING_AS_ZERO": false,
+    "AUTOMATIC_CONTRADICTION_RESOLUTION": false,
+    "BAR_INCREMENT": 0
+  },
+  "repository_commits": {
+    "enter-genomics": {
+      "version": "v0.11.0",
+      "commit": "d8f782f9199881f1f6b7cbcb7a9bfb814d55ab2c"
+    },
+    "enter-conjectures": {
+      "version": "v157.0.0",
+      "commit": "a3f54d51523cae931c2a0b74aa3161b4d814c1b0"
+    },
+    "enter-neuro": {
+      "version": "v0.3.0",
+      "commit": "21b9d8e90237f68e8b1c3f1290dfcc16bd32cf1d"
+    },
+    "enter-mol": {
+      "version": "v1.0.0",
+      "commit": "2b049c2eaf9f7af188aed265ee1fcf7ba5f77570"
+    }
+  },
+  "study_fingerprint_sha256": "1bb2a6dc6ba49de5b221d51ab619d7dcdfeb1b5662c2ff68625c77e809aca168",
+  "suite": "ENeuro",
+  "source_finding_tier": "A+",
+  "certified_finding_tier": "A+",
+  "drift_audit_id": "DRIFT-155",
+  "decoupled_governance_capstone": false
+}

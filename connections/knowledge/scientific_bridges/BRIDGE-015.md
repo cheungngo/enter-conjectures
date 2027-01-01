@@ -1,7 +1,7 @@
-# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 9 suites (44 studies)
+# BRIDGE-015: Data-Driven Bridge (LINK-01): Shared gene EPHX2 converges across 9 suites (47 studies)
 
 - **Source Connection:** `CONN-00018` (`LINK-01`)
-- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.64` | **Priority Score:** `78.25`
+- **Evidence Tier:** `K1_ESTABLISHED` | **Evidence Score:** `97.65` | **Priority Score:** `78.25`
 - **Flags:** `HUB_PENALIZED`
 
 ## Summary
@@ -16,10 +16,10 @@ Automatically discovered via LINK-01 (SHARED_GENE_ACROSS_SUITES) connecting GENE
 - `DrUccADHD195` (DrUccADHD)
 - `DrUccADHD244` (DrUccADHD)
 - `DrUccADHD258` (DrUccADHD)
+- `ENeuro120` (ENeuro)
+- `ENeuro179` (ENeuro)
+- `ENeuro224` (ENeuro)
 - `ENeuro30` (ENeuro)
-- `ENeuro82` (ENeuro)
-- `jGeroSci003` (jGeroSci)
-- `jGeroSci154` (jGeroSci)
 
 ## Alternative Explanations
 - Shared public cohort or reference panel reuse (check flags)
